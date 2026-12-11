@@ -189,8 +189,10 @@ def collect_apple_service_pipeline(root: pathlib.Path, vault: pathlib.Path) -> d
             has_brief = bool(list((team_dir / "briefs").glob(f"{pid}-*.md")))
             prop_rep = proposals_reviews / f"{pid}-report.md"
             prop_pair = proposals_reviews / "B-175-B-176-report.md"
+            prop_w5 = proposals_reviews / "wave-5-builds.md"
             prop_chk = proposals_reviews / f"{pid}-check.md"
-            has_report = (team_dir / "reports" / f"{pid}.md").is_file() or prop_rep.is_file() or (pid in ("B-175", "B-176") and prop_pair.is_file())
+            is_p01_build = prop_rep.is_file() or (pid in ("B-175", "B-176") and prop_pair.is_file()) or (pid in ("C-47-fix-1", "B-177") and prop_w5.is_file())
+            has_report = (team_dir / "reports" / f"{pid}.md").is_file() or is_p01_build
             has_check = (team_dir / "checks" / f"{pid}.md").is_file() or prop_chk.is_file()
             team_rev = team_dir / "reviews" / f"{pid}.md"
             prop_rev = proposals_reviews / f"{pid}.md"
@@ -200,7 +202,7 @@ def collect_apple_service_pipeline(root: pathlib.Path, vault: pathlib.Path) -> d
                 verdict = f"[P-01] {parse_review_verdict(prop_rev)}"
             elif prop_chk.is_file():
                 verdict = f"[P-01] {parse_review_verdict(prop_chk)}"
-            elif prop_rep.is_file() or (pid in ("B-175", "B-176") and prop_pair.is_file()):
+            elif is_p01_build:
                 verdict = "[P-01] Built & verified (held unmerged for Monday peer review)"
             else:
                 verdict = "—"
@@ -397,7 +399,7 @@ def render_markdown(root: pathlib.Path, vault: pathlib.Path, generated_utc: str)
         "## 1. Baseline & Main-Branch Health",
         "",
         "| Repo | Live Version / State | Local `HEAD` (`tag^{}`) | Tag Object SHA | Local Baseline? | `origin/main` | Working Tree | Latest `origin/main` Commit (UTC) | Unmerged Branches | Untidied Merged |",
-        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |",
+        "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |",
     ]
 
     for r in repos:
