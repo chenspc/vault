@@ -11,13 +11,13 @@ tags:
 
 # Gofrado Five-Repo Read-Only Snapshot (2026-12-11)
 
-Generated strictly read-only at `2026-12-11 23:21 UTC` from `/Users/chen/Code/gofrado-transition` and `/Users/chen/vault` under [[2026-12-11-P01-peer-charter|P-01 Peer Charter]].
+Generated strictly read-only at `2026-12-11 23:41 UTC` from `/Users/chen/Code/gofrado-transition` and `/Users/chen/vault` under [[2026-12-11-P01-peer-charter|P-01 Peer Charter]].
 
 ## 1. Baseline & Main-Branch Health
 
 | Repo | Live Version / State | Local `HEAD` (`tag^{}`) | Tag Object SHA | Local Baseline? | `origin/main` | Working Tree | Latest `origin/main` Commit (UTC) | Unmerged Branches | Untidied Merged |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
-| **`android`** | `0.2.0` | `083762d` | `8bc4408` | yes | `f74c962` (moved from `083762d`) | clean | `2026-12-11 16:28` — Merge pull request #261 from gofrado/lead/2026-12-11 | 57 | 198 |
+| **`android`** | `0.2.0` | `083762d` | `8bc4408` | yes | `426b412` (moved from `083762d`) | clean | `2026-12-11 22:31` — Merge pull request #267 from gofrado/lead/2026-12-11 | 58 | 198 |
 | **`app`** | `0.59.0 (5900)` | `87078f2` | `d0d4adc` | yes | `87078f2` (untouched) | clean | `2026-12-09 13:34` — V-35: the app is 0.59.0 (5900) | 25 | 13 |
 | **`runs`** | `UNTIL 2026-12-09 14:07 (no STOP)` | `778e860` | `545754a` | yes | `778e860` (untouched) | clean | `2026-12-09 14:07` — Run 24 closed at 14:07: UNTIL set to the close | 0 | 0 |
 | **`service`** | `0.54.0` | `8da4ac4` | `b7cb21a` | yes | `8da4ac4` (untouched) | clean | `2026-12-09 11:38` — V-34: the service is 0.54.0 | 9 | 5 |
@@ -83,10 +83,10 @@ Generated strictly read-only at `2026-12-11 23:21 UTC` from `/Users/chen/Code/go
 
 ## 3. Android Workshop Pipeline (`android`)
 
-- **Main line (`cb2230b` code / `9e0b38b` lead updates / `version.txt` = `0.2.0`):** verified at **1,767 ran, 0 failed, 0 errored, 0 skipped** across **255 test suites** (`./gradlew --no-daemon --rerun-tasks test`).
+- **Main line (`cb2230b` code / `e11c5f9` lead updates / `version.txt` = `0.2.0`):** verified at **1,767 ran, 0 failed, 0 errored, 0 skipped** across **255 test suites** (`./gradlew --no-daemon --rerun-tasks test`).
 - **Wave 1 alignment audit note present:** `yes`
 - **Held AI / Mac chain branches (`10`):** `A-231` (`a2c53e2`), `A-231-fix-1` (`189ad76`), `A-235` (`3c3d947`), `A-237` (`a7a059e`), `A-85` (`ef8750b`), `A-86` (`30df693`), `A-87` (`532a59d`), `A-88` (`0af8a03`), `A-88-fix-1` (`24d13dd`), `A-90` (`3ec9d25`)
-- **Withdrawn / historical unmerged branches:** `45`
+- **Withdrawn / historical unmerged branches:** `46`
 
 ### Open Alignment Gates in `android/lead/questions.md`
 
