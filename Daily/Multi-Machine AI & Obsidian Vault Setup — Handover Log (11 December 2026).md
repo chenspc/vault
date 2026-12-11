@@ -3,8 +3,6 @@ date: 2026-12-11
 tags: [ops/handover, infrastructure, obsidian, gofrado]
 status: complete
 ---
-# Multi-Machine AI & Obsidian Vault Setup — Handover Log (11 December 2026)
-
 > **For Claude (Wake-Up Context):** Read this note and `~/.claude/CLAUDE.md` before taking action on `~/vault`, Bear, or `titania`. All four phases of the multi-machine AI workflow and Gofrado vault migration are live as of 2026-12-11 03:00 GMT. Respect the branch-isolation rules (`main` vs. `chore/vault-triage`), the secrets boundary, and the Bear freeze (`#migrated/obsidian`).
 
 ---
