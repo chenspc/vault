@@ -1,0 +1,63 @@
+# Gofrado: waiting for you
+#gofrado/start
+
+**Kept by the lead** (https://claude.ai/code/session_01AyWSDb3hxS1J1WxF5uZTBg, the lead of run 24 since 23:48 on 8 December 2026; before it https://claude.ai/code/session_01AyWSDbgG9Mw6i3xJMf4ZPR, run 23 from 04:08; before that https://claude.ai/code/session_01AyWSDaZgF9fWemNJt6TNeq, from 00:38; and https://claude.ai/code/session_01AyWSDb2CB4jkd1YN6HESk8, the lead of run 22). Since 7 December, by your answer 234 (a), this note holds only what is yours to do or to answer, a line each with its link, and one line on where the run stands. If this note is behind, the place it links to is right. As it stood before: [[Gofrado - waiting for you as it stood until 11 -35 on 7 December 2026 archive|Gofrado: waiting for you, as it stood until 11:35 on 7 December 2026 (archive)]] (what left it at 00:28 on 9 December is listed there).
+
+==Last brought up to date: 9 December 2026, 00:26, by the lead of run 24; the Android line by the Android lead at 23:50==
+
+## Where the run stands
+
+- **Run 24 closed at 14:07** (Claude's week at 94%, Fable 96%; it resets Sunday at 23:00). Its cuts: the service 0.54.0 (in) and the app 0.59.0 (your merge and Must try, below). Built and waiting for Monday's reviews: C-44, C-47, C-67, C-68, B-172, B-174; held: C-60 and three fixes. Until Monday the work is the Google team's (below). The close: `team/plans/2026-12-09/lead-state-run-24.md`, "The close of run 24"; the week's plan: `team/plans/2026-12-09/the-rest-of-the-week.md`
+- *As it stood before:* - **Run 24** (until 23:00 on 9 December, or "This week" at 85%; bars at its open 69% and 86%): building D-21 (the phone's list of held meanings, with Accept; its review is a Fable sitting, which I announce here once its check is in), V-32 and C-31 (left-overs, tests only). The lead chat of 23:11 (on Sonnet) is withdrawn; its D-20 is not read or merged
+- **Android** (the Android lead, https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP, 23:50): the chat of 23:10 (on Sonnet) is withdrawn: `android` main as it stood at 23:00; `piece/A-205`, `A-210`, `A-211`, `A-220` are not to be merged. Written and queued since: the spec of every screen of On this iPhone, Open Library, On my Mac, the AI key's cost and the camera; briefs A-230 to A-232 (On my Mac), A-240 (cost); A-302-fix-1. Its plan: the Run 24 section of `team/lead/android-start.md`
+
+## Yours to answer
+
+- [x] **282 and 283** (answered as suggested, read 11:32): the line on Anki's back for a meaning not from Oxford, and what must be ready for the day Oxford goes: [[Gofrado - questions for you 30 November 2026#72. The dictionary mix: the line on Anki's back, and the day Oxford goes (9 December 2026, 01:58, run 24)|section 72]]
+- [x] **284 to 293** (answered as suggested, read 11:32; 02:02, goal 1: the phone's day, the words you know on your phone, shelf photos, the inbox, the news streak, the cards as text, the full entry, a picture, the phone's pages, the first TestFlight copy; none urgent before tomorrow evening): [[Gofrado - questions for you 30 November 2026#73. Goal 1: ten choices for the pieces after the first ones (9 December 2026, 02:02, run 24)|section 73]]. The order, to rearrange: [[Gofrado - goal 1 the pieces and their order 9 December 2026|Gofrado: goal 1, the pieces and their order (9 December 2026)]]
+- [x] **280 and 281** (the Android lead, 00:03): which readers Android's camera uses (Google's ML Kit sends usage figures to Google, not pictures or text), and the price of ChatGPT's and Gemini's calls: [[Gofrado - questions for you 30 November 2026#71. Two choices for the Android line: the camera's readers, and the price of ChatGPT and Gemini (9 December 2026, 00:03, run 24)|section 71]]
+- [x] **One word, when you have the phone open (from 7 December):** does Gofrado turn when you turn the opened phone on its side? If not, the simulator's sideways pictures do not matter and this closes. Your two screenshots of 19:23 showed nothing at fault upright
+> I’m not sure I fully understand the questions. Yes, Gofrado turns when I turn the open phone, same as most apps. I’m not sure if this is worth mentioning that there was a problem with the simulator, which was limited to landscape view only. In an old chat, you made a tool to better emulate portrait view. 
+
+## Yours to do
+
+- [ ] **The Google team** (13:29; your answers 295 to 297): G-01 (its runner) by hand on Linux, access, install, a first try: [[Gofrado - the Google team your steps 9 December 2026|Gofrado: the Google team, your steps (9 December 2026)]]
+- [ ] **The app 0.59.0** (14:07; merged by you at 14:11, `main` `87078f2`, read by the lead; left: build, Must try, tidy; the phone's list of held meanings with Accept, "No dictionary entry" on the third side, badges on the try-out, and more): merge, build, ten minutes of Must try: [[Gofrado - release 0.59.0 your steps 9 December 2026|Gofrado: release 0.59.0, your steps (9 December 2026)]]
+
+- [x] **The service 0.54.0** (12:15; "Put aside", no errors from damaged change lines, the version on `/health`): ~~merge~~ merged by you at 12:31 (main `8da4ac4`, checked by the lead); left: deploy if not yet done, and the one Must try line: [[Gofrado - release 0.54.0 of the service your steps 9 December 2026|Gofrado: release 0.54.0 of the service, your steps (9 December 2026)]]
+
+- [x] **The command centre's Bear reader (03:25, the command centre's chat):** run `sh ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre/install.sh`, give `bear-reader` Full Disk Access when it asks, check the Sources tab's Bear row reads "read, from the Bear job's file", ==then turn `/usr/bin/sqlite3` off in Full Disk Access== (on since the stopgap of 03:14): [[Gofrado - the command centres sources for the leads to keep 9 December 2026|Gofrado: the command centre's sources, for the leads to keep (9 December 2026)]]
+- [x] **Android (02:23, the Android lead):** install runner v6.4 on the Linux machine and start `flex-1` and `flex-2` (one stop of the rooms, while running sessions finish): [[Gofrado - runner v6.4 for the Linux rooms your steps 9 December 2026|Gofrado: runner v6.4 for the Linux rooms, your steps (9 December 2026)]]; its last line asks whether the Android lead may push `runs/pause.txt`
+
+- [x] **Close the lead chat of 23:11** (https://claude.ai/code/session_01AyWSDfVr2xKnEXpZzrYhTK): it did nothing at its 00:15 wake, but it should not lead again
+- [x] **0.58.3 of the app:** the bar above the tab bar on your iPhone 14 Pro, two Must try lines: [[Gofrado - release 0.58.3 your steps 8 December 2026|Gofrado: release 0.58.3, your steps (8 December 2026)]]
+- [x] **0.58.2 of the app:** six Must try lines: [[Gofrado - release 0.58.2 your steps 8 December 2026|Gofrado: release 0.58.2, your steps (8 December 2026)]]
+- [x] **0.53.2 of the service:** the three things only your Mac can say about the accept: [[Gofrado - release 0.53.2 of the service your steps 8 December 2026|Gofrado: release 0.53.2 of the service, your steps (8 December 2026)]]
+- [ ] **Older Must try:** 0.55.0's five lines, about fifteen minutes: [[Gofrado - release 0.55.0 your steps 6 December 2026#Must try|its Must try]]; 0.51.0's one line (a spine removed, the shelf photographed again, then Restore): [[Gofrado - release 0.51.0 your steps 4 December 2026#Must try|its Must try]]
+- [x] **Tidy lines, when you like:** [[Gofrado - release 0.56.0 your steps 7 December 2026#Your steps: the app]], [[Gofrado - release 0.57.0 your steps 7 December 2026#Your steps: the app]], [[Gofrado - release 0.58.0 your steps 7 December 2026#Your steps: the app]]
+
+- [x] **Android 0.2.0 on the Pixel** (merged 12:56 on 9 December; `main` 1606 tests, 0 failed; notes in `releases/0.2.0.md` of `android`). The AI screens are not in it yet. As `gofrado` on the Linux machine:
+  - [x] `cd /home/gofrado/Code/android-try && git fetch origin`
+  - [x] `cd /home/gofrado/Code/android-try && git checkout --detach origin/main`
+  - [x] `cd /home/gofrado/Code/android-try && ./gradlew --no-daemon --rerun-tasks test` (right: BUILD SUCCESSFUL)
+  - [x] `cd /home/gofrado/Code/android-try && ./gradlew --no-daemon installDebug` (keeps the phone's data)
+  - [x] `cd /home/gofrado/Code/android-try && adb shell am start -n com.gofradoapp.gofrado/.MainActivity`
+- [ ] **Runner v6.5, after 0.2.0** (Google's use on the status page): the steps are in the chat of 12:24; sha256 `dbf5fba718fb57395430d5151e905d05b0754c61ad10809d524dfbd1c4eb1b68`.
+
+- [x] **Android on the Pixel, then a word to merge `piece/A-84-fix-1`** (checked, 721 tests, 0 failed; it becomes version 0.2.0). As `gofrado` on the Linux machine; for the AI screens with your own Claude key put `origin/piece/A-86` in place of the branch, and follow the Must try in `reports/A-85.md` and `reports/A-86.md` of `android`:
+  - [x] `cd /home/gofrado/Code/android-try && git fetch origin`
+  - [x] `cd /home/gofrado/Code/android-try && git checkout --detach origin/piece/A-84-fix-1`
+  - [x] `cd /home/gofrado/Code/android-try && ./gradlew --no-daemon --rerun-tasks test` (right: BUILD SUCCESSFUL)
+  - [x] `cd /home/gofrado/Code/android-try && ./gradlew --no-daemon installDebug` (keeps the phone's data)
+  - [x] `cd /home/gofrado/Code/android-try && adb shell am start -n com.gofradoapp.gofrado/.MainActivity`
+  - Try once each: the five tabs; a Review sitting (first tap turns and answers nothing; halves; four buttons; take back; one rotation); Capture > Passage (mark words, capture 2, Captured words shows `2 of 2 selected`); the cog > Settings > 15:00 > Review says `The cards' day begins at 15:00.`; a text shared from the browser; Paste
+- [x] **Optional, Android's tag for 0.1.0** (my chat may not push tags): `cd /Users/chen/Code/android && git fetch origin && git tag -a android-v0.1.0 5ae6f8c -m "Gofrado for Android 0.1.0" && git push origin android-v0.1.0`
+- [x] **Linux runner v6.2, when convenient** (on `android` main d95e646, sha256 `1504925a…446f010`; mends the lead room's start, so `LEAD_CLONE_DIR` need not be named): installed as v6.1 was, with the rooms idle: [[Gofrado - the Linux machine for the Android work your steps 7 December 2026|Gofrado: the Linux machine's steps]]
+- [x] **The Studio's walls** (your answer 226 (a)): installed by you at 01:26 on 9 December, every fingerprint as expected: [[Gofrado - a limit on the runners calls to GitHub and run.sh with a word your steps 7 December 2026|Gofrado: a limit on the runner's calls to GitHub, and run.sh with a word; your steps (7 December 2026)]]
+- [x] **Registered at Dropbox by you (all six steps ticked, read 11:32)** (six steps; no piece talks to Dropbox before it; the app's "App secret" is never copied anywhere): [[Gofrado - an entry in a file the export read back and the Dropbox folder a design 7 December 2026#Dropbox's open points, from its own pages (7 December 2026, 21:11)]]
+- [ ] **Through the week, for the five tabs' round after Sunday's reset:** [[Gofrado - what I would change tab by tab week of 7 December 2026|Gofrado: what I would change, tab by tab (week of 7 December 2026)]]
+- [ ] **When a tester is near,** say so (your answer 144)
+
+## To know
+
+- **The lock on `main`** (242, 244): since 8 December the Studio and Google's agent push as `gofrado-machines`, and GitHub refuses their pushes to `main` of `app` (seen 03:35) and `android` (03:38). The Claude chats still act as your account and pass it; the lead never pushes to `app` or `service`
