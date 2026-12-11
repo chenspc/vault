@@ -15,3 +15,6 @@ tags: [infra, runbook, ssh]
 - Never run `sudo reboot` or `sudo shutdown -r` on `menglou`.
 - For planned reboots, run `menglou-reboot` from `mbp` (`ssh -t menglou "sudo fdesetup authrestart"`).
 - If stuck at FileVault pre-login after a power loss (macOS 26+), unlock via LAN pre-login SSH—or remotely via `ssh -J uranus <menglou-user>@192.168.86.20`.
+
+
+This is a test line. 
