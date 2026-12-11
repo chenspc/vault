@@ -1,7 +1,7 @@
 ---
 date: 2026-12-11
 author: antigravity
-status: ready-for-review
+status: cutover-live
 tags:
   - gofrado/proposals
   - command-centre
@@ -488,7 +488,7 @@ diff -ru bear-unpacked/5-release-note-links.json vault-unpacked/5-release-note-l
 
 ```diff
 --- build.py.pre-agy	2026-12-09 12:58:10
-+++ build.py	2026-12-11 13:52:45
++++ build.py	2026-12-11 14:17:22
 @@ -7,15 +7,16 @@
  `index.html` beside it shows. Nothing is written anywhere else except its own
  cache of the repositories and a log of the Android runner's lines it has seen.
@@ -499,7 +499,7 @@ diff -ru bear-unpacked/5-release-note-links.json vault-unpacked/5-release-note-l
 +    python3 build.py                      # fetch, read, write data.js
 +    python3 build.py --no-fetch           # read what is already fetched
 +    python3 build.py --print              # also print a short summary
-+    python3 build.py --source vault|bear  # read Gofrado notes from vault or Bear (default: bear)
++    python3 build.py --source vault|bear  # read Gofrado notes from vault or Bear (default: vault)
  
  Standard library only; Python 3.9 or later (the one that comes with Xcode's
  command-line tools is enough). Settings: `config.json` beside this file, if present.
@@ -514,7 +514,7 @@ diff -ru bear-unpacked/5-release-note-links.json vault-unpacked/5-release-note-l
      "cache_dir": os.path.join(HOME, "Library", "Caches", "gofrado-command-centre")
      if sys.platform == "darwin" else os.path.join(HOME, ".cache", "gofrado-command-centre"),
      "out_dir": HERE,
-+    "source": "bear",         # "bear" (default) or "vault" (~/vault/Projects/Gofrado)
++    "source": "vault",        # "vault" (default, ~/vault/Projects/Gofrado) or "bear"
      "bear_db": os.path.join(HOME, "Library", "Group Containers", "9K33E3U3T4.net.shinyfrog.bear",
                              "Application Data", "database.sqlite"),
 +    "vault_dir": os.path.join(HOME, "vault", "Projects", "Gofrado"),
@@ -597,7 +597,7 @@ diff -ru bear-unpacked/5-release-note-links.json vault-unpacked/5-release-note-l
 -    keep = os.path.join(cfg["cache_dir"], "bear.json")
 +    """What the page needs from Bear (or, with --source vault, from the Obsidian vault).
 +    A read that fails falls back to the last good one, kept in the cache, and says so."""
-+    src = cfg.get("source") or "bear"
++    src = cfg.get("source") or "vault"
 +    keep = os.path.join(cfg["cache_dir"], "vault.json" if src == "vault" else "bear.json")
      try:
 -        rows, via = bear_rows(cfg)
@@ -636,7 +636,7 @@ diff -ru bear-unpacked/5-release-note-links.json vault-unpacked/5-release-note-l
 +        else:
 +            args.add(a)
 +            idx += 1
-+    if (cfg.get("source") or "bear") not in ("bear", "vault"):
++    if (cfg.get("source") or "vault") not in ("bear", "vault"):
 +        raise SystemExit("build.py: unknown --source %r (expected 'bear' or 'vault')" % cfg.get("source"))
      fetch = "--no-fetch" not in args
      os.makedirs(cfg["cache_dir"], exist_ok=True)
@@ -651,4 +651,37 @@ diff -ru bear-unpacked/5-release-note-links.json vault-unpacked/5-release-note-l
  
  if __name__ == "__main__":
      main()
+```
+
+---
+
+## 4. Wave 2 Wrap-Up: `index.html` Diff & Live Cutover Verification (11 Dec 2026, 14:19 GMT)
+
+- **Backups verified in Dropbox (`0600`, no `.git`):**
+  - `build.py.pre-agy` (`88,625` B, SHA-256 `5388e56740d573b7e3f3d2c45bcf16f1c3e5c26bfccdd8e2d6662f3c19dcb814`)
+  - `index.html.pre-agy` (`74,543` B, SHA-256 `b81976c3ea9e43c6ef2057ac1f77e983149059642791fc4a82c5ec58c429b0c7`)
+- **`bear-reader` untouched:** `com.gofrado.command-centre.bear` and `bear-reader` binary (`34,808` B) left intact until Monday.
+- **Live Command Centre & Gofrado App Visuals copy rebuilt (`14:19` GMT):**
+  - `bear.ok`: `True` | `bear.via`: `"Obsidian vault (Projects/Gofrado)"`
+  - `notes`: `133 / 133` `obsidian://` URLs (`0` `bear://` URLs)
+  - `releases`: `38 / 38` app & service release links resolved to `obsidian://` URLs (`0` missing release notes, `0` `bear://` URLs)
+  - `waiting.url` & `feature_notes.{ios,android}.url`: all `obsidian://` URLs
+  - `feature_warnings`: `0` area mismatches against `features.json` (only the pre-existing informational line for 8 planned future piece IDs `C-43, C-46, C-48, C-49, C-65, C-66, R-01, R-08`, identical to `--source bear`)
+  - `Gofrado Duo key` in `data.js`: **`False` (`0` occurrences)**
+  - `~/Library/Application Support/Gofrado command centre/index.html` `safeUrl` allows `obsidian://`: **`True`**
+  - Gofrado app Visuals tab copy (`_claude/exploration/duo-visuals/command-centre/`): **`written 14:19`**
+
+### `diff -u index.html.pre-agy index.html`
+```diff
+--- index.html.pre-agy	2026-12-09 12:58:11
++++ index.html	2026-12-11 14:17:18
+@@ -249,7 +249,7 @@
+ /* ---------- small helpers ---------- */
+ const $ = s => document.querySelector(s);
+ const esc = v => String(v==null?"":v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+-const safeUrl = u => (typeof u==="string" && (u.startsWith("https://")||u.startsWith("bear://"))) ? esc(u) : "#";
++const safeUrl = u => (typeof u==="string" && (u.startsWith("https://")||u.startsWith("bear://")||u.startsWith("obsidian://"))) ? esc(u) : "#";
+ const now = () => Math.floor(Date.now()/1000);
+ const pad = n => String(n).padStart(2,"0");
+ function fmtT(t, withDay){ if(!t) return "–"; const d=new Date(t*1000);
 ```
