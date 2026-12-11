@@ -11,22 +11,23 @@ tags:
 
 # Gofrado Five-Repo Read-Only Snapshot (2026-12-11)
 
-Generated strictly read-only at `2026-12-11 13:35 UTC` from `/Users/chen/Code/gofrado-transition` and `/Users/chen/vault` under [[2026-12-11-P01-peer-charter|P-01 Peer Charter]].
+Generated strictly read-only at `2026-12-11 17:31 UTC` from `/Users/chen/Code/gofrado-transition` and `/Users/chen/vault` under [[2026-12-11-P01-peer-charter|P-01 Peer Charter]].
 
 ## 1. Baseline & Main-Branch Health
 
-| Repo | Live Version / State | `HEAD` (`tag^{}`) | Tag Object SHA | At Baseline? | Working Tree | Latest `main` Commit (UTC) | Unmerged Branches | Untidied Merged |
+| Repo | Live Version / State | Local `HEAD` (`tag^{}`) | Tag Object SHA | Local Baseline? | `origin/main` | Working Tree | Latest `origin/main` Commit (UTC) | Unmerged Branches | Untidied Merged |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
-| **`android`** | `0.2.0` | `083762d` | `8bc4408` | yes | clean | `2026-12-09 22:04` — Merge pull request #208 from gofrado/lead/2026-12-09 | 68 | 185 |
-| **`app`** | `0.59.0 (5900)` | `87078f2` | `d0d4adc` | yes | clean | `2026-12-09 13:34` — V-35: the app is 0.59.0 (5900) | 23 | 13 |
-| **`runs`** | `UNTIL 2026-12-09 14:07 (no STOP)` | `778e860` | `545754a` | yes | clean | `2026-12-09 14:07` — Run 24 closed at 14:07: UNTIL set to the close | 0 | 0 |
-| **`service`** | `0.54.0` | `8da4ac4` | `b7cb21a` | yes | clean | `2026-12-09 11:38` — V-34: the service is 0.54.0 | 6 | 5 |
-| **`team`** | `1801 runner log lines` | `9939ecd` | `3b62e19` | yes | clean | `2026-12-09 14:11` — Run 24 (closed): the app's merge read, 14:11 | 0 | 0 |
+| **`android`** | `0.2.0` | `083762d` | `8bc4408` | yes | `f74c962` (moved from `083762d`) | clean | `2026-12-11 16:28` — Merge pull request #261 from gofrado/lead/2026-12-11 | 57 | 198 |
+| **`app`** | `0.59.0 (5900)` | `87078f2` | `d0d4adc` | yes | `87078f2` (untouched) | clean | `2026-12-09 13:34` — V-35: the app is 0.59.0 (5900) | 24 | 13 |
+| **`runs`** | `UNTIL 2026-12-09 14:07 (no STOP)` | `778e860` | `545754a` | yes | `778e860` (untouched) | clean | `2026-12-09 14:07` — Run 24 closed at 14:07: UNTIL set to the close | 0 | 0 |
+| **`service`** | `0.54.0` | `8da4ac4` | `b7cb21a` | yes | `8da4ac4` (untouched) | clean | `2026-12-09 11:38` — V-34: the service is 0.54.0 | 8 | 5 |
+| **`team`** | `1801 runner log lines` | `9939ecd` | `3b62e19` | yes | `9939ecd` (untouched) | clean | `2026-12-09 14:11` — Run 24 (closed): the app's merge read, 14:11 | 2 | 0 |
 
 ## 2. Apple & Service Workshop Pipeline (`team`, `runs`, `app`, `service`)
 
 - **Latest run marker in `runs/queue.txt`:** `# RUN 24`
 - **Active lines in `runs/google-queue.txt`:** `0`
+- **Pushed `team` governance branches (`2`):** `agy/forms-peer` (`059f46d`), `agy/vault-cutover` (`84b6858`)
 - **Retained `app` probe branches (`7`):** `P-05` (`e3c7f5b`), `P-10` (`62bd38e`), `P-15` (`3772cad`), `P-17` (`1ac7038`), `P-20` (`3803928`), `P-21` (`3803928`), `P-27` (`9e20e16`)
 
 ### Unmerged Feature & Fix Branches (`app` & `service`)
@@ -41,18 +42,21 @@ Generated strictly read-only at `2026-12-11 13:35 UTC` from `/Users/chen/Code/go
 | `app` | **`C-41-fix-1`** | `1bc4e89` | yes | yes | yes | Passed. On the reviewer's check: bare run 14992, 0 failed (16 before); `kept_at` renamed `captu… |
 | `app` | **`C-41-fix-2`** | `05569a9` | yes | yes | yes | Passes (level 3): with it C-41 is no longer held. The id's form stands, by my reading. Not to b… |
 | `app` | **`C-44`** | `d54856e` | yes | yes | yes | — |
-| `app` | **`C-47`** | `ba2d57b` | yes | yes | yes | [Proposal] Passes (Level 2), with Chen's Must-try check on the three builder-drafted sentences and two min… |
+| `app` | **`C-47`** | `ba2d57b` | yes | yes | yes | [P-01] Complete — Passed (Level 2), ready for Monday's join. |
 | `app` | **`C-67`** | `6b033af` | yes | yes | held/no | — |
 | `app` | **`C-68`** | `5b754cb` | yes | yes | held/no | — |
 | `app` | **`C-71`** | `5028f85` | yes | yes | yes | Passes, with a check to add: C-71-fix-1. `app` `piece/C-71` on `piece/C-41-fix-1`: bare run 150… |
 | `app` | **`C-71-fix-1`** | `eb89811` | yes | yes | yes | Passed. On the reviewer's check (`checks/C-71-fix-1.md`, tip `eb89811`): all 15028 checks pass;… |
+| `app` | **`C-71-fix-2`** | `5961591` | yes | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
 | `app` | **`C-72`** | `fff0271` | yes | yes | yes | Passes (level 3). `app` `piece/C-72`, tip `fff0271`, on `piece/C-32-fix-1` (`0a9817c`); 4 files… |
 | `app` | **`C-73`** | `aca200a` | yes | yes | yes | Passes with a fix, and with checks to add (level 3): `C-73-fix-1` before C-69 builds on the doo… |
 | `app` | **`D-20`** | `8871bc6` | no | yes | held/no | — |
 | `service` | **`B-172`** | `c4f91dc` | yes | yes | held/no | — |
 | `service` | **`B-173`** | `c872555` | yes | yes | yes | Passes, with checks to add, and one small mend owed (level 3). `service` `piece/B-173`, tip `c8… |
 | `service` | **`B-173-fix-1`** | `555619a` | yes | yes | yes | Passes with a fix (level 3): B-173 and this piece are not to be joined before `B-173-fix-2`. `s… |
-| `service` | **`B-174`** | `f5b0f75` | yes | yes | held/no | — |
+| `service` | **`B-174`** | `f5b0f75` | yes | yes | yes | [P-01] Passes (Level 2), ready for Monday's join. (`Reviewed-by: agy`) |
+| `service` | **`B-175`** | `65852d1` | no | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
+| `service` | **`B-176`** | `60c54ba` | no | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
 | `service` | **`D-24`** | `54e93ce` | yes | yes | yes | Passes, with checks to add (level 3). `service` `piece/D-24`, tip `54e93ce`, one commit on `pie… |
 | `service` | **`D-24-fix-1`** | `ed6e76d` | yes | yes | yes | Passed. On the reviewer's check: 3766 passed, 1 skipped, 0 failed (3763 + 3); each fault plante… |
 
@@ -77,18 +81,14 @@ Generated strictly read-only at `2026-12-11 13:35 UTC` from `/Users/chen/Code/go
 
 ## 3. Android Workshop Pipeline (`android`)
 
-- **Main line (`cb3e707` code / `991a857` claims, briefs & reviews / `version.txt` = `0.2.0`):** verified at **1,700 ran, 0 failed, 0 errored, 0 skipped** across **243 test suites** (`./gradlew --no-daemon --rerun-tasks test`).
+- **Main line (`cb2230b` code / `9e0b38b` lead updates / `version.txt` = `0.2.0`):** verified at **1,767 ran, 0 failed, 0 errored, 0 skipped** across **255 test suites** (`./gradlew --no-daemon --rerun-tasks test`).
 - **Wave 1 alignment audit note present:** `yes`
 - **Held AI / Mac chain branches (`10`):** `A-231` (`a2c53e2`), `A-231-fix-1` (`189ad76`), `A-235` (`3c3d947`), `A-237` (`a7a059e`), `A-85` (`ef8750b`), `A-86` (`30df693`), `A-87` (`532a59d`), `A-88` (`0af8a03`), `A-88-fix-1` (`24d13dd`), `A-90` (`3ec9d25`)
 - **Withdrawn / historical unmerged branches:** `45`
 
 ### Open Alignment Gates in `android/lead/questions.md`
 
-- 23. Alignment gate for standalone `Start afresh` and `Everything on this phone` briefs `A-379`–`A-381` (plus `checks/A-84-onto-main.md` hand-off note)
-- 24. Alignment gate for live screen-upgrade briefs `A-382`–`A-384` (on `0.2.0` `main`, zero busy files touched)
-- 25. Alignment gate for live screen-upgrade briefs `A-385`–`A-387` (on `0.2.0` `main`, zero busy files touched)
-- 26. Alignment gate for live screen-upgrade briefs `A-388`–`A-390` (on `0.2.0` `main`, zero busy files touched)
-- 27. Alignment gate for final non-busy live screen upgrade `A-391` (`ui/ReviewCardFaces.kt`), and queueing paused to preserve ~23 daily starts
+- None unanswered (`#23`–`#27` answered on `origin/main`; `A-379` and `A-380` explicitly held for Monday).
 
 ### Gated Post-`0.2.0` Pieces (`A-379`–`A-391`)
 
@@ -96,17 +96,17 @@ Generated strictly read-only at `2026-12-11 13:35 UTC` from `/Users/chen/Code/go
 | :--- | :--- | :--- | :--- |
 | **`A-379`** | `42dc808` | Passed: held pending Claude's alignment gate (level 3). | Held for Monday (P-01 §2) |
 | **`A-380`** | `c5ec55d` | Passed: held pending Claude's alignment gate. | Held for Monday (P-01 §2) |
-| **`A-381`** | `28c1bad` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-382`** | `2fc4e51` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-383`** | `00dc5e0` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-384`** | `cbdfa3e` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-385`** | `3269164` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-386`** | `1b2ca9e` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-387`** | `8f489c0` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-388`** | `0dd1862` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-389`** | `d5f2037` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-390`** | `267cad3` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
-| **`A-391`** | `2e3166b` | Passed: held pending Claude's alignment gate. | Audited ALIGNED (Wave 1) |
+| **`A-381`** | `28c1bad` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-382`** | `2fc4e51` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-383`** | `00dc5e0` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-384`** | `cbdfa3e` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-385`** | `3269164` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-386`** | `1b2ca9e` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-387`** | `8f489c0` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-388`** | `0dd1862` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-389`** | `d5f2037` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-390`** | `267cad3` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
+| **`A-391`** | `2e3166b` | Passed: held pending Claude's alignment gate. | Merged into `origin/main` (`cb2230b`, PRs #248–#258) |
 
 ## 4. Vault vs. Repo Drift Signals (`~/vault/Projects/Gofrado/`)
 

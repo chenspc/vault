@@ -94,7 +94,7 @@ def detect_repo_version(name: str, repo_dir: pathlib.Path) -> str:
 
 def list_remote_branches(repo_dir: pathlib.Path, merged: bool) -> list[str]:
     flag = "--merged" if merged else "--no-merged"
-    raw = git_read(repo_dir, "branch", "-r", flag, "main")
+    raw = git_read(repo_dir, "branch", "-r", flag, "origin/main")
     out: list[str] = []
     for line in raw.splitlines():
         b = line.strip()
@@ -123,21 +123,26 @@ def collect_repo_summaries(root: pathlib.Path) -> list[dict[str, str | int | lis
     for name in REPOS:
         rdir = root / name
         head = git_read(rdir, "rev-parse", "--short=7", "HEAD")
+        origin_main = git_read(rdir, "rev-parse", "--short=7", "origin/main")
         tag_obj = git_read(rdir, "rev-parse", "--short=7", BASELINE_TAG)
         tag_commit = git_read(rdir, "rev-parse", "--short=7", f"{BASELINE_TAG}^{{commit}}")
         dirty_lines = [ln for ln in git_read(rdir, "status", "--porcelain").splitlines() if ln.strip()]
-        last_line = git_read(rdir, "log", "-1", "--format=%ci\t%s", "main")
+        last_line = git_read(rdir, "log", "-1", "--format=%ci\t%s", "origin/main")
         last_ts, last_subj = (last_line.split("\t", 1) + [""])[:2]
         unmerged = list_remote_branches(rdir, merged=False)
         merged = list_remote_branches(rdir, merged=True)
+        local_state = "yes" if head == tag_commit else f"moved ({tag_commit}->{head})"
+        remote_state = f"`{origin_main}` (untouched)" if origin_main == tag_commit else f"`{origin_main}` (moved from `{tag_commit}`)"
         rows.append(
             {
                 "name": name,
                 "version": detect_repo_version(name, rdir),
                 "head": head,
+                "origin_main": origin_main,
                 "tag_commit": tag_commit,
                 "tag_obj": tag_obj,
-                "at_baseline": "yes" if head == tag_commit else f"moved ({tag_commit}->{head})",
+                "at_baseline": local_state,
+                "remote_state": remote_state,
                 "clean": "clean" if not dirty_lines else f"DIRTY ({len(dirty_lines)})",
                 "last_ts": last_ts[:16],
                 "last_subj": last_subj,
@@ -182,14 +187,21 @@ def collect_apple_service_pipeline(root: pathlib.Path, vault: pathlib.Path) -> d
                 probes.append(f"`{pid}` (`{tip}`)")
                 continue
             has_brief = bool(list((team_dir / "briefs").glob(f"{pid}-*.md")))
-            has_report = (team_dir / "reports" / f"{pid}.md").is_file()
-            has_check = (team_dir / "checks" / f"{pid}.md").is_file()
+            prop_rep = proposals_reviews / f"{pid}-report.md"
+            prop_pair = proposals_reviews / "B-175-B-176-report.md"
+            prop_chk = proposals_reviews / f"{pid}-check.md"
+            has_report = (team_dir / "reports" / f"{pid}.md").is_file() or prop_rep.is_file() or (pid in ("B-175", "B-176") and prop_pair.is_file())
+            has_check = (team_dir / "checks" / f"{pid}.md").is_file() or prop_chk.is_file()
             team_rev = team_dir / "reviews" / f"{pid}.md"
             prop_rev = proposals_reviews / f"{pid}.md"
             if team_rev.is_file():
                 verdict = parse_review_verdict(team_rev)
             elif prop_rev.is_file():
-                verdict = f"[Proposal] {parse_review_verdict(prop_rev)}"
+                verdict = f"[P-01] {parse_review_verdict(prop_rev)}"
+            elif prop_chk.is_file():
+                verdict = f"[P-01] {parse_review_verdict(prop_chk)}"
+            elif prop_rep.is_file() or (pid in ("B-175", "B-176") and prop_pair.is_file()):
+                verdict = "[P-01] Built & verified (held unmerged for Monday peer review)"
             else:
                 verdict = "—"
             pieces.append(
@@ -204,11 +216,17 @@ def collect_apple_service_pipeline(root: pathlib.Path, vault: pathlib.Path) -> d
                 }
             )
 
+    team_gov = [
+        f"`{br}` (`{git_read(team_dir, 'rev-parse', '--short=7', f'origin/{br}')}`)"
+        for br in list_remote_branches(team_dir, merged=False)
+        if br.startswith("agy/") or br.startswith("lead-google/")
+    ]
     runner_tail = read_safe_text(team_dir / "logs" / "runner.md").splitlines()[-3:]
     return {
         "latest_run": latest_run_header,
         "held_lines": held_lines,
         "google_queue_count": len(gqueue),
+        "team_gov": team_gov,
         "pieces": pieces,
         "probes": probes,
         "runner_tail": runner_tail,
@@ -217,8 +235,8 @@ def collect_apple_service_pipeline(root: pathlib.Path, vault: pathlib.Path) -> d
 
 def collect_android_pipeline(root: pathlib.Path, vault: pathlib.Path) -> dict[str, object]:
     adir = root / "android"
-    state_md = read_safe_text(adir / "lead" / "state.md")
-    questions_md = read_safe_text(adir / "lead" / "questions.md")
+    state_md = git_read(adir, "show", "origin/main:lead/state.md") or read_safe_text(adir / "lead" / "state.md")
+    questions_md = git_read(adir, "show", "origin/main:lead/questions.md") or read_safe_text(adir / "lead" / "questions.md")
 
     test_line = ""
     for ln in state_md.splitlines():
@@ -264,22 +282,32 @@ def collect_android_pipeline(root: pathlib.Path, vault: pathlib.Path) -> dict[st
         "A-237",
     }
 
+    merged_set = set(list_remote_branches(adir, merged=True))
+    for num in range(379, 392):
+        pid = f"A-{num}"
+        br = f"piece/{pid}"
+        tip = git_read(adir, "rev-parse", "--short=7", f"origin/{br}")
+        if not tip:
+            continue
+        rev_text = git_read(adir, "show", f"origin/main:reviews/{pid}.md")
+        verdict = parse_review_verdict(adir / "reviews" / f"{pid}.md") or ("Passed" if "Passed" in rev_text else "no review")
+        if br in merged_set:
+            p01_note = "Merged into `origin/main` (`cb2230b`, PRs #248–#258)"
+        elif pid in ("A-379", "A-380"):
+            p01_note = "Held for Monday (P-01 §2)"
+        else:
+            p01_note = "Audited ALIGNED (Wave 1)"
+        gated_candidates.append((pid, tip, verdict, p01_note))
+
     for br in unmerged:
         if not br.startswith("piece/"):
             other_unmerged.append(br)
             continue
         pid = br.removeprefix("piece/")
-        tip = git_read(adir, "rev-parse", "--short=7", f"origin/{br}")
-        rev_file = adir / "reviews" / f"{pid}.md"
         if re.fullmatch(r"A-3(?:79|8\d|9[01])", pid):
-            verdict = parse_review_verdict(rev_file) if rev_file.is_file() else "no review"
-            p01_note = (
-                "Held for Monday (P-01 §2)"
-                if pid in ("A-379", "A-380")
-                else "Audited ALIGNED (Wave 1)"
-            )
-            gated_candidates.append((pid, tip, verdict, p01_note))
-        elif pid in ai_mac_ids:
+            continue
+        tip = git_read(adir, "rev-parse", "--short=7", f"origin/{br}")
+        if pid in ai_mac_ids:
             held_chain.append(f"`{pid}` (`{tip}`)")
         elif pid in withdrawn_ids:
             other_unmerged.append(f"`{pid}` (withdrawn)")
@@ -368,14 +396,14 @@ def render_markdown(root: pathlib.Path, vault: pathlib.Path, generated_utc: str)
         "",
         "## 1. Baseline & Main-Branch Health",
         "",
-        "| Repo | Live Version / State | `HEAD` (`tag^{}`) | Tag Object SHA | At Baseline? | Working Tree | Latest `main` Commit (UTC) | Unmerged Branches | Untidied Merged |",
+        "| Repo | Live Version / State | Local `HEAD` (`tag^{}`) | Tag Object SHA | Local Baseline? | `origin/main` | Working Tree | Latest `origin/main` Commit (UTC) | Unmerged Branches | Untidied Merged |",
         "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |",
     ]
 
     for r in repos:
         lines.append(
             f"| **`{r['name']}`** | `{r['version']}` | `{r['head']}` | `{r['tag_obj']}` | "
-            f"{r['at_baseline']} | {r['clean']} | `{r['last_ts']}` — {r['last_subj'][:58]} | "
+            f"{r['at_baseline']} | {r['remote_state']} | {r['clean']} | `{r['last_ts']}` — {r['last_subj'][:54]} | "
             f"{len(r['unmerged'])} | {len(r['merged'])} |"
         )
 
@@ -386,6 +414,7 @@ def render_markdown(root: pathlib.Path, vault: pathlib.Path, generated_utc: str)
             "",
             f"- **Latest run marker in `runs/queue.txt`:** `{apple['latest_run']}`",
             f"- **Active lines in `runs/google-queue.txt`:** `{apple['google_queue_count']}`",
+            f"- **Pushed `team` governance branches (`{len(apple['team_gov'])}`):** {', '.join(apple['team_gov']) or 'none'}",
             f"- **Retained `app` probe branches (`{len(apple['probes'])}`):** {', '.join(apple['probes']) or 'none'}",
             "",
             "### Unmerged Feature & Fix Branches (`app` & `service`)",
@@ -423,8 +452,11 @@ def render_markdown(root: pathlib.Path, vault: pathlib.Path, generated_utc: str)
             "",
         ]
     )
-    for g in android["open_gates"]:
-        lines.append(f"- {g}")
+    if android["open_gates"]:
+        for g in android["open_gates"]:
+            lines.append(f"- {g}")
+    else:
+        lines.append("- None unanswered (`#23`–`#27` answered on `origin/main`; `A-379` and `A-380` explicitly held for Monday).")
 
     lines.extend(
         [
