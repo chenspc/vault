@@ -11,16 +11,16 @@ tags:
 
 # Gofrado Five-Repo Read-Only Snapshot (2026-12-11)
 
-Generated strictly read-only at `2026-12-11 17:31 UTC` from `/Users/chen/Code/gofrado-transition` and `/Users/chen/vault` under [[2026-12-11-P01-peer-charter|P-01 Peer Charter]].
+Generated strictly read-only at `2026-12-11 23:21 UTC` from `/Users/chen/Code/gofrado-transition` and `/Users/chen/vault` under [[2026-12-11-P01-peer-charter|P-01 Peer Charter]].
 
 ## 1. Baseline & Main-Branch Health
 
 | Repo | Live Version / State | Local `HEAD` (`tag^{}`) | Tag Object SHA | Local Baseline? | `origin/main` | Working Tree | Latest `origin/main` Commit (UTC) | Unmerged Branches | Untidied Merged |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
 | **`android`** | `0.2.0` | `083762d` | `8bc4408` | yes | `f74c962` (moved from `083762d`) | clean | `2026-12-11 16:28` — Merge pull request #261 from gofrado/lead/2026-12-11 | 57 | 198 |
-| **`app`** | `0.59.0 (5900)` | `87078f2` | `d0d4adc` | yes | `87078f2` (untouched) | clean | `2026-12-09 13:34` — V-35: the app is 0.59.0 (5900) | 24 | 13 |
+| **`app`** | `0.59.0 (5900)` | `87078f2` | `d0d4adc` | yes | `87078f2` (untouched) | clean | `2026-12-09 13:34` — V-35: the app is 0.59.0 (5900) | 25 | 13 |
 | **`runs`** | `UNTIL 2026-12-09 14:07 (no STOP)` | `778e860` | `545754a` | yes | `778e860` (untouched) | clean | `2026-12-09 14:07` — Run 24 closed at 14:07: UNTIL set to the close | 0 | 0 |
-| **`service`** | `0.54.0` | `8da4ac4` | `b7cb21a` | yes | `8da4ac4` (untouched) | clean | `2026-12-09 11:38` — V-34: the service is 0.54.0 | 8 | 5 |
+| **`service`** | `0.54.0` | `8da4ac4` | `b7cb21a` | yes | `8da4ac4` (untouched) | clean | `2026-12-09 11:38` — V-34: the service is 0.54.0 | 9 | 5 |
 | **`team`** | `1801 runner log lines` | `9939ecd` | `3b62e19` | yes | `9939ecd` (untouched) | clean | `2026-12-09 14:11` — Run 24 (closed): the app's merge read, 14:11 | 2 | 0 |
 
 ## 2. Apple & Service Workshop Pipeline (`team`, `runs`, `app`, `service`)
@@ -43,6 +43,7 @@ Generated strictly read-only at `2026-12-11 17:31 UTC` from `/Users/chen/Code/go
 | `app` | **`C-41-fix-2`** | `05569a9` | yes | yes | yes | Passes (level 3): with it C-41 is no longer held. The id's form stands, by my reading. Not to b… |
 | `app` | **`C-44`** | `d54856e` | yes | yes | yes | — |
 | `app` | **`C-47`** | `ba2d57b` | yes | yes | yes | [P-01] Complete — Passed (Level 2), ready for Monday's join. |
+| `app` | **`C-47-fix-1`** | `e8705fe` | no | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
 | `app` | **`C-67`** | `6b033af` | yes | yes | held/no | — |
 | `app` | **`C-68`** | `5b754cb` | yes | yes | held/no | — |
 | `app` | **`C-71`** | `5028f85` | yes | yes | yes | Passes, with a check to add: C-71-fix-1. `app` `piece/C-71` on `piece/C-41-fix-1`: bare run 150… |
@@ -57,6 +58,7 @@ Generated strictly read-only at `2026-12-11 17:31 UTC` from `/Users/chen/Code/go
 | `service` | **`B-174`** | `f5b0f75` | yes | yes | yes | [P-01] Passes (Level 2), ready for Monday's join. (`Reviewed-by: agy`) |
 | `service` | **`B-175`** | `65852d1` | no | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
 | `service` | **`B-176`** | `60c54ba` | no | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
+| `service` | **`B-177`** | `0fa1c7a` | no | yes | held/no | [P-01] Built & verified (held unmerged for Monday peer review) |
 | `service` | **`D-24`** | `54e93ce` | yes | yes | yes | Passes, with checks to add (level 3). `service` `piece/D-24`, tip `54e93ce`, one commit on `pie… |
 | `service` | **`D-24-fix-1`** | `ed6e76d` | yes | yes | yes | Passed. On the reviewer's check: 3766 passed, 1 skipped, 0 failed (3763 + 3); each fault plante… |
 
