@@ -1,6 +1,6 @@
 # Gofrado `OcrPageCleanup` Pure-Logic Specification
 
-**Status:** Draft for L3 review (rev 3 — adds `BookLayoutProfile` overrides, deterministic Local Judge scoring/routing, and cloud-to-local box alignment calibration)
+**Status:** Draft for L3 review (rev 4 — adds Stage 2A intra-line gap splitting and Stage 2B asymmetric `PARTIAL_FACING_PAGE` selection)
 **Scope:** Cross-platform deterministic text-cleanup, judging, and per-book calibration engine shared between Swift (`app`) and Kotlin (`android`).
 **Zero-dependency guarantee:** No UI framework, no Vision/ML Kit imports, no network calls, and no system locale dependencies inside `OcrPageCleanup` or `BookLayoutCalibrator`. Platform adapters convert native OCR outputs into `OcrPageInput` and inject a deterministic `DictionaryOracle`.
 
@@ -87,8 +87,8 @@ interface DictionaryOracle {
 }
 ```
 
-- `active_region`: `"FULL"` | `"LEFT"` | `"RIGHT"`.
-- `dropped_lines[].reason`: `"OTHER_PAGE"` | `"EDGE_BLEED"` | `"SIDE_MARGIN"` | `"SPLIT_BASELINE_HEADER"` | `"SPLIT_BASELINE_FOOTER"` | `"PAGE_NUMBER"` | `"BOOK_METADATA_HEADER"` | `"BOOK_METADATA_FOOTER"` | `"RUNNING_HEADER"` | `"RUNNING_FOOTER"` | `"FOOTNOTE_EXCLUDED"`.
+- `active_region`: `"FULL"` | `"LEFT"` | `"RIGHT"` | `"CENTER"`.
+- `dropped_lines[].reason`: `"OTHER_PAGE"` | `"PARTIAL_FACING_PAGE"` | `"EDGE_BLEED"` | `"SIDE_MARGIN"` | `"SPLIT_BASELINE_HEADER"` | `"SPLIT_BASELINE_FOOTER"` | `"PAGE_NUMBER"` | `"BOOK_METADATA_HEADER"` | `"BOOK_METADATA_FOOTER"` | `"RUNNING_HEADER"` | `"RUNNING_FOOTER"` | `"FOOTNOTE_EXCLUDED"`.
 - `escalation.mode`: `"NONE"` | `"FAST_VLM_CROP"` | `"FAST_VLM_FULL_PAGE"` | `"FRONTIER_VLM"`.
 - `escalation.reasons[]`: `"LOW_WORD_CONFIDENCE"` | `"LOW_SENTENCE_CONFIDENCE"` | `"CORRECTION_MISMATCH"` | `"CANDIDATE_DISAGREEMENT"` | `"SEVERE_SKEW"` | `"LOW_GLYPH_HEIGHT"` | `"NON_PROSE_DENSITY"` | `"OPTICAL_HARD_BOOK"` | `"INLINE_NOISE_SPLICE"` | `"HIGH_OOV_RATE"` | `"BOUNDARY_INCOHERENCE"` | `"MARGINAL_CONFIDENCE"` | `"HEADWORD_UNVERIFIED"`.
 
@@ -125,17 +125,56 @@ Resolve `EffectiveThresholds` from `layout_profile?.overrides` before Stage 2:
 3. Compute `h_med` = median working `line.box.height` and `w_med` = median working `line.box.width`.
 4. Stages 2–5 operate strictly on working (deskewed) coordinates and `working_tap`.
 
-### Stage 2: Spine Gutter Splitter & Frozen Bounds
-1. Project every word onto `bins[0..99]` (`start = clamp(floor(x * 100), 0, 99)`, `end = clamp(floor((x + width) * 100), 0, 99)`).
-2. Find the longest contiguous run of empty bins (`bins[i] == 0`) inside `35..65`.
-3. A valid **spine gutter** exists if run width `>= 3` bins AND at least `25%` of total word count has box center strictly left of `gutter_x` AND at least `25%` strictly right of `gutter_x`.
-4. If a gutter exists:
-   - `gutter_x = (runStart + runEnd + 1) / 200.0`.
-   - Split spanning lines into `{line.id}_L` and `{line.id}_R` by word center `x + width / 2.0`, recomputing both working and original line boxes.
-   - If `working_tap != null`, set `active_region = "LEFT"` if `working_tap.x < gutter_x` else `"RIGHT"`, dropping opposite-side lines as `OTHER_PAGE`.
-   - Else set `active_region = "FULL"` and process `LEFT` then `RIGHT`.
-5. **Freeze `page_bounds`:** Compute `minX`, `maxX`, `minY`, `maxY`, `pageHeight = maxY - minY`, `col_left` (median working `box.x`), `col_right` (median working `box.x + box.width`), and `col_width = max(col_right - col_left, 0.001)` across surviving lines in `active_region`. Never recompute `page_bounds` during Stage 3.
-6. **Full-page eligibility flag:** Set `is_full_page = (surviving_lines.size >= 12 && pageHeight >= 0.55)`.
+### Stage 2: Intra-Line Gap Splitting, Gutter Detection & Dominant-Column Lock
+
+#### Stage 2A: Intra-Line Gap Splitting
+Breaks OCR lines that erroneously glue facing-page words onto the main page across a spine gap before histogram projection.
+
+1. Define `split_gap = max(3.5 * h_med, 0.05)`.
+2. For each non-empty line, sort its words by working `box.x` ascending (tie-break by `id` ascending).
+3. Scan consecutive word pairs `(w[k], w[k+1])`. Start a new segment whenever horizontal gap `w[k+1].box.x - (w[k].box.x + w[k].box.width) >= split_gap`.
+4. If a line splits into `S >= 2` segments:
+   - Assign deterministic IDs: `{line.id}_L` and `{line.id}_R` when `S == 2`; `{line.id}_S1` .. `{line.id}_S{S}` when `S >= 3`.
+   - Recompute each segment's working `box` and original (undeskewed) `box` as the tight bounding union of its member words; inherit `angle_deg` and mean word `confidence`.
+5. Recompute `w_med` = median working `line.box.width` across the post-split line list.
+
+#### Stage 2B: Symmetric Spread vs. Asymmetric Partial Facing-Page Filter
+1. Project every word in all post-split lines onto `bins[0..99]`:
+   - `start = clamp(floor(w.box.x * 100), 0, 99)`
+   - `end = clamp(floor((w.box.x + w.box.width) * 100), 0, 99)`
+   - Increment `bins[i]` for `i` in `start..end`.
+2. **Symmetric Two-Page Spread check (center band `35..65`):**
+   - Find the longest contiguous empty run (`bins[i] == 0`) inside `35..65`.
+   - If run width `>= 3` bins AND at least `25%` of total words have box center strictly left of `gutter_x` AND at least `25%` strictly right of `gutter_x`:
+     - Set `gutter_x = (runStart + runEnd + 1) / 200.0`.
+     - Split any remaining line spanning `gutter_x` into `{line.id}_L` and `{line.id}_R` by word center `x + width / 2.0`.
+     - If `working_tap != null`, set `active_region = "LEFT"` if `working_tap.x < gutter_x` else `"RIGHT"`, dropping opposite-side lines as `OTHER_PAGE`.
+     - Else set `active_region = "FULL"` and process `LEFT` then `RIGHT`.
+     - Skip Step 3 and proceed to Step 4.
+3. **Asymmetric Facing-Page Bleed check (when Step 2 did not fire):**
+   - Find all maximal contiguous empty runs (`bins[i] == 0`) of width `>= 3` bins whose midpoint `v_x = (runStart + runEnd + 1) / 200.0` falls in `[0.10, 0.90]`.
+   - If at least one such valley exists:
+     - Split any line still straddling a valley `v_x` into `{line.id}_L` and `{line.id}_R` by word center.
+     - Partition lines into horizontal clusters separated by those valley midpoints (by line working center `x + width / 2.0`).
+     - Form `candidate_clusters` = clusters with `word_count >= 3` AND `cluster_width >= 0.05` (smaller slivers remain untouched for Stage 3 `EDGE_BLEED`).
+     - If `candidate_clusters.size >= 2`:
+       - Score each candidate cluster `C`:
+         - `center_x = (C.minX + C.maxX) / 2.0`
+         - `center_weight = max(0.25, 1.0 - abs(center_x - 0.50))`
+         - `score(C) = Double(C.word_count) * C.cluster_width * center_weight`
+       - Pick `dominant` = highest `score(C)` (tie-break: `abs(center_x - 0.50)` asc, then `C.minX` asc).
+       - Mark any other candidate cluster `C` as `PARTIAL_FACING_PAGE` if ALL hold:
+         - Outer flank contact: `(C.maxX <= dominant.minX && C.minX <= 0.06)` OR `(C.minX >= dominant.maxX && C.maxX >= 0.94)`.
+         - Clearly partial: `C.word_count < 0.50 * dominant.word_count` OR `C.cluster_width < 0.50 * dominant.cluster_width`.
+       - **Selection & drop rule (when at least one `PARTIAL_FACING_PAGE` exists):**
+         - If `working_tap != null` and `working_tap` lands inside a `PARTIAL_FACING_PAGE` cluster `C_tap`, lock onto `C_tap` (`active_region = "LEFT"` if left of `dominant` else `"RIGHT"`, `gutter_x` = valley between `C_tap` and `dominant`) and drop all other clusters as `OTHER_PAGE`.
+         - Else lock onto `dominant`, drop all lines in every `PARTIAL_FACING_PAGE` cluster (sorted by working `box.y`, `box.x`, `id`) with reason `"PARTIAL_FACING_PAGE"`, and set:
+           - Left bleed only dropped → `active_region = "RIGHT"`, `gutter_x` = valley separating left bleed and `dominant`.
+           - Right bleed only dropped → `active_region = "LEFT"`, `gutter_x` = valley separating `dominant` and right bleed.
+           - Both left and right bleeds dropped → `active_region = "CENTER"`, `gutter_x = null`.
+4. **Freeze `page_bounds` & full-page flag:**
+   - Compute `minX`, `maxX`, `minY`, `maxY`, `pageHeight = maxY - minY`, `col_left` (median working `box.x`), `col_right` (median working `box.x + box.width`), and `col_width = max(col_right - col_left, 0.001)` across surviving lines in `active_region`. Never recompute `page_bounds` during Stage 3.
+   - Set `is_full_page = (surviving_lines.size >= 12 && pageHeight >= 0.55)`.
 
 ### Stage 3: Edge Bleed, Learned Margins, Headers/Footers & Footnotes
 Classify surviving lines in `active_region` in this exact precedence order (skip already-dropped lines):
@@ -289,7 +328,7 @@ The cloud VLM returns clean text buckets only—never coordinates or threshold g
 ```
 
 ### 5.2 Deterministic Text Similarity & Box Alignment
-Operate on the Stage 1B deskewed lines inside `active_region` (ignoring lines already dropped as `OTHER_PAGE` or `EDGE_BLEED`).
+Operate on the Stage 1B deskewed lines inside `active_region` (ignoring lines already dropped as `OTHER_PAGE`, `PARTIAL_FACING_PAGE`, or `EDGE_BLEED`).
 
 1. **Normalization (`normText`):** Unicode NFC → lowercase → replace non-alphanumeric chars (except internal `'` and `-`) with spaces → collapse whitespace → trim.
 2. **Character similarity (`charSim(a, b)`):**
@@ -350,11 +389,11 @@ Let `bodyLines` = all `BODY` + `BODY_GLYPH_ERROR` lines.
 2. **Unicode code-point edit distance:** Compute Levenshtein distance over **Unicode scalar values** (`String.unicodeScalars` in Swift; `String.codePoints().toArray()` in Kotlin), NOT UTF-16 code units or grapheme clusters.
 3. **Nearest-rank percentile & median:** For even-length medians average indices `(n/2 - 1)` and `n/2`; for percentiles use `clamp(ceil(p / 100.0 * n) - 1, 0, n - 1)`.
 4. **Sort stability:** Always tie-break by `working_box.y`, then `working_box.x`, then `id` lexicographically.
-5. **Backward-compatible fixture runner:** `TC-01`–`TC-12` assert core fields (`active_region`, `gutter_x`, `body_lines`, `dropped_lines`, `selection`, `escalation.should_escalate`, `escalation.reasons`, `escalation.crop_box`); `TC-13`–`TC-14` additionally assert `escalation.mode`, `escalation.risk_score`, and `BookLayoutCalibrator` outputs.
+5. **Backward-compatible fixture runner:** `TC-01`–`TC-12` assert core fields (`active_region`, `gutter_x`, `body_lines`, `dropped_lines`, `selection`, `escalation.should_escalate`, `escalation.reasons`, `escalation.crop_box`); `TC-13`–`TC-15` additionally assert `is_full_page`, `escalation.mode`, `escalation.risk_score`, and `BookLayoutCalibrator` outputs.
 
 ---
 
-## 7. Fourteen Unit Test Cases (`TC-01` through `TC-14`)
+## 7. Fifteen Unit Test Cases (`TC-01` through `TC-15`)
 
 | ID | Scenario | Key Fixture Setup | Expected Behavior & Assertions |
 |---|---|---|---|
@@ -370,14 +409,15 @@ Let `bodyLines` = all `BODY` + `BODY_GLYPH_ERROR` lines.
 | **TC-10** | Smart-glasses low glyph height & skew clamp | `11.3 px` height, `angle_deg = 15.5`, near top edge. | `should_escalate = true`, `mode = "FAST_VLM_CROP"`, raw `crop_box.y = 0.0`. |
 | **TC-11** | Tilted capture (`+8.0°`) split-baseline header | `H1a` (`"142"`) + `H1b` (`"Chapter Four"`) tilted below `L1`. | Stage 1B deskews `-8.0°`; both dropped as `SPLIT_BASELINE_HEADER`. |
 | **TC-12** | Tight crop active-book metadata header | Uniform spacing `"The Art of Memory — Yates"` above `L1`. | `H1` dropped (`BOOK_METADATA_HEADER`); `L1` preserved via frozen `page_bounds`. |
-| **TC-13a/b** | **Local Judge inline splice & OOV threshold** | `13a`: uncalibrated full page with spliced `"thought 142 MEMORY continued"`; `13b`: 10-word sentence with 3 garbled OOV tokens (`oov_rate = 0.30`). | `13a`: `INLINE_NOISE_SPLICE`, `mode = "FAST_VLM_FULL_PAGE"`, `crop_box = null`; `13b`: `HIGH_OOV_RATE`, `risk_score = 0.55`, `mode = "FAST_VLM_CROP"`. |
-| **TC-14** | **2-page cloud-to-local alignment & consensus calibration** | Full-page book with tight header `"ARCHIVAL NOTES"` at `1.15 * h_med` gap (missed by `1.8` default). Feed Page 1 + Page 2 cloud extractions into `BookLayoutCalibrator`, then run Page 3 locally. | After Page 1: `overrides.header_gap_ratio = null` (consensus guard). After Page 2: `header_gap_ratio = 1.035`, `learned_margin_patterns = ["ARCHIVAL NOTES"]`. Page 3 drops header locally with `should_escalate = false`, `mode = "NONE"`. |
+| **TC-13a/b** | Local Judge inline splice & OOV threshold | `13a`: uncalibrated full page with spliced `"thought 142 MEMORY continued"`; `13b`: 10-word sentence with 3 garbled OOV tokens (`oov_rate = 0.30`). | `13a`: `INLINE_NOISE_SPLICE`, `mode = "FAST_VLM_FULL_PAGE"`, `crop_box = null`; `13b`: `HIGH_OOV_RATE`, `risk_score = 0.55`, `mode = "FAST_VLM_CROP"`. |
+| **TC-14** | 2-page cloud-to-local alignment & consensus calibration | Full-page book with tight header `"ARCHIVAL NOTES"` at `1.15 * h_med` gap (missed by `1.8` default). Feed Page 1 + Page 2 cloud extractions into `BookLayoutCalibrator`, then run Page 3 locally. | After Page 1: `overrides.header_gap_ratio = null` (consensus guard). After Page 2: `header_gap_ratio = 1.035`, `learned_margin_patterns = ["ARCHIVAL NOTES"]`. Page 3 drops header locally with `should_escalate = false`, `mode = "NONE"`. |
+| **TC-15** | Close portrait capture with asymmetric facing-page bleed | Dominant right page (`x: 0.265..0.925`, 20 words) plus wide left-page bleed (`x: 0.005..0.185`, 8 words) with two spanning lines (`L2`, `L4`) glued across `0.080` spine gap. | Stage 2A splits `L2`→`L2_L`/`L2_R` and `L4`→`L4_L`/`L4_R`; Stage 2B detects valley at `0.225`, locks `active_region = "RIGHT"`, drops `B1`, `L2_L`, `B3`, `L4_L` as `PARTIAL_FACING_PAGE`; right-page sentence extracts cleanly with `should_escalate = false`. |
 
 ---
 
 ## 8. Recommended Planted-Fault Verification Checks (L1 Peer Check)
 
-Verify the Swift and Kotlin test suites catch at least these 8 planted faults:
+Verify the Swift and Kotlin test suites catch at least these 9 planted faults:
 1. Remove `L3` gutter line splitting → **TC-01** must fail.
 2. Remove the `oracle.containsWord(suffix)` guard on the compound-prefix rule → **TC-06** must fail.
 3. Strip `e.g.` or `Dr.` from the abbreviation exclusion set → **TC-08** must fail.
@@ -386,3 +426,4 @@ Verify the Swift and Kotlin test suites catch at least these 8 planted faults:
 6. Recompute `page_bounds` after dropping `H1` in Stage 3 → **TC-12** must fail.
 7. Remove the `oov_count >= 2` guard on `HIGH_OOV_RATE` → **TC-07** must fail (false escalation on a single rare vocabulary word).
 8. Lower the consensus threshold in `BookLayoutCalibrator` from `>= 2` full pages to `>= 1` → **TC-14** Page 1 assertion must fail.
+9. Disable Stage 2A intra-line gap splitting or restrict Stage 2B valleys strictly to bins `35..65` → **TC-15** must fail.
