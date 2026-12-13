@@ -1,6 +1,6 @@
 ---
 type: ai-project
-sequence: 15
+sequence: 19
 domain: "[[Production LLMOps]]"
 status: queued
 difficulty: intermediate

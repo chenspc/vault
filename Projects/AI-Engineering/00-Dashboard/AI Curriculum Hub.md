@@ -22,6 +22,10 @@ tags:
 - [[Regulated Domains]]
 - [[Multimodal & Voice]]
 - [[Production LLMOps]]
+- [[3D Printing & Hardware Prototyping]]
+
+## Hardware & Printer Profile
+- [[Bambu Lab H2C Profile & Tolerances]]
 
 ## Reference Repositories
 - [[generative-ai-for-beginners]]
@@ -32,6 +36,10 @@ tags:
 - [[system-prompts-and-models-of-ai-tools]]
 - [[learn-agentic-ai]]
 - [[learnopencv]]
+- [[mcp-build123d]]
+- [[BambuForge]]
+- [[awesome-bambu-lab]]
+- [[TRELLIS.2]]
 
 ## Quick Setup Note
 - Uses `type: ai-project` in frontmatter so this tracker works anywhere inside an existing Obsidian vault without colliding with other notes.
