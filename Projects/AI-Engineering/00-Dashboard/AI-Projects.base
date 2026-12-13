@@ -1,0 +1,51 @@
+filters:
+  and:
+    - type == "ai-project"
+    - file.ext == "md"
+properties:
+  sequence:
+    displayName: "#"
+  domain:
+    displayName: Domain
+  status:
+    displayName: Status
+  difficulty:
+    displayName: Difficulty
+  stack:
+    displayName: Stack
+  completed:
+    displayName: Completed
+views:
+  - type: table
+    name: Build Sequence
+    order:
+      - sequence
+      - file.name
+      - domain
+      - status
+      - difficulty
+      - stack
+      - completed
+    sort:
+      - property: sequence
+        direction: ASC
+  - type: kanban
+    name: Progress Board
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - sequence
+      - file.name
+      - domain
+      - difficulty
+  - type: cards
+    name: Domain Cards
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - sequence
+      - file.name
+      - status
+      - stack
