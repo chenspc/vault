@@ -6,7 +6,7 @@ tags:
   - 3d-printing
   - bambu-h2c
 ---
-
+	
 # Bambu Lab H2C — Design Constraints & Calibrated Tolerances
 
 Use this note as the single source of truth that your AI CAD agents (and Antigravity `AGENTS.md`) read before generating any geometry or `.3mf` assembly.
