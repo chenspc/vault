@@ -15,11 +15,11 @@ Written after 01:30 by the Claude lead of the Monday rejoin (https://claude.ai/c
 
 ## Your steps
 
-- [ ] Merge (`main` has not moved, so it fast-forwards):
+- [x] Merge (`main` has not moved, so it fast-forwards):
   `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git fetch origin && git merge --ff-only origin/piece/V-37 && git push origin main`
 - [ ] Test, if you like: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && source ~/.venvs/duo-service/bin/activate && pip install -e ".[dev]" && pytest` (expect 3,802 passed, none failed)
-- [ ] Deploy: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh` (expect "Version 0.54.1")
-- [ ] Tell me "service merged" and I read the merge
+- [x] Deploy: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh` (expect "Version 0.54.1")
+- [x] Tell me "service merged" and I read the merge: read at 01:33+, `main` is `5c930317` (V-37), 0.54.1; all eight branches are inside `main`, so the tidy line below is safe
 
 **Tidy, when you like, after the merge** (each wholly inside `main` once merged; I check before you run it):
 ```
@@ -28,7 +28,7 @@ cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && g
 
 ## Must try
 
-- [ ] "Test connection" in the app's Settings. Right: "Connected to Gofrado on your Mac 0.54.1."
+- [x] "Test connection" in the app's Settings. Right: "Connected to Gofrado on your Mac 0.54.1."
 
 ## Try later
 
