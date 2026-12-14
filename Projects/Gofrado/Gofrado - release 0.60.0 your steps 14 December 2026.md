@@ -16,16 +16,19 @@ Written after 01:38 by the Claude lead of the Monday rejoin (https://claude.ai/c
 
 ## Your steps: the app
 
-- [ ] Merge (a fast-forward of 29 commits; 0 private addresses, counted; the project file, `Info.plist` and the entitlements are not touched):
+- [x] Merge (a fast-forward of 29 commits; 0 private addresses, counted; the project file, `Info.plist` and the entitlements are not touched):
   ```
   cd /Users/chen/Code/Duo && git fetch origin && git merge --ff-only origin/piece/V-36 && git push origin main
   ```
-- [ ] The push prints "Bypassed rule violations for refs/heads/main": your own account going through the lock
-- [ ] `cd /Users/chen/Code/Duo && sh Checks/version.sh` (it says 0.60.0 (6000))
-- [ ] `cd /Users/chen/Code/Duo && sh Checks/build.sh mac clean` (it ends with 0 errors, 0 warnings)
-- [ ] `cd /Users/chen/Code/Duo && sh Checks/build.sh watch` (the watcher again)
-- [ ] In Xcode, run Gofrado on the iPhone. Once it is on the phone, press Stop in Xcode and open Gofrado from the Home screen
-- [ ] Tell me "app merged" and I read the merge
+- [x] The push prints "Bypassed rule violations for refs/heads/main": your own account going through the lock
+- [x] `cd /Users/chen/Code/Duo && sh Checks/version.sh` (it says 0.60.0 (6000))
+- [x] `cd /Users/chen/Code/Duo && sh Checks/build.sh mac clean` (it ends with 0 errors, 0 warnings)
+- [x] `cd /Users/chen/Code/Duo && sh Checks/build.sh watch` (the watcher again)
+- [x] In Xcode, run Gofrado on the iPhone. Once it is on the phone, press Stop in Xcode and open Gofrado from the Home screen
+- [x] Tell me "app merged" and I read the merge
+
+> [!NOTE] Claude
+> After 01:49. Read on GitHub: `main` of `app` is `a3bc73b8`, V-36's tip itself (a fast-forward, no merge commit); `Config/Version.xcconfig` says 0.60.0 (6000). The tidy line below is safe. Not seen by me: your build and the Must try lines.
 
 **Tidy, when you like, after the merge** (16 branches, each wholly inside `piece/V-36`, checked after 01:38):
 ```
