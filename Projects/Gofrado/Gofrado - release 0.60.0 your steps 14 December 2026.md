@@ -41,6 +41,8 @@ All in "On this iPhone (try-out)", on the iPhone, with Tailscale off. Made-up no
 
 **Capture from reading notes (C-40)**
 - [ ] "Capture", then "Capture from reading notes". Type a page number of a book in front of you and three words: two from that page (spell one wrong by a letter) and one not on it, as `12 word, word, word`. Tap "Find". Right: each word under "Page 12" (your number), each with "No photo has been taken of its page."
+> 1. I don't think there is a quick way to tap "Capture from reading notes" except for going "Library -> select a book -> Scanned pages -> Capture from reading notes". So this is not accessible from the "Capture" tab. We need to in the future improved this in the capture page re-design. 
+> 2. One of the words has "no photo has been taken of its page", the other "not on page 12: found on page 85.", the other
 - [ ] "Take a photo of page 12", photograph the page, then the camera's own button to save it (allow the camera if asked). Right: "2 of 3 words found."; the two words ticked with their sentences; the misspelt one with "Noted as … found by a near spelling, so check it." in orange; the third unticked with "Not found on this page. Check the spelling, or take the photo of the page again."
 - [ ] "Source", a book under "Your books", "Done", then "Capture 2 words". Right: "2 captured" and the ticks cleared; "Captured words" lists both with their sentences; Photos has nothing new
 
