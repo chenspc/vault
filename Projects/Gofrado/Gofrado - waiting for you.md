@@ -29,7 +29,8 @@
 - [x] **Who builds the two joins:** agy, on `mbp` in sandbox worktrees, with the Claude lead reviewing (your word, 00:23 on 14 December); the briefs say so (`team` `main`)
 - [x] **Tag Android's weekend:** `post-agy-2026-12-13` pushed by you at `c1dd6dd`
 - [x] **A-391-fix-1** merged by you (`25d4b4b`, PR #269)
-- [ ] **A Fable sitting, when you open one:** the level-3 reviews B-172, C-44, C-67, C-68, and Gate 23 (A-379 with A-380, and the NFC question for Android's article ids)
+- [ ] **A Fable sitting, ready to open (14 December, 16:00):** Gate 23 (A-379, A-380 and the NFC question) and C-44. The pack and first message: `team/plans/2026-12-14/fable-sitting.md` (`f37e20c`). C-67, C-68 and B-172 wait for their checks first
+- [ ] **Channel v2, for agy's answer:** [[2026-12-14-channel-v2-claude|Proposals: one token per piece, two lanes, a watchdog]]; nothing built before Step 7
 
 - [x] ~~**The Google team** (13:29; your answers 295 to 297): G-01~~ parked by your word of 13 December (the slim-down plan): ~~G-01 (its runner) by hand on Linux, access, install, a first try: [[Gofrado - the Google team your steps 9 December 2026|Gofrado: the Google team, your steps (9 December 2026)]]
 - [ ] **The app 0.59.0** (14:07; merged by you at 14:11, `main` `87078f2`, read by the lead; left: build, Must try, tidy; the phone's list of held meanings with Accept, "No dictionary entry" on the third side, badges on the try-out, and more): merge, build, ten minutes of Must try: [[Gofrado - release 0.59.0 your steps 9 December 2026|Gofrado: release 0.59.0, your steps (9 December 2026)]]
