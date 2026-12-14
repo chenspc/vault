@@ -1,4 +1,7 @@
 {
   "showRibbon": false,
-  "translucency": true
+  "translucency": true,
+  "cssTheme": "Minimal",
+  "interfaceFontFamily": "Bear Sans UI Heading",
+  "textFontFamily": "Bear Sans UI"
 }

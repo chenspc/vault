@@ -1,0 +1,65 @@
+# Gofrado: release 0.60.0, your steps (14 December 2026)
+
+#gofrado/release
+
+Written after 01:38 by the Claude lead of the Monday rejoin (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). The app 0.60.0 (6000): run 24's passed lines and the weekend's, joined by agy (J-11, J-11-fix-1) and reviewed by Claude (P-01). [[Gofrado - all the notes|Gofrado: all the notes]]
+
+| Piece | What it does | Review |
+|---|---|---|
+| C-40 (+ fix-1) | "Capture from reading notes": type pages and noted words, photograph each page, the phone finds and ticks each word in its sentence | passed (level 3); fix passed (agy) |
+| C-41 (+ fix-1, fix-2) | an article you capture from is kept as a record of its own, and goes into Export everything as `articles.csv` | passed (level 3, Fable) |
+| C-71 (+ fix-1, fix-2) | Notes › Words: words from an article stand under that article, after your books | passed (level 3); fix-2 passed (Claude) |
+| C-47 (+ fix-1) | Settings: "Where this iPhone stores your things", in plain words | passed (agy); fix passed (Claude) |
+| C-37 (+ fix-1) | the sync over a folder of files: groundwork, used by no screen | passed (level 3); fix passed (agy) |
+| C-72 | a guard on the database during a reading-in; nothing you see | passed (level 3) |
+| J-11, J-11-fix-1, V-36 | the join; articles now keep fields this app does not know (found at the join); the version | passed (Claude) |
+
+## Your steps: the app
+
+- [x] Merge (a fast-forward of 29 commits; 0 private addresses, counted; the project file, `Info.plist` and the entitlements are not touched):
+  ```
+  cd /Users/chen/Code/Duo && git fetch origin && git merge --ff-only origin/piece/V-36 && git push origin main
+  ```
+- [x] The push prints "Bypassed rule violations for refs/heads/main": your own account going through the lock
+- [x] `cd /Users/chen/Code/Duo && sh Checks/version.sh` (it says 0.60.0 (6000))
+- [x] `cd /Users/chen/Code/Duo && sh Checks/build.sh mac clean` (it ends with 0 errors, 0 warnings)
+- [x] `cd /Users/chen/Code/Duo && sh Checks/build.sh watch` (the watcher again)
+- [x] In Xcode, run Gofrado on the iPhone. Once it is on the phone, press Stop in Xcode and open Gofrado from the Home screen
+- [x] Tell me "app merged" and I read the merge
+
+> [!NOTE] Claude
+> After 01:49. Read on GitHub: `main` of `app` is `a3bc73b8`, V-36's tip itself (a fast-forward, no merge commit); `Config/Version.xcconfig` says 0.60.0 (6000). The tidy line below is safe. Not seen by me: your build and the Must try lines.
+
+**Tidy, when you like, after the merge** (16 branches, each wholly inside `piece/V-36`, checked after 01:38):
+```
+cd /Users/chen/Code/Duo && git push origin --delete piece/C-37 piece/C-37-fix-1 piece/C-40 piece/C-40-fix-1 piece/C-41 piece/C-41-fix-1 piece/C-41-fix-2 piece/C-47 piece/C-47-fix-1 piece/C-71 piece/C-71-fix-1 piece/C-71-fix-2 piece/C-72 piece/J-11 piece/J-11-fix-1 piece/V-36
+```
+
+## Must try (about fifteen minutes)
+
+All in "On this iPhone (try-out)", on the iPhone, with Tailscale off. Made-up notes are fine.
+
+**Capture from reading notes (C-40)**
+- [ ] "Capture", then "Capture from reading notes". Type a page number of a book in front of you and three words: two from that page (spell one wrong by a letter) and one not on it, as `12 word, word, word`. Tap "Find". Right: each word under "Page 12" (your number), each with "No photo has been taken of its page."
+- [ ] "Take a photo of page 12", photograph the page, then the camera's own button to save it (allow the camera if asked). Right: "2 of 3 words found."; the two words ticked with their sentences; the misspelt one with "Noted as … found by a near spelling, so check it." in orange; the third unticked with "Not found on this page. Check the spelling, or take the photo of the page again."
+- [ ] "Source", a book under "Your books", "Done", then "Capture 2 words". Right: "2 captured" and the ticks cleared; "Captured words" lists both with their sentences; Photos has nothing new
+
+**An article kept, and in Notes (C-41, C-71)**
+- [ ] In Safari, share a paragraph with your "Read a passage" shortcut. Right: Gofrado opens on Capture with the passage, and the row "Source" shows the page's title
+- [ ] Tap one word, then "Capture 1 word". Then "Notes", then "Words". Right: under "Words from News", the page's title, its paper (and its day, if it had one) and your word; the word is not under "Not from a book"
+- [ ] In "Search thoughts and words", type the start of the paper's name. Right: only that paper's articles stay
+
+**Where things are kept, and the export (C-47, C-41)**
+- [ ] The cog ("Settings"): above "What this iPhone holds", the section "Where this iPhone stores your things" and its four lines. Right: plain words, none about your Mac
+- [ ] "Export everything". Right: the line under it names the folder, then "Exported:" and the folder's name
+- [ ] In Files, "On My iPhone", "Gofrado", that folder. Right: `articles.csv` holds one row with the page's title and link, and 1 in its last column
+
+## Try later
+
+- [ ] Settings › your name › iCloud › iCloud Backup: when it is on, Gofrado is listed among the apps it backs up (C-47)
+
+## Not verified by anyone
+
+- The folder sync (C-37) against Dropbox or a phone, or two devices writing at once; it is used by no screen yet
+- Two threads at the database at once (C-72): read in the code, never run
+- An article from another device carrying a field this app does not know (J-11-fix-1): checked with made-up records only

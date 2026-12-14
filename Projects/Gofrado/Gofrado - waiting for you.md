@@ -1,12 +1,14 @@
 # Gofrado: waiting for you
 #gofrado/start
 
-**Kept by the lead** (https://claude.ai/code/session_01AyWSDb3hxS1J1WxF5uZTBg, the lead of run 24 since 23:48 on 8 December 2026; before it https://claude.ai/code/session_01AyWSDbgG9Mw6i3xJMf4ZPR, run 23 from 04:08; before that https://claude.ai/code/session_01AyWSDaZgF9fWemNJt6TNeq, from 00:38; and https://claude.ai/code/session_01AyWSDb2CB4jkd1YN6HESk8, the lead of run 22). Since 7 December, by your answer 234 (a), this note holds only what is yours to do or to answer, a line each with its link, and one line on where the run stands. If this note is behind, the place it links to is right. As it stood before: [[Gofrado - waiting for you as it stood until 11 -35 on 7 December 2026 archive|Gofrado: waiting for you, as it stood until 11:35 on 7 December 2026 (archive)]] (what left it at 00:28 on 9 December is listed there).
+**Kept by the lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD, the Claude lead of the Monday rejoin since 23:45 on 13 December 2026; before it https://claude.ai/code/session_01AyWSDb3hxS1J1WxF5uZTBg, the lead of run 24 since 23:48 on 8 December 2026; before it https://claude.ai/code/session_01AyWSDbgG9Mw6i3xJMf4ZPR, run 23 from 04:08; before that https://claude.ai/code/session_01AyWSDaZgF9fWemNJt6TNeq, from 00:38; and https://claude.ai/code/session_01AyWSDb2CB4jkd1YN6HESk8, the lead of run 22). Since 7 December, by your answer 234 (a), this note holds only what is yours to do or to answer, a line each with its link, and one line on where the run stands. If this note is behind, the place it links to is right. As it stood before: [[Gofrado - waiting for you as it stood until 11 -35 on 7 December 2026 archive|Gofrado: waiting for you, as it stood until 11:35 on 7 December 2026 (archive)]] (what left it at 00:28 on 9 December is listed there).
 
-==Last brought up to date: 9 December 2026, 00:26, by the lead of run 24; the Android line by the Android lead at 23:50==
+==Last brought up to date: 14 December 2026, after 00:23, by the Claude lead (Monday rejoin)==
 
 ## Where the run stands
 
+- **Joins (14 December, after 00:52).** **J-12** (the service) passes: `piece/J-12@9d0ccf06`, 3,802 passed on the Mac's Python; I remade its merges and got the same tree. **J-11** (the app) is held for **J-11-fix-1** (briefed for agy): joined, articles would drop the fields this app does not know (C-41 × C-34), plus one stale check. Reviews: `team/reviews/J-11.md`, `J-12.md`. J-11-fix-1, V-36 and V-37 passed. The service 0.54.1 is merged and deployed; the app 0.60.0 is merged (`a3bc73b8`); its Must try is yours.
+- **Monday rejoin (14 December, by 00:23).** `team` `main` is `27e15e2`: `agy/vault-cutover` and `agy/forms-peer` merged (`56c2270`, `forms.sh` clean), and the weekend builds peer-reviewed: B-175, B-176, B-177, C-47-fix-1 pass; C-71-fix-2 passes with one fixture line owed at the join; agy's C-47 and B-174 reviews filed (B-174 leaves B-174-fix-1, level 1). Joins briefed: **J-11** (app: C-37, C-40, C-41, C-47, C-71, C-72 lines) and **J-12** (service: D-24, B-174 to B-177), both trial-merged; nothing queued. L3 still held: B-172, B-173-fix-2, C-44, C-67, C-68, C-73-fix-1, C-60, A-379/A-380. The weekend: [[2026-12-13-weekend-handover|Proposals: the weekend handover]]
 - **Run 24 closed at 14:07** (Claude's week at 94%, Fable 96%; it resets Sunday at 23:00). Its cuts: the service 0.54.0 (in) and the app 0.59.0 (your merge and Must try, below). Built and waiting for Monday's reviews: C-44, C-47, C-67, C-68, B-172, B-174; held: C-60 and three fixes. Until Monday the work is the Google team's (below). The close: `team/plans/2026-12-09/lead-state-run-24.md`, "The close of run 24"; the week's plan: `team/plans/2026-12-09/the-rest-of-the-week.md`
 - *As it stood before:* - **Run 24** (until 23:00 on 9 December, or "This week" at 85%; bars at its open 69% and 86%): building D-21 (the phone's list of held meanings, with Accept; its review is a Fable sitting, which I announce here once its check is in), V-32 and C-31 (left-overs, tests only). The lead chat of 23:11 (on Sonnet) is withdrawn; its D-20 is not read or merged
 - **Android** (the Android lead, https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP, 23:50): the chat of 23:10 (on Sonnet) is withdrawn: `android` main as it stood at 23:00; `piece/A-205`, `A-210`, `A-211`, `A-220` are not to be merged. Written and queued since: the spec of every screen of On this iPhone, Open Library, On my Mac, the AI key's cost and the camera; briefs A-230 to A-232 (On my Mac), A-240 (cost); A-302-fix-1. Its plan: the Run 24 section of `team/lead/android-start.md`
@@ -21,7 +23,14 @@
 
 ## Yours to do
 
-- [ ] **The Google team** (13:29; your answers 295 to 297): G-01 (its runner) by hand on Linux, access, install, a first try: [[Gofrado - the Google team your steps 9 December 2026|Gofrado: the Google team, your steps (9 December 2026)]]
+- [ ] **The app 0.60.0** (merged by you at 01:49, `main` `a3bc73b8`, read by me; left: about fifteen minutes of Must try: [[Gofrado - release 0.60.0 your steps 14 December 2026|Gofrado: release 0.60.0, your steps (14 December 2026)]]
+- [x] **The service 0.54.1** (merged and deployed by you, 01:33; `main` `5c930317`; the tidy line in its note is checked and safe) (after 01:30; J-12 and V-37 passed): merge, deploy, one Must try line: [[Gofrado - release 0.54.1 of the service your steps 14 December 2026|Gofrado: release 0.54.1 of the service, your steps (14 December 2026)]]
+- [x] **Who builds the two joins:** agy, on `mbp` in sandbox worktrees, with the Claude lead reviewing (your word, 00:23 on 14 December); the briefs say so (`team` `main`)
+- [x] **Tag Android's weekend:** `post-agy-2026-12-13` pushed by you at `c1dd6dd`
+- [x] **A-391-fix-1** merged by you (`25d4b4b`, PR #269)
+- [ ] **A Fable sitting, when you open one:** the level-3 reviews B-172, C-44, C-67, C-68, and Gate 23 (A-379 with A-380, and the NFC question for Android's article ids)
+
+- [x] ~~**The Google team** (13:29; your answers 295 to 297): G-01~~ parked by your word of 13 December (the slim-down plan): ~~G-01 (its runner) by hand on Linux, access, install, a first try: [[Gofrado - the Google team your steps 9 December 2026|Gofrado: the Google team, your steps (9 December 2026)]]
 - [ ] **The app 0.59.0** (14:07; merged by you at 14:11, `main` `87078f2`, read by the lead; left: build, Must try, tidy; the phone's list of held meanings with Accept, "No dictionary entry" on the third side, badges on the try-out, and more): merge, build, ten minutes of Must try: [[Gofrado - release 0.59.0 your steps 9 December 2026|Gofrado: release 0.59.0, your steps (9 December 2026)]]
 
 - [x] **The service 0.54.0** (12:15; "Put aside", no errors from damaged change lines, the version on `/health`): ~~merge~~ merged by you at 12:31 (main `8da4ac4`, checked by the lead); left: deploy if not yet done, and the one Must try line: [[Gofrado - release 0.54.0 of the service your steps 9 December 2026|Gofrado: release 0.54.0 of the service, your steps (9 December 2026)]]
@@ -42,7 +51,7 @@
   - [x] `cd /home/gofrado/Code/android-try && ./gradlew --no-daemon --rerun-tasks test` (right: BUILD SUCCESSFUL)
   - [x] `cd /home/gofrado/Code/android-try && ./gradlew --no-daemon installDebug` (keeps the phone's data)
   - [x] `cd /home/gofrado/Code/android-try && adb shell am start -n com.gofradoapp.gofrado/.MainActivity`
-- [ ] **Runner v6.5, after 0.2.0** (Google's use on the status page): the steps are in the chat of 12:24; sha256 `dbf5fba718fb57395430d5151e905d05b0754c61ad10809d524dfbd1c4eb1b68`.
+- [x] **Runner v6.5, after 0.2.0** (installed and soaked over the weekend; stopped with `LEAD_STOP`) (Google's use on the status page): the steps are in the chat of 12:24; sha256 `dbf5fba718fb57395430d5151e905d05b0754c61ad10809d524dfbd1c4eb1b68`.
 
 - [x] **Android on the Pixel, then a word to merge `piece/A-84-fix-1`** (checked, 721 tests, 0 failed; it becomes version 0.2.0). As `gofrado` on the Linux machine; for the AI screens with your own Claude key put `origin/piece/A-86` in place of the branch, and follow the Must try in `reports/A-85.md` and `reports/A-86.md` of `android`:
   - [x] `cd /home/gofrado/Code/android-try && git fetch origin`

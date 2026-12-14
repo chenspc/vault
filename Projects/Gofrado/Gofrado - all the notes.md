@@ -33,7 +33,9 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 - [[Gofrado - the Google team your steps 9 December 2026|Gofrado: the Google team, your steps (9 December 2026)]]: the Google team's setup (answers 295 to 297)
 
 ## Releases, newest first
+- [[Gofrado - release 0.60.0 your steps 14 December 2026|Gofrado: release 0.60.0, your steps (14 December 2026)]]
 - [[Gofrado - release 0.59.0 your steps 9 December 2026|Gofrado: release 0.59.0, your steps (9 December 2026)]]: the phone's list of held meanings with Accept (D-21), "No dictionary entry" on the third side (D-23), fields kept (C-34), badges on the try-out (C-38); the app 0.59.0 (5900)
+- [[Gofrado - release 0.54.1 of the service your steps 14 December 2026|Gofrado: release 0.54.1 of the service, your steps (14 December 2026)]]
 - [[Gofrado - release 0.54.0 of the service your steps 9 December 2026|Gofrado: release 0.54.0 of the service, your steps (9 December 2026)]]: "Put aside" for a held meaning, damaged change lines passed over, the version on `/health`
 - [[Gofrado - release 0.58.3 your steps 8 December 2026|Gofrado: release 0.58.3, your steps (8 December 2026)]]: the action bar above the tab bar on a plain phone (C-30), C-29's checks
 - [[Gofrado - release 0.53.2 of the service your steps 8 December 2026|Gofrado: release 0.53.2 of the service, your steps (8 December 2026)]]: the accept closed to the lead's table (D-19-fix-3, D-19-fix-4)
