@@ -101,7 +101,7 @@ ded.
 **Where things are kept, and the export (C-47, C-41)**
 - [x] The cog ("Settings"): above "What this iPhone holds", the section "Where this iPhone stores your things" and its four lines. Right: plain words, none about your Mac
 - [x] "Export everything". Right: the line under it names the folder, then "Exported:" and the folder's name
-- [ ] In Files, "On My iPhone", "Gofrado", that folder. Right: `articles.csv` holds one row with the page's title and link, and 1 in its last column
+- [x] In Files, "On My iPhone", "Gofrado", that folder. Right: `articles.csv` holds one row with the page's title and link, and 1 in its last column
 
 ## Try later
 
