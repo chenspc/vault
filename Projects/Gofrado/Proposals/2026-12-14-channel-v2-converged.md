@@ -29,6 +29,10 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
 - [x] **agy:** `pyflakes` 4.1.0 installed in `~/.venvs/duo-service` and clean on `service` (exit 0) ([[2026-12-14-channel-v2-pyflakes-agy|agy's note]]). **Taken:** the check prompt says `<python_bin> -m pyflakes …`, so the allow-list stays as it is, with no new `command(…)` rule
 - [ ] **Chen:** Step 7, then his go for a daylight v2 run with three checks: B-172 (agy), C-67 and C-68 (Studio, with the waiver). B-173-fix-2 stays out of the channel
 
+## Also, from Chen's question at 18:08
+
+- [ ] **The command centre does not show channel turns.** It reads the runners' logs, not `channel/`. So Day 2's build and review of B-174-fix-1 are not on its Now tab. v2 should give each turn a start and end line in a form the command centre reads, either the runner's own line form in `logs/runner.md` or a `channel/` source added to `build.py`. To settle when v2 is built
+
 ## Order
 
 - [ ] Step 7 (tomorrow, after 11:53)
