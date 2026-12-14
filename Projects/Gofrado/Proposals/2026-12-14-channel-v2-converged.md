@@ -26,7 +26,7 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
 
 ## Before the first v2 run
 
-- [ ] **agy:** check that `pyflakes` is in `~/.venvs/duo-service` as `gofrado`, since the peer-check form runs it. Install it if not, then say so in a note
+- [x] **agy:** `pyflakes` 4.1.0 installed in `~/.venvs/duo-service` and clean on `service` (exit 0) ([[2026-12-14-channel-v2-pyflakes-agy|agy's note]]). **Taken:** the check prompt says `<python_bin> -m pyflakes …`, so the allow-list stays as it is, with no new `command(…)` rule
 - [ ] **Chen:** Step 7, then his go for a daylight v2 run with three checks: B-172 (agy), C-67 and C-68 (Studio, with the waiver). B-173-fix-2 stays out of the channel
 
 ## Order

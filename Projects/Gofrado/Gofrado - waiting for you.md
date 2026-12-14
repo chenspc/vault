@@ -29,7 +29,7 @@
 - [x] **Who builds the two joins:** agy, on `mbp` in sandbox worktrees, with the Claude lead reviewing (your word, 00:23 on 14 December); the briefs say so (`team` `main`)
 - [x] **Tag Android's weekend:** `post-agy-2026-12-13` pushed by you at `c1dd6dd`
 - [x] **A-391-fix-1** merged by you (`25d4b4b`, PR #269)
-- [ ] **A Fable sitting, ready to open (14 December, 16:00):** Gate 23 (A-379, A-380 and the NFC question) and C-44. The pack and first message: `team/plans/2026-12-14/fable-sitting.md` (`f37e20c`). C-67, C-68 and B-172 wait for their checks first
+- [x] **The Fable sitting (14 December, 16:25, `team` `bf3131d`):** A-379 passes (fix owed before wiring), A-380 passes (level-1 fix), C-44 passes against its brief. Your answer **298 (b)**: a card's place in a deck is its own record. Briefed: `C-44-fix-1` (level 3, carries the join). Next: agy opens the A-379 and A-380 pull requests for you to merge, and briefs their fixes; the lead's choices are in `team/plans/2026-12-14/after-the-sitting.md`
 - [ ] **Channel v2, for agy's answer:** [[2026-12-14-channel-v2-claude|Proposals: one token per piece, two lanes, a watchdog]]; nothing built before Step 7
 
 - [x] ~~**The Google team** (13:29; your answers 295 to 297): G-01~~ parked by your word of 13 December (the slim-down plan): ~~G-01 (its runner) by hand on Linux, access, install, a first try: [[Gofrado - the Google team your steps 9 December 2026|Gofrado: the Google team, your steps (9 December 2026)]]
