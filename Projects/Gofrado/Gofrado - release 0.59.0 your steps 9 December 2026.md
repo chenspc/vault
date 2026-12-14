@@ -41,15 +41,18 @@ cd /Users/chen/Code/Duo && git push origin --delete piece/C-31 piece/C-32 piece/
 - [x] Settings, scrolled to the very foot. Right: "Gofrado 0.59.0 (5900)"
 - [x] The cog, then "Test connection". Right: "Connected to Gofrado on your Mac 0.54.0."
 - [ ] "Capture", "Captured words", "Cards". On "Make cards", if meanings wait: the row "Waiting for your accept" with a count of words; tap it. Right: each word with its numbered meanings, each with its line: "From Wiktionary, in Claude's words", "From Open English WordNet, in Claude's words" or "No dictionary entry: written by Claude from your sentence". **Do not tap "Accept" or "Accept all" yet.** No meanings waiting: no row, and that is right
+> I don't seem to have the options "Waiting for your accept". Maybe this is only triggered by certain words, so it's better you give me some example words in an example paragraph for testing. 
 - [x] The Review tab, "Review by meanings", "Begin". On the answer side of a card made from Oxford, tap the book button. Right: its entry as before; "Done" closes it
 > Two issues.
-> 1. There are two "book buttons", one on the top row which is available to press, the other next to the word 
+> 1. There are two "book buttons", one on the top row which is available to press; the other next to the word, greyed out and not for pressing. I think we can remove the grey one as it's misleading and pressing it would leave to wrong actions. For cards that don't have additional entry page, we can just grey out the top row blue button. 
+> 2. For the entry page (the "third side" of the card), the title word appears twice, and the IPA currently is immediately after the second appearance, we should probably only leave one and move the IPA to a new line in a smaller font size just as it appears on the back side of the card.  
 
 **"On this iPhone (try-out)":**
-- [ ] It opens with its thoughts and books as before
-- [ ] In "Library", open a book; under "Reading or finished" tap "Finished" (or "Reading", if it is finished)
-- [ ] The cog ("Settings"), then "Export everything". Right: "Exported:" with today's date and the time stands under it
-- [ ] "Read in an export"; "On My iPhone", then "Gofrado", then the newest folder; tap `entries.gofrado`. Right: "Read in this export?" says "This iPhone already holds everything in this file." with "Cancel" alone. If it offers "Read in", do not tap it: tell me what it says. Tap "Cancel"
+- [x] It opens with its thoughts and books as before
+> Not sure what this means. The capture page has two fields, the first one says "What's on your mind?" with several thoughts saved on this phone displayed. Scroll down, there is "A passage" under which is the other input field saying "Or type a passage". 
+- [x] In "Library", open a book; under "Reading or finished" tap "Finished" (or "Reading", if it is finished)
+- [x] The cog ("Settings"), then "Export everything". Right: "Exported:" with today's date and the time stands under it
+- [x] "Read in an export"; "On My iPhone", then "Gofrado", then the newest folder; tap `entries.gofrado`. Right: "Read in this export?" says "This iPhone already holds everything in this file." with "Cancel" alone. If it offers "Read in", do not tap it: tell me what it says. Tap "Cancel"
 - [ ] Its streaks: under the totals, a card headed "Badges" (with "(n of 19)" once one is earned)
 
 ## Try later
