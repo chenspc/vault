@@ -1,7 +1,7 @@
 {
   "lightStyle": "minimal-light-tonal",
   "darkStyle": "minimal-dark",
-  "lightScheme": "minimal-nord-light",
+  "lightScheme": "minimal-catppuccin-light",
   "darkScheme": "minimal-nord-dark",
   "lineHeight": 1.5,
   "lineWidth": 40,
