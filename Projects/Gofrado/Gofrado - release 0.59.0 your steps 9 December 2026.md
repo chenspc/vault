@@ -41,7 +41,9 @@ cd /Users/chen/Code/Duo && git push origin --delete piece/C-31 piece/C-32 piece/
 - [x] Settings, scrolled to the very foot. Right: "Gofrado 0.59.0 (5900)"
 - [x] The cog, then "Test connection". Right: "Connected to Gofrado on your Mac 0.54.0."
 - [ ] "Capture", "Captured words", "Cards". On "Make cards", if meanings wait: the row "Waiting for your accept" with a count of words; tap it. Right: each word with its numbered meanings, each with its line: "From Wiktionary, in Claude's words", "From Open English WordNet, in Claude's words" or "No dictionary entry: written by Claude from your sentence". **Do not tap "Accept" or "Accept all" yet.** No meanings waiting: no row, and that is right
-- [ ] The Review tab, "Review by meanings", "Begin". On the answer side of a card made from Oxford, tap the book button. Right: its entry as before; "Done" closes it
+- [x] The Review tab, "Review by meanings", "Begin". On the answer side of a card made from Oxford, tap the book button. Right: its entry as before; "Done" closes it
+> Two issues.
+> 1. There are two "book buttons", one on the top row which is available to press, the other next to the word 
 
 **"On this iPhone (try-out)":**
 - [ ] It opens with its thoughts and books as before

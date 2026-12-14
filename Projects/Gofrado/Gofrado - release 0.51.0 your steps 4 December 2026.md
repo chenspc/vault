@@ -81,7 +81,7 @@ cd ~/.local/share/duo-service/state && python3 -c "import json; [print('captured
 - [x] **"On my Mac":** open a book from one of your bookcases, "Remove it from the bookcase". Right: the question says it goes to Recently Deleted for 30 days. Remove, then open Recently Deleted. Right: it is under "Books", with "from \<bookcase\>, shelf \<n\>", the day removed and 30 days left. Restore it (touch and hold the row, or swipe left). Right: the row goes, and on that shelf it stands between the same two books as before
 - [ ] **"On my Mac":** with something else still in Recently Deleted (a made-up book removed for the purpose will do), remove a spine, photograph that shelf again, then Restore the spine. Right: it is back on the shelf, and a grey line on the page says to check where it stands
 - [ ] **"On my Mac":** remove a spine, swipe its row in Recently Deleted and tap "Delete now". Right: a red question comes first; Cancel leaves the row as it was. (Restore it afterwards)
-- [ ] **"On my Mac":** add two made-up books ("Test One", "Test Two") with the Library's "+", and remove both. In Recently Deleted, tap "Select", choose those two, tap "Delete now", and answer the question. Right: one question that says "Delete 2 books now?"; both rows go; nothing else on the page changes
+- [x] **"On my Mac":** add two made-up books ("Test One", "Test Two") with the Library's "+", and remove both. In Recently Deleted, tap "Select", choose those two, tap "Delete now", and answer the question. Right: one question that says "Delete 2 books now?"; both rows go; nothing else on the page changes
 > After Delete now. There is a new list of Hidden books where the books Deleted just now were there.
 
 > [!NOTE] Claude
