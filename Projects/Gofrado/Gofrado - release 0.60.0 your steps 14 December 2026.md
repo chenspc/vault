@@ -48,7 +48,30 @@ All in "On this iPhone (try-out)", on the iPhone, with Tailscale off. Made-up no
 - [x] "Source", a book under "Your books", "Done", then "Capture 2 words". Right: "2 captured" and the ticks cleared; "Captured words" lists both with their sentences; Photos has nothing new
 
 **An article kept, and in Notes (C-41, C-71)**
-- [ ] In Safari, share a paragraph with your "Read a passage" shortcut. Right: Gofrado opens on Capture with the passage, and the row "Source" shows the page's title
+- [x] In Safari, share a paragraph with your "Read a passage" shortcut. Right: Gofrado opens on Capture with the passage, and the row "Source" shows the page's title
+> The source is not detected and the link is not shown either. I also noticed that if the app was left in certain UI page (e.g. the "source" page), the "Read a passage" won't work. When it does work, sometimes the passage seem to be mixed into a link. For example, the passage:
+>  "“Buffett’s family also faced quite a conundrum come December each year: How do you reciprocate a gift worth $10,000 or more? This was made all the more complicated by the question of what to buy a billionaire.
+>  Mary decided the best gift she could give her father-in-law was to demonstrate that his children and their families were successful in their own right. “The first year we were married, I realized, ‘Warren is very rich. Therefore, he doesn’t want anything,’” Mary recalled, and instead shared with him the balance sheet for the music company she ran. “I just wanted to show him, ‘Look, we’re doing good,’” she added.” Excerpt From
+>  “Warren Buffett used to hand every family member $10,000 each in cash at Christmas. He stopped when he saw how quickly they were spending it”
+>  Eleanor Pringle
+>  FORTUNE (Remembering Warren Buffett)
+>  https://apple.news/An_TIBq45QDW8SyUb0iSc3Q
+>  ended up become 
+>  Warren Buffett used to hand every family member $10,000 each in cash at Christmas.
+He stopped when he saw how quickly they were spending it - FORTUNE
+https://apple.news/
+An_TIBq45QDW8SyUb0iSc3Q?
+highlight=Buffett%E2%80%99s%20family%
+20also%20faced%20 quite%20a%20 conun-drum%20come%20December%20each%20
+year:
+%20How/20do%20you%20reciprocate%20
+a%20gift%20worth%20$10,000%20or%20-more?
+%20This%20was%20made%20all%20the%
+20more%20complicated%20by/%20the20
+question%20of%20what%20to%20buy%20 a%20billionaire.
+%0AMary/20decided/%20the%20best%20-
+
+This material may be protected by copyright."
 - [ ] Tap one word, then "Capture 1 word". Then "Notes", then "Words". Right: under "Words from News", the page's title, its paper (and its day, if it had one) and your word; the word is not under "Not from a book"
 - [ ] In "Search thoughts and words", type the start of the paper's name. Right: only that paper's articles stay
 
