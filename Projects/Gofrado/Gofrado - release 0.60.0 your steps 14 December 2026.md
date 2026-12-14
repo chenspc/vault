@@ -41,9 +41,11 @@ All in "On this iPhone (try-out)", on the iPhone, with Tailscale off. Made-up no
 
 **Capture from reading notes (C-40)**
 - [x] "Capture", then "Capture from reading notes". Type a page number of a book in front of you and three words: two from that page (spell one wrong by a letter) and one not on it, as `12 word, word, word`. Tap "Find". Right: each word under "Page 12" (your number), each with "No photo has been taken of its page."
-> 1. I don't think there is a quick way to tap "Capture from reading notes" except for going "Library -> select a book -> Scanned pages -> Capture from reading notes". So this is not accessible from the "Capture" tab. We need to in the future improved this in the capture page re-design. 
+> (I was mistaken and did this step in the On my Mac mode... so take that into account for the following two points. )
+> 1.  I don't think there is a quick way to tap "Capture from reading notes" except for going "Library -> select a book -> Scanned pages -> Capture from reading notes". So this is not accessible from the "Capture" tab. We need to in the future improved this in the capture page re-design. 
 > 2. One of the words has "no photo has been taken of its page", another "not on page 12: found on page 85.", the other "not on page 12: found on page 76. Also on 85, so it is left unticked: tick it if this is the place you met it.". All sound reasonable. 
 - [x] "Take a photo of page 12", photograph the page, then the camera's own button to save it (allow the camera if asked). Right: "2 of 3 words found."; the two words ticked with their sentences; the misspelt one with "Noted as … found by a near spelling, so check it." in orange; the third unticked with "Not found on this page. Check the spelling, or take the photo of the page again."
+> (I was mistaken and did this step in the On my Mac mode... so take that into account. )
 > After taking the photo, the default behaviour should be returning to this page, instead, the user could press keep and read, and got led to the "Mark word" page, which is possibly useful, but need a better design to come back to this "Capture from reading notes" page where the step starts.  
 - [x] "Source", a book under "Your books", "Done", then "Capture 2 words". Right: "2 captured" and the ticks cleared; "Captured words" lists both with their sentences; Photos has nothing new
 
@@ -56,7 +58,10 @@ All in "On this iPhone (try-out)", on the iPhone, with Tailscale off. Made-up no
 >  Eleanor Pringle
 >  FORTUNE (Remembering Warren Buffett)
 >  https://apple.news/An_TIBq45QDW8SyUb0iSc3Q
+>  This material may be protected by copyright."
+>  
 >  ended up become 
+>  
 >  Warren Buffett used to hand every family member $10,000 each in cash at Christmas.
 He stopped when he saw how quickly they were spending it - FORTUNE
 https://apple.news/
@@ -70,14 +75,32 @@ a%20gift%20worth%20$10,000%20or%20-more?
 20more%20complicated%20by/%20the20
 question%20of%20what%20to%20buy%20 a%20billionaire.
 %0AMary/20decided/%20the%20best%20-
+gift%20she%20could%20give%20her/%20-
+father-in-law%20was%20to%20demonstrate%20that
+%20his%20children%20and%20their%20-families%20were%20successful%20in%20-their%20own%20right.
+%20%E2%80%9CThe%20first%20year%20
+we%20were%20married, %201%20realized,
+%20%E2%80%98Warren%20is%20very%2
+Orich. %20Therefore,
+%20he%20doesn%E2%80%99t%20want%2
+Oanything,
+%E2%80%99%E2%80%9D%20Mary%20re-
+called,
+%20and%20instead%20shared%20with%20
+him%20the%20balance%20sheet%20for%2
+Othe%20music%20company%20she%20ran
+%20%E2%80%9CI%20just%20wanted%20t
+0%20show%20him, 20%E2%80%98Look, %20we%E2%80%99re%20doing%20good,
+%E2%80%99%E2%80%9D%20she%20ad-
+ded.
 
-This material may be protected by copyright."
-- [ ] Tap one word, then "Capture 1 word". Then "Notes", then "Words". Right: under "Words from News", the page's title, its paper (and its day, if it had one) and your word; the word is not under "Not from a book"
-- [ ] In "Search thoughts and words", type the start of the paper's name. Right: only that paper's articles stay
+
+- [x] Tap one word, then "Capture 1 word". Then "Notes", then "Words". Right: under "Words from News", the page's title, its paper (and its day, if it had one) and your word; the word is not under "Not from a book"
+- [x] In "Search thoughts and words", type the start of the paper's name. Right: only that paper's articles stay
 
 **Where things are kept, and the export (C-47, C-41)**
-- [ ] The cog ("Settings"): above "What this iPhone holds", the section "Where this iPhone stores your things" and its four lines. Right: plain words, none about your Mac
-- [ ] "Export everything". Right: the line under it names the folder, then "Exported:" and the folder's name
+- [x] The cog ("Settings"): above "What this iPhone holds", the section "Where this iPhone stores your things" and its four lines. Right: plain words, none about your Mac
+- [x] "Export everything". Right: the line under it names the folder, then "Exported:" and the folder's name
 - [ ] In Files, "On My iPhone", "Gofrado", that folder. Right: `articles.csv` holds one row with the page's title and link, and 1 in its last column
 
 ## Try later
