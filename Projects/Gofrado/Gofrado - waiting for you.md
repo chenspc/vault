@@ -7,6 +7,7 @@
 
 ## Where the run stands
 
+- **Joins (14 December, after 00:52).** **J-12** (the service) passes: `piece/J-12@9d0ccf06`, 3,802 passed on the Mac's Python; I remade its merges and got the same tree. **J-11** (the app) is held for **J-11-fix-1** (briefed for agy): joined, articles would drop the fields this app does not know (C-41 × C-34), plus one stale check. Reviews: `team/reviews/J-11.md`, `J-12.md`. Next: V-36 and V-37 (the versions), then your merges.
 - **Monday rejoin (14 December, by 00:23).** `team` `main` is `27e15e2`: `agy/vault-cutover` and `agy/forms-peer` merged (`56c2270`, `forms.sh` clean), and the weekend builds peer-reviewed: B-175, B-176, B-177, C-47-fix-1 pass; C-71-fix-2 passes with one fixture line owed at the join; agy's C-47 and B-174 reviews filed (B-174 leaves B-174-fix-1, level 1). Joins briefed: **J-11** (app: C-37, C-40, C-41, C-47, C-71, C-72 lines) and **J-12** (service: D-24, B-174 to B-177), both trial-merged; nothing queued. L3 still held: B-172, B-173-fix-2, C-44, C-67, C-68, C-73-fix-1, C-60, A-379/A-380. The weekend: [[2026-12-13-weekend-handover|Proposals: the weekend handover]]
 - **Run 24 closed at 14:07** (Claude's week at 94%, Fable 96%; it resets Sunday at 23:00). Its cuts: the service 0.54.0 (in) and the app 0.59.0 (your merge and Must try, below). Built and waiting for Monday's reviews: C-44, C-47, C-67, C-68, B-172, B-174; held: C-60 and three fixes. Until Monday the work is the Google team's (below). The close: `team/plans/2026-12-09/lead-state-run-24.md`, "The close of run 24"; the week's plan: `team/plans/2026-12-09/the-rest-of-the-week.md`
 - *As it stood before:* - **Run 24** (until 23:00 on 9 December, or "This week" at 85%; bars at its open 69% and 86%): building D-21 (the phone's list of held meanings, with Accept; its review is a Fable sitting, which I announce here once its check is in), V-32 and C-31 (left-overs, tests only). The lead chat of 23:11 (on Sonnet) is withdrawn; its D-20 is not read or merged
@@ -23,7 +24,7 @@
 ## Yours to do
 
 - [x] **Who builds the two joins:** agy, on `mbp` in sandbox worktrees, with the Claude lead reviewing (your word, 00:23 on 14 December); the briefs say so (`team` `main`)
-- [ ] **Tag Android's weekend** at `c1dd6dd` (your choice; it takes in A-391-fix-1): `cd /Users/chen/Code/android && git fetch origin && git tag -a post-agy-2026-12-13 c1dd6dd -m "P-01 weekend: A-381 to A-391, A-391-fix-1" && git push origin post-agy-2026-12-13`
+- [x] **Tag Android's weekend:** `post-agy-2026-12-13` pushed by you at `c1dd6dd`
 - [x] **A-391-fix-1** merged by you (`25d4b4b`, PR #269)
 - [ ] **A Fable sitting, when you open one:** the level-3 reviews B-172, C-44, C-67, C-68, and Gate 23 (A-379 with A-380, and the NFC question for Android's article ids)
 
