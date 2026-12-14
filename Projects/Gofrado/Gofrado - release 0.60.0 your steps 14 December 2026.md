@@ -40,11 +40,12 @@ cd /Users/chen/Code/Duo && git push origin --delete piece/C-37 piece/C-37-fix-1 
 All in "On this iPhone (try-out)", on the iPhone, with Tailscale off. Made-up notes are fine.
 
 **Capture from reading notes (C-40)**
-- [ ] "Capture", then "Capture from reading notes". Type a page number of a book in front of you and three words: two from that page (spell one wrong by a letter) and one not on it, as `12 word, word, word`. Tap "Find". Right: each word under "Page 12" (your number), each with "No photo has been taken of its page."
+- [x] "Capture", then "Capture from reading notes". Type a page number of a book in front of you and three words: two from that page (spell one wrong by a letter) and one not on it, as `12 word, word, word`. Tap "Find". Right: each word under "Page 12" (your number), each with "No photo has been taken of its page."
 > 1. I don't think there is a quick way to tap "Capture from reading notes" except for going "Library -> select a book -> Scanned pages -> Capture from reading notes". So this is not accessible from the "Capture" tab. We need to in the future improved this in the capture page re-design. 
-> 2. One of the words has "no photo has been taken of its page", the other "not on page 12: found on page 85.", the other
-- [ ] "Take a photo of page 12", photograph the page, then the camera's own button to save it (allow the camera if asked). Right: "2 of 3 words found."; the two words ticked with their sentences; the misspelt one with "Noted as … found by a near spelling, so check it." in orange; the third unticked with "Not found on this page. Check the spelling, or take the photo of the page again."
-- [ ] "Source", a book under "Your books", "Done", then "Capture 2 words". Right: "2 captured" and the ticks cleared; "Captured words" lists both with their sentences; Photos has nothing new
+> 2. One of the words has "no photo has been taken of its page", another "not on page 12: found on page 85.", the other "not on page 12: found on page 76. Also on 85, so it is left unticked: tick it if this is the place you met it.". All sound reasonable. 
+- [x] "Take a photo of page 12", photograph the page, then the camera's own button to save it (allow the camera if asked). Right: "2 of 3 words found."; the two words ticked with their sentences; the misspelt one with "Noted as … found by a near spelling, so check it." in orange; the third unticked with "Not found on this page. Check the spelling, or take the photo of the page again."
+> After taking the photo, the default behaviour should be returning to this page, instead, the user could press keep and read, and got led to the "Mark word" page, which is possibly useful, but need a better design to come back to this "Capture from reading notes" page where the step starts.  
+- [x] "Source", a book under "Your books", "Done", then "Capture 2 words". Right: "2 captured" and the ticks cleared; "Captured words" lists both with their sentences; Photos has nothing new
 
 **An article kept, and in Notes (C-41, C-71)**
 - [ ] In Safari, share a paragraph with your "Read a passage" shortcut. Right: Gofrado opens on Capture with the passage, and the row "Source" shows the page's title
