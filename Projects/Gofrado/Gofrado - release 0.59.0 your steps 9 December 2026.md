@@ -53,7 +53,10 @@ cd /Users/chen/Code/Duo && git push origin --delete piece/C-31 piece/C-32 piece/
 - [x] In "Library", open a book; under "Reading or finished" tap "Finished" (or "Reading", if it is finished)
 - [x] The cog ("Settings"), then "Export everything". Right: "Exported:" with today's date and the time stands under it
 - [x] "Read in an export"; "On My iPhone", then "Gofrado", then the newest folder; tap `entries.gofrado`. Right: "Read in this export?" says "This iPhone already holds everything in this file." with "Cancel" alone. If it offers "Read in", do not tap it: tell me what it says. Tap "Cancel"
-- [ ] Its streaks: under the totals, a card headed "Badges" (with "(n of 19)" once one is earned)
+- [x] Its streaks: under the totals, a card headed "Badges" (with "(n of 19)" once one is earned)
+> This behaves as expected – I completed the requirement for one of the badges and it shows up in the group as a orange block with the badge name. A few things of this badge system. 
+> 1. The badge squares are off different sizes due to the number and length of the words, which don't look aesthetically pleasing together. 
+> 2. Pressing a completed badge should at least show a bit more information (e.g. a longer description of the actions earning it) than what is displayed by default, which is only the name and the date on which it was earned.
 
 ## Try later
 - [ ] **"Accept" on one open-dictionary meaning**, once I say the Mac's add is settled (D-19-fix-4's Found 6). Right: your Mac's own message, the word with "Made" (or "Waiting" and your Mac's reason), and the word gone from the list. Keep Gofrado open until the answer stands
