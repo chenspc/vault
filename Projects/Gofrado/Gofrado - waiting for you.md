@@ -18,6 +18,14 @@
   - [ ] **Your shortcut "Read a passage":** delete the "Show Type" step. Share from **Safari's own Share button**
   - [ ] **"Waiting for your accept" (0.59.0):** it needs the open dictionaries on your Mac. How to check, and a paragraph to try, are under your line in [[Gofrado - release 0.59.0 your steps 9 December 2026]]
   - [ ] **For agy and you:** [[2026-12-15-must-try-by-robot-converged|Proposals: Must try by robot, converged with agy]]. About 27 of the last 32 Must try lines need not be yours. One point and three questions for you at its end
+- **Run 25, the rest of the night (checked at 06:30): every queued session ended by 05:01, all exit 0, nothing refused.** `app` `a3bc73b8`, `service` `bd34924e` and `android` `462ea9db` are unchanged. Nothing runs past 07:00
+  - **Built and checked:**
+    - **C-77:** "On my Mac" keeps a shared passage's title and link
+    - **B-178:** Apple News's link read on the Mac. One gap: the order is untested, so a share whose title begins "Excerpt From" would take the other road
+    - **C-74-fix-1, C-75-fix-1** (the homograph number), **C-76-fix-1** (the tile's day alone; its new check misses one form of the fault, which an older check catches)
+    - **C-73-fix-2, C-44-fix-2** (checks only)
+    - **C-68-fix-1:** no fault uncaught
+  - **Waiting:** B-172's and B-173-fix-2's checks by agy, after Step 7. Then the lead **cuts the next releases from what has passed.** For the app: C-44 (with its fixes), C-73-fix-1 and 2, C-67, C-68 (with its fix), C-74 to C-77 (with their fixes). For the service: B-178, and B-173-fix-2 once checked. Then the joins, and your Must try (now mostly R lines)
 - **Run 25, overnight (14 December 18:04 to 15 December 02:05; all 13 sessions exit 0, nothing refused; `app` and `service` `main` unchanged, `android` `main` `462ea9db` with your merges of #316 to #319).**
   - **Built, then checked:**
     - **C-44-fix-1** (decks joined; a card's place a record of its own, answer 298 (b); one limit a day). 15994 checks pass. Two points for Fable: the "Next" line with a deck chosen is untested, and the single-write rule needs rewording
