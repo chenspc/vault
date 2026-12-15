@@ -21,12 +21,13 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
   - T-2 and T-3 come after the glasses' Phase 1
   - Android layer A goes into the next Android brief that touches the UI. Layer B comes with T-2
 
-## One point left for Chen
+## Chen's answers (03:35; `team` `lead/chens-rules.md` 299 to 302)
 
-- [ ] **Where real data may live.** agy suggests that, later, the Android emulator on `uranus` reaches a copy of the service there too. **The lead's suggestion: keep one copy of the real data, on the Studio, at first.** `uranus` runs headless turns and held the vault's keys until Step 7, so the Android nightly uses made-up data. A second copy on `uranus` would be Chen's decision, after T-3 has run for a while
-
-## Chen's questions, still open (from Claude's proposal)
-
-- [ ] **The data in the copy:** the service's state only, as agreed above, or Anki's too, later?
-- [ ] **The rooms seeing real data:** T-2 and T-3 run with no session, so no session sees real words unless Chen opens one to look at a failing picture. Is that fine?
-- [ ] **T-1 beside the glasses' Phase 0:** yes or no?
+- [x] **299:** agy may keep a copy of the real data on `uranus`, "as long as it won't contaminate my own copy on the phone/iPad". So no test copy, on the Studio or on `uranus`, may ever write where his own data lives:
+  - no Dropbox sign-in
+  - no folder sync
+  - no address of his real service on `mbp`
+  - no export read into his devices
+- [x] **300:** the service's own state, without Anki at first. The lead says when Anki's would be needed
+- [x] **301:** yes. No session sees real words unless Chen opens one
+- [x] **302:** T-1 starts straight away, beside the glasses' Phase 0. **Done:** built on `claude/t1-must-try-form`, [[2026-12-15-t1-must-try-review-agy|passed by agy]] (its note applied: a brief not yet committed is checked too), merged to `team` `main` at `f64a9ba`, test 4/4. From 08:00 UTC today every new brief's Must try lines are R or H

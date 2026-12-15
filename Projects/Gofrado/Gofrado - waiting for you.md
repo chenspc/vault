@@ -9,7 +9,8 @@
 
 - **Joins (14 December, after 00:52).** **J-12** (the service) passes: `piece/J-12@9d0ccf06`, 3,802 passed on the Mac's Python; I remade its merges and got the same tree. **J-11** (the app) is held for **J-11-fix-1** (briefed for agy): joined, articles would drop the fields this app does not know (C-41 × C-34), plus one stale check. Reviews: `team/reviews/J-11.md`, `J-12.md`. J-11-fix-1, V-36 and V-37 passed. The service 0.54.1 is merged and deployed; the app 0.60.0 is merged (`a3bc73b8`); its Must try is yours.
 - **The lead's night work (15 December, 02:52 to 03:00).**
-  - [ ] **A Fable sitting, ready to open:** C-44-fix-1, C-73-fix-1, C-68 and C-67 (all level 3). The pack and its first message are in `team/plans/2026-12-15/fable-sitting.md`; open it on claude.ai/code, as before
+  - [x] **The Fable sitting (03:38, `team` `67779ee`): all four pass.** C-44-fix-1 may go into `main` as it stands. Owed, and queued tonight: C-44-fix-2 and C-73-fix-2 (checks only) and C-68-fix-1 (the missing test; a line when "Use this code" has nothing before it; a refused code told apart). C-67 owes nothing in code
+  - [ ] **From C-67, before you install the copy for others on a device of yours that uses the Mac:** open Settings there once, "Where Gofrado saves things", and tap "On my Mac". Otherwise don't install it on that device
   - **Queued on the Studio until 07:00:**
     - **C-77:** "On my Mac" keeps a shared passage's title and link. This was the cause of Safari's "Source not set"; your shortcut is now right
     - **B-178:** Apple News's link read on the Mac

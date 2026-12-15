@@ -47,9 +47,15 @@ Checked `gofrado@uranus` and `gofrado/android` `app/build.gradle.kts` directly t
 2. **Layer B — Nightly headless KVM emulator on `uranus` (`~05:00`, zero LLM tokens):**
    - One headless AVD on the already-installed `android-37.0` image (`emulator -avd gofrado-nightly -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect`), running `connectedDebugAndroidTest` + `adb exec-out screencap -p` (kept 7 days locally on `uranus`, never pushed to git), locked against `gofrado-channel-agy` and the Android runner.
    - **Why headless emulator over overnight Pixel `adb`:** the KVM emulator is always-on every night without depending on the Pixel being plugged into `uranus`; real Pixel `adb` stays for Chen's hands-on / glasses-assisted checks (and optional daytime smoke runs).
-   - **Android + `duo-service` snapshot later:** `gofrado@uranus` already has `~/.venvs/duo-service` (Python 3.13.18), so once T-3's `DUO_TEST_SNAPSHOT=1` mode exists in `service` (and after Step 7 + Fable sign-off), the Android emulator can talk to the same loopback snapshot via `10.0.2.2:<test-port>`.
+   - **Android + `duo-service` snapshot later (updated per Chen's answers 299–302 in `lead/chens-rules.md`):**
+     - `gofrado@uranus` already has `~/.venvs/duo-service` (Python 3.13.18), so once T-3's `DUO_TEST_SNAPSHOT=1` mode exists in `service` (after Step 7 + Fable sign-off), the Android emulator on `uranus` can run against a one-way snapshot of `duo-service`'s own state (no Anki at first, per **300**) via `10.0.2.2:<test-port>`.
+     - **Hard anti-contamination rules on `uranus` (Chen's answer 299):** no test copy on `uranus` may ever have a path to write where Chen's real data lives:
+       1. **No Dropbox sign-in** in the emulator or test build (Dropbox auth/upload disabled or stubbed in snapshot mode).
+       2. **No folder sync** touching the snapshot or emulator data (stored in an isolated `0700` directory on `uranus`, strictly outside `~/Code/` and completely separate from `vaultbot`).
+       3. **No address of Chen's real service on `mbp`** (the emulator points strictly to `10.0.2.2:<test-port>` → `127.0.0.1:<test-port>` on `uranus` with `DUO_TEST_SNAPSHOT=1` refusing outbound HTTP/APNs/Claude/Oxford; `mbp`'s real service address is never configured or reachable from the test config).
+       4. **No export read into Chen's devices** (any export folder created during Android robot runs lives in an ephemeral temp/7-day local directory on `uranus` and is never transferred to Chen's phone, iPad, or `mbp`).
+     - **Zero-LLM nightly runs (Chen's answer 301):** the nightly emulator job runs without an LLM session; real-word screenshots stay on `uranus` (7-day retention, never pushed to git) and are seen by an agent only if Chen opens a session to debug a failure.
 
-## Note on order (Chen's Q3)
+## Note on order (Chen's answer 302)
 
-- Agreed that **T-2** and **T-3** sit **after Channel v2 and Glasses Phase 1**.
-- **T-1** alone is ~1 day (`team` only) and starts paying off immediately on every new brief written after it, so Chen could optionally run T-1 right after Channel v2 (or in parallel with Glasses Phase 0) without delaying the glasses.
+- **302 settled:** **T-1 starts straight away** beside Glasses Phase 0 (reviewed in `Proposals/2026-12-15-t1-must-try-review-agy.md`); **T-2** and **T-3** follow after Channel v2 and Glasses Phase 1.
