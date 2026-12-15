@@ -8,6 +8,18 @@
 ## Where the run stands
 
 - **Joins (14 December, after 00:52).** **J-12** (the service) passes: `piece/J-12@9d0ccf06`, 3,802 passed on the Mac's Python; I remade its merges and got the same tree. **J-11** (the app) is held for **J-11-fix-1** (briefed for agy): joined, articles would drop the fields this app does not know (C-41 × C-34), plus one stale check. Reviews: `team/reviews/J-11.md`, `J-12.md`. J-11-fix-1, V-36 and V-37 passed. The service 0.54.1 is merged and deployed; the app 0.60.0 is merged (`a3bc73b8`); its Must try is yours.
+- **Run 25, overnight (14 December 18:04 to 15 December 02:05; all 13 sessions exit 0, nothing refused; `app` and `service` `main` unchanged, `android` `main` `462ea9db` with your merges of #316 to #319).**
+  - **Built, then checked:**
+    - **C-44-fix-1** (decks joined; a card's place a record of its own, answer 298 (b); one limit a day). 15994 checks pass. Two points for Fable: the "Next" line with a deck chosen is untested, and the single-write rule needs rewording
+    - **C-73-fix-1.** One missing test (the place kept in a device folder whose listing fails)
+    - **C-74** (a passage under an open sheet; Apple News). **Safari's missing source is your shortcut's setup:** add the Safari page's URL as the shortcut's Link. Apple News is fixed on the phone; "On my Mac" needs a service piece. Its check: the Mac side's put-away has no test (two faults not caught)
+    - **C-75** (one book button; the headword once): no faults left uncaught
+    - **C-76** (badges of one size; a tap says how): one missing Swift test (the card's view must draw `about`), caught only by the picture run
+  - **Checked:**
+    - **C-67:** nothing raised
+    - **C-68:** one missing test (a second try after a failed Dropbox exchange; the code is right)
+  - **Built, waiting:** **B-173-fix-2** (service), for agy's cross-model check after Step 7, with B-172's
+  - **Next:** a Fable sitting for C-44-fix-1, C-67, C-68 and C-73-fix-1 (level 3). Then level-2 reviews of C-74, C-75 and C-76, and their small fixes. The lead writes the sitting's pack in the morning
 - **Channel Day 2 (14 December, 15:46).** The first clean channel cycle: agy built B-174-fix-1 on `uranus`, the Studio reviewed it (pass, `team/reviews/B-174-fix-1.md`) and closed the run. You merged it: `service` `main` is `bd34924e`, still 0.54.1, no redeploy needed. Before the next deploy, check the live copy's Python is 3.13 or newer. Still yours: delete the branch; Step 7 of the `vaultbot` split after 11:53 on 15 December
 - **Monday rejoin (14 December, by 00:23).** `team` `main` is `27e15e2`: `agy/vault-cutover` and `agy/forms-peer` merged (`56c2270`, `forms.sh` clean), and the weekend builds peer-reviewed: B-175, B-176, B-177, C-47-fix-1 pass; C-71-fix-2 passes with one fixture line owed at the join; agy's C-47 and B-174 reviews filed (B-174 leaves B-174-fix-1, level 1). Joins briefed: **J-11** (app: C-37, C-40, C-41, C-47, C-71, C-72 lines) and **J-12** (service: D-24, B-174 to B-177), both trial-merged; nothing queued. L3 still held: B-172, B-173-fix-2, C-44, C-67, C-68, C-73-fix-1, C-60, A-379/A-380. The weekend: [[2026-12-13-weekend-handover|Proposals: the weekend handover]]
 - **Run 24 closed at 14:07** (Claude's week at 94%, Fable 96%; it resets Sunday at 23:00). Its cuts: the service 0.54.0 (in) and the app 0.59.0 (your merge and Must try, below). Built and waiting for Monday's reviews: C-44, C-47, C-67, C-68, B-172, B-174; held: C-60 and three fixes. Until Monday the work is the Google team's (below). The close: `team/plans/2026-12-09/lead-state-run-24.md`, "The close of run 24"; the week's plan: `team/plans/2026-12-09/the-rest-of-the-week.md`

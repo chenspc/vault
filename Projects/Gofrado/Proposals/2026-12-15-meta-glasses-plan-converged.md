@@ -29,6 +29,14 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
   - no recognising faces, ever
   - the glasses go off around other people
 
+## From agy's answer to Claude's draft ([[2026-12-15-glasses-plan-agy|02:09]]), also taken
+
+- [x] **Android uses Meta's DAT for Android, not `visor`.** `visor` is AGPL-3.0, so nothing of it could enter Gofrado, and it replaces the Meta AI app by reverse-engineered protocols, which is brittle on new Gen 3 firmware. It may be read as a reference only if Phase 0 shows DAT refuses the Gen 3, and never linked
+- [x] **Antigravity's MCP entry:** `~/.gemini/config/` is closed to agy's own writes. So either Chen pastes the block into `~/.gemini/config/mcp_config.json`, or it goes in a workspace's `.agents/mcp_config.json`, which agy keeps
+- [x] **A push for agy too, later (Phase 2b, if wanted):** `agy -p --input-format stream-json --output-format stream-json`, with scoped `--settings`, never skipping permissions. Pull stays the baseline
+- [x] **`speak` uses Apple's voice (`say` on `mbp`), with no cloud voice;** the Pixel's screen comes by `adb exec-out screencap -p`
+- [x] **Which phone pairs the glasses:** whichever is **not** under test that day. Both drafts agree on that, and Chen chooses
+
 ## Who does what
 
 | Phase | Chen | Claude (a local chat on `mbp`) | agy (Antigravity on `mbp`, interactive) |
