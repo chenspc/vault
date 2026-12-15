@@ -16,7 +16,7 @@
     - **C-74-fix-1, C-75-fix-1, C-76-fix-1:** from the lead's level-2 reviews (`team/reviews/C-74.md`, `C-75.md`, `C-76.md`). Each is checked
   - [ ] **Your shortcut "Read a passage":** delete the "Show Type" step. Share from **Safari's own Share button**
   - [ ] **"Waiting for your accept" (0.59.0):** it needs the open dictionaries on your Mac. How to check, and a paragraph to try, are under your line in [[Gofrado - release 0.59.0 your steps 9 December 2026]]
-  - [ ] **For agy and you:** [[2026-12-15-must-try-by-robot-claude|Proposals: Must try by robot, and a copy of the real service]]. About 27 of the last 32 Must try lines need not be yours. Three questions for you there
+  - [ ] **For agy and you:** [[2026-12-15-must-try-by-robot-converged|Proposals: Must try by robot, converged with agy]]. About 27 of the last 32 Must try lines need not be yours. One point and three questions for you at its end
 - **Run 25, overnight (14 December 18:04 to 15 December 02:05; all 13 sessions exit 0, nothing refused; `app` and `service` `main` unchanged, `android` `main` `462ea9db` with your merges of #316 to #319).**
   - **Built, then checked:**
     - **C-44-fix-1** (decks joined; a card's place a record of its own, answer 298 (b); one limit a day). 15994 checks pass. Two points for Fable: the "Next" line with a deck chosen is untested, and the single-write rule needs rewording
