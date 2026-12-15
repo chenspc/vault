@@ -42,6 +42,14 @@ cd /Users/chen/Code/Duo && git push origin --delete piece/C-31 piece/C-32 piece/
 - [x] The cog, then "Test connection". Right: "Connected to Gofrado on your Mac 0.54.0."
 - [ ] "Capture", "Captured words", "Cards". On "Make cards", if meanings wait: the row "Waiting for your accept" with a count of words; tap it. Right: each word with its numbered meanings, each with its line: "From Wiktionary, in Claude's words", "From Open English WordNet, in Claude's words" or "No dictionary entry: written by Claude from your sentence". **Do not tap "Accept" or "Accept all" yet.** No meanings waiting: no row, and that is right
 > I don't seem to have the options "Waiting for your accept". Maybe this is only triggered by certain words, so it's better you give me some example words in an example paragraph for testing. 
+> [!NOTE] Claude (15 December, from the service's D-18 rules)
+> A meaning waits for your accept only when **both** of these hold:
+> - a captured word **Oxford has no entry for**
+> - **the open dictionaries on your Mac**, in `~/.local/share/gofrado-open-data/` (Wiktionary, WordNet, ECDICT, fetched by the coverage tool)
+>
+> With the default "Oxford first", a word Oxford lacks and no open data is simply set aside ("no dictionary entry"), so nothing waits. That is the likely reason.
+> - [ ] In Terminal: `ls ~/.local/share/gofrado-open-data/`. If it lacks `wiktionary-en.jsonl.gz`, `english-wordnet-2025.xml.gz` (or 2024) and `ecdict.csv`, nothing can wait, and the line is untestable until they are fetched
+> - [ ] If they are there, capture these three words from this made-up paragraph (my guess is that Oxford lacks them and Wiktionary has them; I cannot check Oxford from here): *"The shop's vellichor, the sonder of strangers in the rain, and an odd anemoia for a decade she never lived through kept her there till closing."* Then "Make cards". Each should come back as "Its meaning was written from an open dictionary; it waits for your accept."
 - [x] The Review tab, "Review by meanings", "Begin". On the answer side of a card made from Oxford, tap the book button. Right: its entry as before; "Done" closes it
 > Two issues.
 > 1. There are two "book buttons", one on the top row which is available to press; the other next to the word, greyed out and not for pressing. I think we can remove the grey one as it's misleading and pressing it would leave to wrong actions. For cards that don't have additional entry page, we can just grey out the top row blue button. 
