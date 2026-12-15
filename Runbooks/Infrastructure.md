@@ -9,7 +9,8 @@ tags: [infra, runbook, ssh]
 | `menglou` | Mac Studio M1 Max 64GB | Admin (`sudo`, Homebrew, `fdesetup`) | — |
 | `celebrimbor` | Mac Studio M1 Max 64GB | Coding agents (`claude`, `tmux`, worktrees) | `~/Code`, `~/worktrees`, `~/vault` |
 | `uranus` | Linux Mini PC | Admin (`apt`, Tailscale, systemd, LAN jump) | — |
-| `titania` | Linux Mini PC | Coding & 24/7 automation ($200/mo API) | `~/automations`, `~/vault`, `~/logs` |
+| `titania` | Linux Mini PC | Coding agents (`gofrado`: agy runner, channel). No vault, vault key or API key since 15 Dec 2026 | `~/Code` |
+| *(no alias)* | Linux Mini PC | 24/7 vault automation (`vaultbot`, $200/mo API); reach it from `uranus` with `sudo -u vaultbot` | `~/automations`, `~/vault`, `~/logs` |
 
 ## Mac Studio FileVault Recovery
 - Never run `sudo reboot` or `sudo shutdown -r` on `menglou`.
@@ -18,11 +19,12 @@ tags: [infra, runbook, ssh]
 
 
 This is a test line. 
-## Headless Automations (`titania`)
+## Headless Automations (`vaultbot` on the Linux Mini PC)
 
-- **Account & lingering:** User `gofrado` with `loginctl enable-linger gofrado` (`Linger=yes`), managed via `systemd --user`.
+- **Account & lingering:** User `vaultbot` (`Linger=yes`, home mode `750`), managed via `systemd --user`. Moved from `gofrado` on 14 Dec 2026 so the coding agents' account can't read the API key, the vault key or the vault (split runbook: `Projects/Gofrado/Proposals/2026-12-12-titania-vaultbot-split.md`). `gofrado`'s copies were removed on 15 Dec 2026, and `gofrado` has no `sudo`.
+- **Claude Code for `vaultbot`:** `claude-api` calls `vaultbot`'s own `~/.local/bin/claude`, installed separately from `gofrado`'s (2.1.347 on 15 Dec 2026). Update it as `vaultbot`: `sudo -u vaultbot -i ~/.local/bin/claude update`.
 - **API isolation:** All LLM jobs call `~/.local/bin/claude-api` (sourcing `~/.config/ai/secrets.env`, `chmod 600`) with a dedicated API key capped at `$200/mo`.
-- **Vault sync safety:** Jobs hold `/tmp/vault-git.lock`, pull `main`, and push only to `chore/vault-triage` (never force-pushing or committing directly to `main`).
+- **Vault sync safety:** Jobs hold `~/logs/vault-git.lock`, pull `main`, and push only to `chore/vault-triage` (never force-pushing or committing directly to `main`).
 - **Scripts & logs:** `~/automations/` and `~/logs/` (auto-pruned after 30 days by `infra-watchdog.sh`).
 
 ### Active Timers (GMT)
@@ -35,4 +37,5 @@ This is a test line.
 ### Day-to-Day Commands
 - Review pending automated notes on `mbp`: `vault-triage`
 - Merge into Obsidian (`main`): `vault-merge-triage`
-- Check timers & status on `titania`: `ssh titania 'systemctl --user list-timers && systemctl --user --failed'`
+- Check timers & status (as `chen` on `uranus`; `machinectl` isn't installed): `V=$(id -u vaultbot); sudo -u vaultbot XDG_RUNTIME_DIR=/run/user/$V systemctl --user list-timers; sudo -u vaultbot XDG_RUNTIME_DIR=/run/user/$V systemctl --user --failed`
+- Run a job now: the same prefix with `systemctl --user start gofrado-digest.service`; clear an old failure with `systemctl --user reset-failed`
