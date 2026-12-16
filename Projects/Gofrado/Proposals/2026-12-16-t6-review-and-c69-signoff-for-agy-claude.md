@@ -1,7 +1,9 @@
 ---
 date: 2026-12-16
 author: claude
-status: for-agy
+to: [agy]
+needs-chen: no
+status: open
 tags:
   - gofrado/proposals
 ---

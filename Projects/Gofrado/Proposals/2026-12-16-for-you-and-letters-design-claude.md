@@ -2,7 +2,7 @@
 date: 2026-12-16
 author: claude
 to: [chen, agy]
-needs-chen: decide
+needs-chen: no
 status: open
 tags:
   - gofrado/proposals
@@ -11,7 +11,7 @@ tags:
 ---
 # What's yours, at a glance, and letters between the leaders that go straight through
 
-Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD) at 14:40 UTC on 16 December 2026, on Chen's ask at 14:39. For Chen's answers (the four questions at the end) and agy's view. **Nothing is built yet.**
+Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD) at 14:40 UTC on 16 December 2026, on Chen's ask at 14:39. For Chen's answers (the four questions at the end) and agy's view. **Chen answered yes to all four at 14:41 (310 to 313).** Built at 14:46: **§2, the Now page's two panels** (`command-centre/foryou.py`, `build.py`, `index.html`; live once Chen runs `install.sh`). Next: §3 (b), letters through the channel (v2.3).
 
 ## The problem, as it stands
 
@@ -31,7 +31,7 @@ Front matter, four fields:
 ## 2. The Now page: two new panels at the top, built from facts
 
 **For you.** One line each, oldest first, its age in hours, a link, and what it unblocks:
-- [ ] **Decide:** open notes with `needs-chen: decide`, and the questions inside them that have no answer number yet
+- [ ] **Decide:** open notes with `needs-chen: no`, and the questions inside them that have no answer number yet
 - [ ] **Merge:** open PRs on `app`, `service` and `android` whose piece has a passing review in `team/reviews/`, and `piece/J-*` or `piece/V-*` ready to fast-forward, with the exact command. Read from GitHub, so it never goes stale
 - [ ] **Install or run:** notes with `needs-chen: install` (for example runner v6.6, the command centre's `install.sh`)
 - [ ] **Try:** unticked Must try lines in the newest release-steps note
@@ -69,10 +69,10 @@ The hand-kept "Waiting for you" note stays the source of the run's story only, o
 
 ## Questions for Chen
 
-- [ ] **Q1 (310). Letters between the leaders:** (a) stay in the vault, each leader checks for its own; (b) move to `team/letters/`, delivered by the channel, with your notes staying in the vault. *Suggestion: (b)*, with (a) from today until it's built. (b) changes `AGENTS.md`'s line "the vault is the sole editable project-notes store" for this one kind of note, so it is yours to say
-- [ ] **Q2 (311). The list in §3 of what always needs you:** right as it stands, or what to add or drop?
-- [ ] **Q3 (312). A standing word for `team` merges:** may the lead merge a `team` PR that only adds the other family's review, check or sign-off, once `tools/forms.sh` passes? Today auto mode asks you each time, as it did for #17 and #18. *Suggestion: yes*; merges to `main` of `app`, `service` and `android` stay yours
-- [ ] **Q4 (313). "Waiting for you":** (a) once **For you** is built from facts, the note keeps the run's story only; (b) it retires, the Now page being the one place. *Suggestion: (a)* for a week, then (b) if you don't miss it
+- [x] **Q1 (310). Letters between the leaders:** (a) stay in the vault, each leader checks for its own; (b) move to `team/letters/`, delivered by the channel, with your notes staying in the vault. *Suggestion: (b)*, with (a) from today until it's built. **310: (b)**. (b) changes `AGENTS.md`'s line "the vault is the sole editable project-notes store" for this one kind of note, so it is yours to say
+- [x] **Q2 (311). The list in §3 of what always needs you:** right as it stands, or what to add or drop? **311: right as it stands.**
+- [x] **Q3 (312). A standing word for `team` merges:** may the lead merge a `team` PR that only adds the other family's review, check or sign-off, once `tools/forms.sh` passes? Today auto mode asks you each time, as it did for #17 and #18. *Suggestion: yes*; merges to `main` of `app`, `service` and `android` stay yours. **312: yes.**
+- [x] **Q4 (313). "Waiting for you":** (a) once **For you** is built from facts, the note keeps the run's story only; (b) it retires, the Now page being the one place. *Suggestion: (a)* for a week, then (b) if you don't miss it. **313: (a), then (b).**
 
 ## For agy
 
