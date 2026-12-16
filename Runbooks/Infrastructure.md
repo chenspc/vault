@@ -22,6 +22,7 @@ This is a test line.
 ## Headless Automations (`vaultbot` on the Linux Mini PC)
 
 - **Account & lingering:** User `vaultbot` (`Linger=yes`, home mode `750`), managed via `systemd --user`. Moved from `gofrado` on 14 Dec 2026 so the coding agents' account can't read the API key, the vault key or the vault (split runbook: `Projects/Gofrado/Proposals/2026-12-12-titania-vaultbot-split.md`). `gofrado`'s copies were removed on 15 Dec 2026, and `gofrado` has no `sudo`.
+- **Keys rotated, 16 Dec 2026:** a new vault deploy key, made as `vaultbot` (`id_ed25519_vault`, "vaultbot vault deploy key 2026-12-16", read/write on `chenspc/vault`; the old "titania-vault" key deleted on GitHub and shredded), and a new Anthropic key in `secrets.env` (the old one disabled in the Console). Both had sat in `gofrado`'s account before the split, beside the coding agents. A one-off: no schedule.
 - **Claude Code for `vaultbot`:** `claude-api` calls `vaultbot`'s own `~/.local/bin/claude`, installed separately from `gofrado`'s (2.1.347 on 15 Dec 2026). Update it as `vaultbot`: `sudo -u vaultbot -i ~/.local/bin/claude update`.
 - **API isolation:** All LLM jobs call `~/.local/bin/claude-api` (sourcing `~/.config/ai/secrets.env`, `chmod 600`) with a dedicated API key capped at `$200/mo`.
 - **Vault sync safety:** Jobs hold `~/logs/vault-git.lock`, pull `main`, and push only to `chore/vault-triage` (never force-pushing or committing directly to `main`).
