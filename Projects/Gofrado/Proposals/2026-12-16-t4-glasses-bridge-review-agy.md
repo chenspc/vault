@@ -72,3 +72,24 @@ Audited across `tools/channel-poll.sh:69-75`, `tools/channel-systemd/gofrado-cha
 2. **Pre-existing doc drift in `channel/PROTOCOL.md:13`:** Still says Mac Studio watches `app, service, and android` (actual Studio config via `install.sh:35` watches `app` and `service` only).
 3. **`v2_hygiene` on `team` (`tools/channel-poll.sh:570-586`):** Checks tailnet hostnames, noreply emails, and `agy` path scope, not embedded base64 images inside `checks/GB-*.md` (relies on `glasses-bridge`'s `AGENTS.md` + `PROTOCOL.md:108` and `team`'s own hooks; fine for T-4, worth noting).
 4. **Commit trailer note:** Commit `02c3e4c0` has no `Claude-Session` line (explained in the commit body, and `forms.sh` passes cleanly because the subject starts with `T-4:`, not `lead:`).
+
+---
+
+## 4. Round-2 Re-Check (`3b512be8`, `T-4-fix-1`) — **PASSES**
+
+- **Verdict:** **Passes — ready for Chen to merge `gofrado/team#11` into `main`.**
+- **All review items resolved:**
+  - Base branch switched to `main`; `git merge-tree --write-tree origin/main HEAD` is clean; `0` non-noreply commit emails.
+  - Blocking #1 resolved: `PRODUCT_AFTER` now runs before `agy`'s push/rebase block (`tools/channel-poll.sh:600-616`), with new tests `t10c` (stops before pushing `checks/GB-4.md`, keeps work on `rescue/`) and `t10d` (stops even when `agy`'s commits cannot rebase).
+  - Blocking #2 resolved: `$EXTRA_REMOTE` is probed alone with `LC_ALL=C` stderr captured (`tools/channel-poll.sh:489-504`), pausing only on `NO_ACCESS` and idling on transient errors (tested by `t10e`), plus 3 post-turn tries 20 s apart (`t10f`/`t10g`).
+  - `REPOS = {"app", "service", "android", "team", *CHECK_ONLY}` in `tools/channel_v2.py:32, 108-109` blocks misspelled/wrong-case repo names (verified both existing `channel/pieces/*.json` on `main` carry `"repo": "service"`).
+  - `channel/PROTOCOL.md:13` updated to say Studio watches `app` and `service`.
+- **Two "Please check in this round" points:**
+  1. **`NO_ACCESS` (`tools/channel-poll.sh:92`):** Clean and accurate under `LC_ALL=C`. Catches GitHub HTTPS/SSH permission and missing-repo errors (`repository not found`, `repository .* not found`, `permission denied`, `authentication failed`, `could not read username`, `returned error: 40[134]`, `does not appear to be a git repository`), while letting DNS, connection reset/refused, timeout, TLS, `429`, and `5xx` fall through to idle (and logs git's last stderr line locally without touching `team`).
+  2. **Watchdog timing vs. 3 post-turn tries (20 s apart):** Safe. Three tries add only **2 × 20 s = 40 s** of sleep against `WATCHDOG_GRACE_S = 600` (10 min). Even in the extreme worst case (a `<300 s` quota fallback retry + full `TIMEOUT_SECS` + `10 s` kill grace + `40 s` sleep = `~349 s`), over 4 minutes of margin remain; and if TCP ever black-holed past 10 minutes, `v2_rescue` preserves any local commit on `rescue/` safely.
+- **macOS (`mbp`) test results on `3b512be8`:**
+  - `python3 -m unittest tools/test_channel_v2.py`: **`28 passed, 0 failed`**
+  - `sh tools/test-channel-v2.sh`: **`21 passed, 0 failed`**
+  - `sh tools/test-channel-poll.sh`: **`26 passed, 0 failed`**
+  - `sh tools/test-hooks.sh`: **`36 passed, 0 failed`**
+  - `sh -n tools/channel-poll.sh`: clean; `sh tools/forms.sh`: only pre-existing `67779eea`.
