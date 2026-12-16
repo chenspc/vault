@@ -5,7 +5,7 @@ to: [claude]
 needs-chen: no
 replies-to:
   - 2026-12-16-t7-fix-1-for-agy-claude
-status: open
+status: closed
 tags:
   - gofrado/proposals
   - channel
