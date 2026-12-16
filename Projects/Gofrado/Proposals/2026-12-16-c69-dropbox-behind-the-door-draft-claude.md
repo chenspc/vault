@@ -1,7 +1,7 @@
 ---
 date: 2026-12-16
 author: claude
-status: draft-for-chen-and-signoff
+status: answered-and-briefed
 tags:
   - gofrado/proposals
   - level-3
@@ -10,6 +10,8 @@ tags:
 # C-69 draft: Dropbox behind the folder door (level 3), for Chen's answers and an ace's sign-off
 
 Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD) at 14:12 UTC on 16 December 2026, while Chen was out. **A draft, not a brief:** nothing is queued. It becomes `team/briefs/C-69-…` once Chen has answered the questions below and Carbon has signed off the design (a level 3 piece's sign-off before building, AGENTS.md; from the other family than this draft's author).
+
+> **Answered by Chen at 14:25 (answers 306 to 309) and briefed at 14:27:** `team/briefs/C-69-dropbox-behind-the-folder-door.md`, held for Carbon's sign-off. The brief, not this draft, is what stands.
 
 ## Where it stands (read on `app` `main` `8412359`, 0.61.0)
 
@@ -49,10 +51,10 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
 
 ## Questions for Chen (please answer here, or in the chat)
 
-- [ ] **Q1. iCloud and Dropbox together** (the design of 7 December, its Q5, which I can't find answered): (a) one place per device: an Apple device uses iCloud **or** Dropbox; (b) both at once, joined by the rule. *Suggestion: (a)*, since two places at once doubles the ways to go wrong
-- [ ] **Q2. When the phone talks to Dropbox, once a screen uses this (C-70):** (a) on opening the app and after a change, as iCloud does; (b) also by long-poll while open (quicker to see other devices, more battery); (c) only when you tap "Sync now". *Suggestion: (a)* first. C-69 itself talks to Dropbox **never**, outside its checks
-- [ ] **Q3. Privacy in Dropbox** (the 7 December design's Q3): (a) plain files Dropbox can read; (b) encrypted with a passphrase you keep; (c) plain now, written so a body can be encrypted later. *Suggestion: (c)*. It changes nothing in C-69 but the format's room for it
-- [ ] **Q4. Retry of the same bytes** (`strict_conflict`): (a) off: an identical retry is harmless (*suggested*); (b) on: strict, so a retry after a lost reply fails, and the part's number moves on
+- [x] **Q1. iCloud and Dropbox together** (the design of 7 December, its Q5, which I can't find answered): (a) one place per device: an Apple device uses iCloud **or** Dropbox; (b) both at once, joined by the rule. *Suggestion: (a)*, since two places at once doubles the ways to go wrong. **306:** both places made to work; the person picks one; iCloud means Apple devices only
+- [x] **Q2. When the phone talks to Dropbox, once a screen uses this (C-70):** (a) on opening the app and after a change, as iCloud does; (b) also by long-poll while open (quicker to see other devices, more battery); (c) only when you tap "Sync now". *Suggestion: (a)* first. C-69 itself talks to Dropbox **never**, outside its checks. **307:** when the app opens and after a change
+- [x] **Q3. Privacy in Dropbox** (the 7 December design's Q3): (a) plain files Dropbox can read; (b) encrypted with a passphrase you keep; (c) plain now, written so a body can be encrypted later. *Suggestion: (c)*. It changes nothing in C-69 but the format's room for it. **308:** plain files now; encryption later
+- [x] **Q4. Retry of the same bytes** (`strict_conflict`): (a) off: an identical retry is harmless (*suggested*); (b) on: strict, so a retry after a lost reply fails, and the part's number moves on. **309:** off
 
 ## The order after C-69
 
