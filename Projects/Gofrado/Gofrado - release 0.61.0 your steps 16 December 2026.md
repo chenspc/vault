@@ -18,14 +18,14 @@ Written at 03:44 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfS
 
 ## Your steps: the app (all in `~/Code/Duo`, the clone you build from)
 
-- [ ] **Update it first:** it was 0.60.0 when you ran `version.sh` at 03:36
+- [x] **Update it first:** it was 0.60.0 when you ran `version.sh` at 03:36
   ```
   cd ~/Code/Duo && git fetch origin && git checkout main && git merge --ff-only origin/main
   ```
-- [ ] `cd ~/Code/Duo && sh Checks/version.sh` (it says 0.61.0 (6100))
-- [ ] `cd ~/Code/Duo && sh Checks/build.sh mac clean` (it ends with 0 errors, 0 warnings)
-- [ ] `cd ~/Code/Duo && sh Checks/build.sh watch` (the watcher again)
-- [ ] In Xcode, run Gofrado on the iPhone. Once it is on the phone, press Stop in Xcode and open Gofrado from the Home screen
+- [x] `cd ~/Code/Duo && sh Checks/version.sh` (it says 0.61.0 (6100))
+- [x] `cd ~/Code/Duo && sh Checks/build.sh mac clean` (it ends with 0 errors, 0 warnings)
+- [x] `cd ~/Code/Duo && sh Checks/build.sh watch` (the watcher again)
+- [x] In Xcode, run Gofrado on the iPhone. Once it is on the phone, press Stop in Xcode and open Gofrado from the Home screen
 - [ ] Tell me "app built", with anything odd
 
 **Tidy, when you like, after the build** (18 branches, each wholly inside `main`, checked at 03:43):
@@ -38,12 +38,12 @@ cd ~/Code/Duo && git push origin --delete piece/C-44 piece/C-44-fix-1 piece/C-44
 On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-out)" unless a line says otherwise. Made-up words are fine.
 
 **Decks (C-44)**
-- [ ] "Review": "New deck", a made-up name, "Make". The menu lists "All cards" and your deck
-- [ ] "Capture": "Make a card" on one explained word. In "Review", your deck: "1 new · 0 learning · 0 to review"; "Begin" shows that card alone. "All cards": every card, as before
-- [ ] "New deck" with the same name in other capitals: a red line under the menu says there is one already
+- [x] "Review": "New deck", a made-up name, "Make". The menu lists "All cards" and your deck
+- [x] "Capture": "Make a card" on one explained word. In "Review", your deck: "1 new · 0 learning · 0 to review"; "Begin" shows that card alone. "All cards": every card, as before
+- [x] "New deck" with the same name in other capitals: a red line under the menu says there is one already
 
 **Dropbox (C-68)** (your real Dropbox account)
-- [ ] Settings, "Dropbox", "Sign in to Dropbox", then "Use this code" with anything pasted, **before** "Open Dropbox": a red line "Open Dropbox first: …", and nothing else happens
+- [x] Settings, "Dropbox", "Sign in to Dropbox", then "Use this code" with anything pasted, **before** "Open Dropbox": a red line "Open Dropbox first: …", and nothing else happens
 - [ ] "Open Dropbox": Safari opens Dropbox's page. Sign in, allow Gofrado, copy the code; back in Gofrado, "Paste the code", "Use this code": "Signed in to Dropbox." within a few seconds
 - [ ] Close Gofrado from the app switcher and open it: still signed in. Then "Sign out of Dropbox", "Sign out": "Sign in to Dropbox" again, and still after closing and opening. Your Dropbox's "Gofrado" folder is unchanged
 
