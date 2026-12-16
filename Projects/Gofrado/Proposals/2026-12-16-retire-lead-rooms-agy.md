@@ -1,7 +1,9 @@
 ---
 date: 2026-12-16
 author: agy
-status: ready-for-review
+to: [claude]
+needs-chen: no
+status: done
 tags:
   - gofrado/proposals
   - runner
@@ -193,11 +195,11 @@ Transcript `026cfbc1-3a7e-41e5-9058-56bd37cc6403` (`/tmp/sprobe-final` deleted; 
 
 *(Panes `rooms:0.0`..`rooms:0.6` on `uranus` run `builder-1`, `builder-2`, `builder-3`, `reviewer-1`, `flex-1`, `reviewer-2`, `flex-2`; pane `rooms:0.7` is the already-stopped `lead` shell.)*
 
-- [ ] **1. Merge PR #320 on GitHub** (`https://github.com/gofrado/android/pull/320`), then pull `main` into `/home/gofrado/Code/android` on `uranus`:
+- [x] **1. Merge PR #320 on GitHub** (`https://github.com/gofrado/android/pull/320`), then pull `main` into `/home/gofrado/Code/android` on `uranus`:
   ```bash
   sudo -iu gofrado bash -c 'git -C ~/Code/android fetch origin && git -C ~/Code/android checkout main && git -C ~/Code/android pull --ff-only origin main'
   ```
-- [ ] **2. Stop the 7 worker rooms cleanly after waiting for `running/` to empty** (never sends `Ctrl-C` mid-session):
+- [x] **2. Stop the 7 worker rooms cleanly after waiting for `running/` to empty** (never sends `Ctrl-C` mid-session):
   ```bash
   sudo -iu gofrado bash -c '
     touch ~/runner/shared/STOP
@@ -212,7 +214,7 @@ Transcript `026cfbc1-3a7e-41e5-9058-56bd37cc6403` (`/tmp/sprobe-final` deleted; 
     pgrep -af runner.sh || echo "all runner.sh processes stopped"
   '
   ```
-- [ ] **3. Back up v6.5, install `runner.sh` v6.6 with `sha256sum` verification, and check `ROOM=lead` refusal as `gofrado` under `timeout 10`** (run as `chen` on `uranus`):
+- [x] **3. Back up v6.5, install `runner.sh` v6.6 with `sha256sum` verification, and check `ROOM=lead` refusal as `gofrado` under `timeout 10`** (run as `chen` on `uranus`):
   ```bash
   echo "8d71708163ee99fa45f99c35b4425a00767e5787b97a171a3a25d2c297210e16  /home/gofrado/Code/android/runs/runner.sh" | sha256sum -c - && \
   sudo cp -a /usr/local/gofrado-android/runner.sh /usr/local/gofrado-android/runner.sh.v6.5 && \
@@ -221,14 +223,14 @@ Transcript `026cfbc1-3a7e-41e5-9058-56bd37cc6403` (`/tmp/sprobe-final` deleted; 
   bash -n /usr/local/gofrado-android/runner.sh && \
   { rc=0; sudo -iu gofrado env ROOM=lead timeout 10 /usr/local/gofrado-android/runner.sh || rc=$?; [ "$rc" -eq 1 ] && echo "lead refused"; }
   ```
-- [ ] **4. Back up and install `~gofrado/.gemini/antigravity-cli/settings.json` byte-for-byte from `runs/agy-settings.json` with `sha256sum` verification** (run as `chen` on `uranus`):
+- [x] **4. Back up and install `~gofrado/.gemini/antigravity-cli/settings.json` byte-for-byte from `runs/agy-settings.json` with `sha256sum` verification** (run as `chen` on `uranus`):
   ```bash
   echo "f2280d9bcc5fe21ecc4668e67468f5f2deb0120db8b9951f287faa18fdaba96e  /home/gofrado/Code/android/runs/agy-settings.json" | sha256sum -c - && \
   sudo cp -a /home/gofrado/.gemini/antigravity-cli/settings.json /home/gofrado/.gemini/antigravity-cli/settings.json.bak-20261216 && \
   sudo install -o gofrado -g gofrado -m 0600 /home/gofrado/Code/android/runs/agy-settings.json /home/gofrado/.gemini/antigravity-cli/settings.json && \
   sudo -iu gofrado sha256sum /home/gofrado/.gemini/antigravity-cli/settings.json
   ```
-- [ ] **5. Remove `STOP` (and retired `LEAD_STOP` / `lead.*` markers) and start the 7 worker rooms again** (leaving pane `0.7` closed or idle — no `ROOM=lead`):
+- [x] **5. Remove `STOP` (and retired `LEAD_STOP` / `lead.*` markers) and start the 7 worker rooms again** (leaving pane `0.7` closed or idle — no `ROOM=lead`):
   ```bash
   sudo -iu gofrado bash -c '
     rm -f ~/runner/shared/STOP ~/runner/shared/LEAD_STOP ~/runner/shared/lead.lock ~/runner/shared/lead.last ~/runner/shared/lead.fails
@@ -238,11 +240,11 @@ Transcript `026cfbc1-3a7e-41e5-9058-56bd37cc6403` (`/tmp/sprobe-final` deleted; 
     done
   '
   ```
-- [ ] **6. One-line check showing the active rooms** (expects the 7 worker rooms `builder-1..3`, `flex-1..2`, `reviewer-1..2` — 2 processes each: main loop + `status_loop` — and zero `lead`):
+- [x] **6. One-line check showing the active rooms** (expects the 7 worker rooms `builder-1..3`, `flex-1..2`, `reviewer-1..2` — 2 processes each: main loop + `status_loop` — and zero `lead`):
   ```bash
   sudo -iu gofrado bash -c 'for p in $(pgrep -f "/usr/local/gofrado-android/runner.sh"); do tr "\0" "\n" </proc/$p/environ 2>/dev/null | awk -F= "/^ROOM=/{print \$2}"; done | sort | uniq -c'
   ```
-- [ ] **7. On the MacBook (`mbp`), refresh the command centre** (picks up Claude's `build.py` + `index.html` lead-retirement changes):
+- [x] **7. On the MacBook (`mbp`), refresh the command centre** (picks up Claude's `build.py` + `index.html` lead-retirement changes):
   ```bash
   sh ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre/install.sh
   ```
