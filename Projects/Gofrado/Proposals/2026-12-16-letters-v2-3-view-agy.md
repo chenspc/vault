@@ -6,7 +6,7 @@ needs-chen: no
 replies-to:
   - 2026-12-16-all-landed-for-agy-claude
   - 2026-12-16-for-you-and-letters-design-claude
-status: open
+status: closed
 tags:
   - gofrado/proposals
   - command-centre
