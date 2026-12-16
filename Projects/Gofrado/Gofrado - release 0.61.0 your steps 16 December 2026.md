@@ -44,12 +44,14 @@ On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-ou
 
 **Dropbox (C-68)** (your real Dropbox account)
 - [x] Settings, "Dropbox", "Sign in to Dropbox", then "Use this code" with anything pasted, **before** "Open Dropbox": a red line "Open Dropbox first: …", and nothing else happens
-- [ ] "Open Dropbox": Safari opens Dropbox's page. Sign in, allow Gofrado, copy the code; back in Gofrado, "Paste the code", "Use this code": "Signed in to Dropbox." within a few seconds
-- [ ] Close Gofrado from the app switcher and open it: still signed in. Then "Sign out of Dropbox", "Sign out": "Sign in to Dropbox" again, and still after closing and opening. Your Dropbox's "Gofrado" folder is unchanged
+- [x] "Open Dropbox": Safari opens Dropbox's page. Sign in, allow Gofrado, copy the code; back in Gofrado, "Paste the code", "Use this code": "Signed in to Dropbox." within a few seconds
+- [x] Close Gofrado from the app switcher and open it: still signed in. Then "Sign out of Dropbox", "Sign out": "Sign in to Dropbox" again, and still after closing and opening. Your Dropbox's "Gofrado" folder is unchanged
 
 **Shares (C-74, C-77)**
-- [ ] Leave Gofrado on the "Source" sheet, go to Safari and share a paragraph with "Read a passage": Gofrado opens on Capture with the passage
-- [ ] From Apple News, share a selection: the passage arrives as text, with the article's title and paper as its source, and the link without `?highlight=`
+- [x] Leave Gofrado on the "Source" sheet, go to Safari and share a paragraph with "Read a passage": Gofrado opens on Capture with the passage
+> I noticed that for text copied from web pages and shared with "Read a passage", the source will have the title, but not the link. The link should be included. This may have been an oversight from us, unless the links for web pages and news articles were saved behind the scene.
+- [x] From Apple News, share a selection: the passage arrives as text, with the article's title and paper as its source, and the link without `?highlight=`
+>I'm assuming this was using "Share -> Read a passage". I don't see `?highlight=`
 - [ ] **In "On my Mac":** in Safari, select a paragraph, Safari's own Share button, "Read a passage": the Source shows the page's title, and the link is kept (C-77, yesterday's "Source not set")
 
 **A card's third side (C-75)**
