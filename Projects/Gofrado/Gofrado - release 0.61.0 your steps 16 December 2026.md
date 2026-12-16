@@ -49,14 +49,16 @@ On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-ou
 
 **Shares (C-74, C-77)**
 - [x] Leave Gofrado on the "Source" sheet, go to Safari and share a paragraph with "Read a passage": Gofrado opens on Capture with the passage
-> I noticed that for text copied from web pages and shared with "Read a passage", the source will have the title, but not the link. The link should be included. This may have been an oversight from us, unless the links for web pages and news articles were saved behind the scene.
+>I noticed that for text copied from web pages and shared with "Read a passage", the source will have the title, but not the link. The link should be included. This may have been an oversight from us, unless the links for web pages and news articles were saved behind the scene.
 - [x] From Apple News, share a selection: the passage arrives as text, with the article's title and paper as its source, and the link without `?highlight=`
 >I'm assuming this was using "Share -> Read a passage". I don't see `?highlight=`
-- [ ] **In "On my Mac":** in Safari, select a paragraph, Safari's own Share button, "Read a passage": the Source shows the page's title, and the link is kept (C-77, yesterday's "Source not set")
+- [x] **In "On my Mac":** in Safari, select a paragraph, Safari's own Share button, "Read a passage": the Source shows the page's title, and the link is kept (C-77, yesterday's "Source not set")
+>Yes the link is kept in this setting.
 
 **A card's third side (C-75)**
-- [ ] In "Review by meanings", turn a card made from Oxford: one book button, at the top; on its third side, the word once, with the IPA under it in smaller type
-- [ ] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
+- [x] In "Review by meanings", turn a card made from Oxford: one book button, at the top; on its third side, the word once, with the IPA under it in smaller type
+>I noticed that the example sentences in the dictionary entries are not separated from the definition. I think this should be separate and mimic the layout (colour scheme) of the cards. We can display all sentences immediately after their definitions, no animation of moving sentences up and down is needed as in the case of the card's back side. This is also true for the etymology (purple). I also noticed that the text the etymology section on the back side of the card is hard to read, we should make the text colour black so that it's more pronounced agains the purple background. 
+- [x] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
 
 **Badges (C-76)**
 - [ ] In a streak's history: the badges are tiles of one size, each showing its day whole; a tap says how it is earned, the day and the streak
