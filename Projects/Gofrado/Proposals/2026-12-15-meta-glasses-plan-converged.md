@@ -68,7 +68,7 @@ In Terminal, `cd` to a fresh clone of `gofrado/team`, then `claude`. Paste this:
 >
 > Then propose the bridge's first files for `gofrado/glasses-bridge` and wait for my go. Rules: read third-party code before running it; no auto-approve or `--dangerously-skip-permissions`; no frame, screenshot or recording in any repository or note; no tailnet hostname, key or token written anywhere; ask before anything that listens on the network or uses my accounts. Work in checkbox steps, one line each on what you did.
 >
-> My setup now: glasses paired to `<Pixel / iPhone>`; Developer Mode `<on / not yet>`; I mark books with `<highlighter / pencil / finger / e-reader>`.
+> My setup now: glasses paired to `iPhone`; Developer Mode `on`; I mark books with `highlighter / pencil`.
 
 ### agy: a new Antigravity chat on `mbp`, interactive
 
@@ -79,4 +79,4 @@ In Terminal, `cd` to a fresh clone of `gofrado/team`, then `claude`. Paste this:
 >
 > Then propose the Pixel companion app's first steps and your review plan for Claude's bridge, in a Proposals note, and wait for my go before installing anything or making a repository. Rules: read third-party code before running it; no auto-approve; no frame, screenshot or recording in any repository or note; no tailnet hostname, key or token written anywhere.
 >
-> My setup now: glasses paired to `<Pixel / iPhone>`; Developer Mode `<on / not yet>`; I mark books with `<highlighter / pencil / finger / e-reader>`.
+> My setup now: glasses paired to `iPhone`; Developer Mode `on`; I mark books with `highlighter / pencil`.

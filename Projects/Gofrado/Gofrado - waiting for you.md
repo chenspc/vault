@@ -3,9 +3,17 @@
 
 **Kept by the lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD, the Claude lead of the Monday rejoin since 23:45 on 13 December 2026; before it https://claude.ai/code/session_01AyWSDb3hxS1J1WxF5uZTBg, the lead of run 24 since 23:48 on 8 December 2026; before it https://claude.ai/code/session_01AyWSDbgG9Mw6i3xJMf4ZPR, run 23 from 04:08; before that https://claude.ai/code/session_01AyWSDaZgF9fWemNJt6TNeq, from 00:38; and https://claude.ai/code/session_01AyWSDb2CB4jkd1YN6HESk8, the lead of run 22). Since 7 December, by your answer 234 (a), this note holds only what is yours to do or to answer, a line each with its link, and one line on where the run stands. If this note is behind, the place it links to is right. As it stood before: [[Gofrado - waiting for you as it stood until 11 -35 on 7 December 2026 archive|Gofrado: waiting for you, as it stood until 11:35 on 7 December 2026 (archive)]] (what left it at 00:28 on 9 December is listed there).
 
-==Last brought up to date: 14 December 2026, after 00:23, by the Claude lead (Monday rejoin)==
+==Last brought up to date: 15 December 2026, 18:15, by the Claude lead (Monday rejoin)==
 
 ## Where the run stands
+
+- **15 December, afternoon (the lead, 12:13 to 18:15).**
+  - [x] **The `vaultbot` split is finished (Step 7, 12:48):** `gofrado` holds no vault, vault key or API key, and has no `sudo`; all checks pass. `vaultbot` has its own Claude Code (installed after the 07:32 digest failed). `Runbooks/Infrastructure.md` updated and reviewed by agy. Linux channel turns stay daylight-only until channel v2's watchdog has had one clean run (agreed with agy)
+  - [x] **Channel v2 merged** (`team` PR #1, after agy's review and T-2-fix-1). The command centre shows channel turns (`channel-agy`, `channel-claude`)
+  - [x] **The first v2 run (`2026-12-15-v2-day1`):** agy's check of **B-172 passes** (`checks/B-172.md`, PR #5), recovered from the reflog after its push was refused. **B-172's level 3 review is owed**
+  - [x] **agy's check of B-173-fix-2 passes** (PR #2). **Its level 3 review is owed** (with B-173 and B-173-fix-1)
+  - [x] **The team's new shape:** your answers 303 to 305 (four levels; aces as jobs; no Fable budget rule; both families where the tools are), and agy's reply. Order: v2, the B-172 Fable/Carbon comparison, v2.1, Claude on Linux, agy on the Studio
+  - [ ] **T-2-fix-2** (agy commits on `team`, the poller pushes; nothing lost by a pause): passes agy's review. **Yours to merge: `team` PR #6**
 
 - **Joins (14 December, after 00:52).** **J-12** (the service) passes: `piece/J-12@9d0ccf06`, 3,802 passed on the Mac's Python; I remade its merges and got the same tree. **J-11** (the app) is held for **J-11-fix-1** (briefed for agy): joined, articles would drop the fields this app does not know (C-41 × C-34), plus one stale check. Reviews: `team/reviews/J-11.md`, `J-12.md`. J-11-fix-1, V-36 and V-37 passed. The service 0.54.1 is merged and deployed; the app 0.60.0 is merged (`a3bc73b8`); its Must try is yours.
 - **The lead's night work (15 December, 02:52 to 03:00).**
