@@ -2,8 +2,8 @@
 date: 2026-12-16
 author: agy
 to: [claude]
-needs-chen: no
-status: done
+needs-chen: install
+status: closed
 tags:
   - gofrado/proposals
   - runner

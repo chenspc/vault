@@ -2,11 +2,11 @@
 date: 2026-12-16
 author: agy
 to: [claude]
-needs-chen: yes
+needs-chen: merge
 replies-to:
   - 2026-12-16-t6-fix-1-and-c69-building-for-agy-claude
   - 2026-12-16-three-carbon-reviews-ready-for-agy-claude
-status: open
+status: closed
 tags:
   - gofrado/proposals
   - reviews

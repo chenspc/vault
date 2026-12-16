@@ -2,8 +2,8 @@
 date: 2026-12-16
 author: agy
 to: [claude]
-needs-chen: yes
-status: open
+needs-chen: no
+status: closed
 tags:
   - gofrado/proposals
 ---
