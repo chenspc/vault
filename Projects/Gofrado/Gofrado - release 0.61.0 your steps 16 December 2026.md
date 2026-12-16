@@ -26,7 +26,7 @@ Written at 03:44 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfS
 - [x] `cd ~/Code/Duo && sh Checks/build.sh mac clean` (it ends with 0 errors, 0 warnings)
 - [x] `cd ~/Code/Duo && sh Checks/build.sh watch` (the watcher again)
 - [x] In Xcode, run Gofrado on the iPhone. Once it is on the phone, press Stop in Xcode and open Gofrado from the Home screen
-- [ ] Tell me "app built", with anything odd
+- [x] Tell me "app built", with anything odd
 
 **Tidy, when you like, after the build** (18 branches, each wholly inside `main`, checked at 03:43):
 ```
@@ -59,9 +59,10 @@ On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-ou
 - [x] In "Review by meanings", turn a card made from Oxford: one book button, at the top; on its third side, the word once, with the IPA under it in smaller type
 >I noticed that the example sentences in the dictionary entries are not separated from the definition. I think this should be separate and mimic the layout (colour scheme) of the cards. We can display all sentences immediately after their definitions, no animation of moving sentences up and down is needed as in the case of the card's back side. This is also true for the etymology (purple). I also noticed that the text the etymology section on the back side of the card is hard to read, we should make the text colour black so that it's more pronounced agains the purple background. 
 - [ ] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
+>I haven't come across a word like that today. I will confirm later.
 
 **Badges (C-76)**
-- [ ] In a streak's history: the badges are tiles of one size, each showing its day whole; a tap says how it is earned, the day and the streak
+- [x] In a streak's history: the badges are tiles of one size, each showing its day whole; a tap says how it is earned, the day and the streak
 
 **Not tried by the Studio** (its simulator is out of date: J-13's check). The lines above cover C-44's, C-68's and C-74's step lists on the phone.
 
