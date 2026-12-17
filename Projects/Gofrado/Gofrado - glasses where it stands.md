@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 02:27==
+==Last brought up to date: 17 December 2026, 02:33==
 
 ## Where it stands
 
@@ -24,15 +24,18 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Claude Code on `mbp`** built GB-8 and pushed it
 - [x] **Claude (cloud)** read the code and opened the pull request
 - [x] **Claude Code on `mbp`** mended five points that Claude (cloud) found, each with a test
-- [ ] **Chen:** tries the app by hand
-- [ ] **Agy:** reviews pull request 8, in a note in `Proposals/`. Claude (cloud) looks for it by itself, on a schedule
+- [x] **Chen** tried the app by hand at 02:29: all as expected. After a lock of a minute and a half, the picture came back by itself, without "Try again"
+- [x] **Agy** reviewed pull request 8: one blocking point, in how a dropped screen is opened again, and everything else passes ([[2026-12-17-glasses-bridge-pr8-review-agy]])
+- [ ] **Claude Code on `mbp`:** mends it, with agy's three smaller points (GB-8-fix-2)
+- [ ] **Claude (cloud)** checks the fix, and **agy** re-checks it
+- [ ] **Chen:** a short second try, of locking and unplugging only
 - [ ] **Chen:** merges it, because it uses the camera permission
 - [ ] Then GB-9 and GB-10. **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
-- [ ] **Try Gofrado lens** (the list is in the cloud glasses chat), and ask agy for its review of pull request 8
-- [ ] Then merge pull request 8, if both go well
+- [ ] Pass agy's points on to the chat on `mbp` (the message is in the cloud glasses chat)
+- [ ] Merge pull request 8, once agy has passed the fix
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided
@@ -78,6 +81,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 
 **Notes, newest first:**
 - [[2026-12-17-glasses-bridge-GB-8-plan-claude]] (open until GB-8 is merged), and [[2026-12-17-glasses-bridge-GB-8-plan-review-agy|agy's comments]]
+- [[2026-12-17-glasses-bridge-pr8-review-agy]] (open until GB-8-fix-2 is re-checked)
 - [[2026-12-17-glasses-answers-to-record-claude]] (closed: 317 to 321)
 - [[2026-12-16-glasses-bridge-pr3-review-agy]], [[2026-12-16-glasses-bridge-fable-signoff-claude]]
 - [[2026-12-16-glasses-bridge-pr2-review-agy]]
