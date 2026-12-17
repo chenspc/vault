@@ -8,27 +8,29 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 01:55==
+==Last brought up to date: 17 December 2026, 02:20==
 
 ## Where it stands
 
 - [x] **The design is signed off** (level 3, by Fable, 16 December): `README.md`, `TOOLS.md`, `BUILD.md`
 - [x] **The trial before A1 is done** (17 December), and its app is deleted
 - [ ] **A1, pictures, has started.** It has three parts: GB-8 the Mac app, GB-9 the tools, GB-10 the changing band
-- **Running now:** GB-8, built by the Claude Code chat on `mbp` since about 01:54. Nothing is pushed yet, and no pull request is open
+- **GB-8 is built and pushed** (02:14, 59 tests pass on `mbp`). Draft pull request [#8](https://github.com/gofrado/glasses-bridge/pull/8). Claude (cloud) has read all of it: it follows the agreed list, and two faults come first, below
 
 ## Next
 
 - [x] **Agy and Claude (cloud)** have commented on the plan for GB-8. Every point is taken: [[2026-12-17-glasses-bridge-GB-8-plan-claude]]
 - [x] **Chen** gave the go for GB-8
-- [ ] **Claude Code on `mbp`:** builds GB-8 and pushes `piece/GB-8`
-- [ ] **Claude (cloud):** looks for the push by itself, on a schedule, then reads the code and opens the pull request
+- [x] **Claude Code on `mbp`** built GB-8 and pushed it
+- [x] **Claude (cloud)** read the code and opened the pull request
+- [ ] **Claude Code on `mbp`:** mends two faults, with tests: pictures that stay in memory past 30 seconds once a phone stops sending, and an unplugged phone that can be listed again. Three smaller points are in the pull request
+- [ ] **Claude (cloud):** looks for the mended code by itself, on a schedule, and checks it
 - [ ] **Chen:** tries the app by hand. **Agy:** reviews it. **Chen:** merges it, because it uses the camera permission
 - [ ] Then GB-9 and GB-10. **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
-- Nothing needs you now, except the approvals that the chat on `mbp` asks for while it builds
+- [ ] Pass the fixes on to the chat on `mbp` (the message is in the cloud glasses chat). Trying the app comes after them
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided
