@@ -2,7 +2,7 @@
 
 #gofrado/install
 
-Written at 15:15 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). **Not decided yet: for when you choose to.** About 20 minutes, in a quiet hour.
+Written at 15:15 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). **Decided by you at 15:16; brought up to date at 15:23 with what the lookups found.** About 20 minutes.
 
 **The approach:** rename the login only; the home stays `/home/gofrado`; the user's number stays the same, so every file it owns stays its own. No `/home/titania` link: `oberon`'s and agy's settings allow or deny folders by the path `/home/gofrado`, and a second path to the same folder could slip past them.
 
@@ -10,31 +10,29 @@ Written at 15:15 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfS
 
 ## 1. Before (You, on uranus)
 
-- [ ] Nothing in the system's own files names it beyond the usual (each should print only lines you recognise, or nothing):
-  ```
-  sudo crontab -l -u gofrado 2>&1 | head -3
-  sudo grep -rn gofrado /etc/udev/rules.d /etc/sudoers /etc/sudoers.d /etc/systemd/system 2>/dev/null
-  grep -n gofrado /etc/subuid /etc/subgid
-  ```
-  Tell me what they print before going on
-- [ ] No channel run open and no Android run (I say so when you ask)
-- [ ] Stop agy's lane and the Android rooms: as `gofrado`, `systemctl --user stop gofrado-channel-agy.timer` and leave each room's tmux window; then, as you: `sudo loginctl terminate-user gofrado`
-- [ ] `pgrep -u gofrado` prints nothing (the rename refuses while the user has processes)
+- [x] The lookups (15:18 and 15:22): no crontab; `gofrado` in `/etc/subuid` and `/etc/subgid` (line 2 of each); under `/etc` only the account files and CUPS's printer-notice subscriptions (harmless; the desktop makes a new one under the new name); the desktop's record `/var/lib/AccountsService/users/gofrado`; nothing in NoMachine's settings
+- [ ] `id gofrado`: note the uid and the groups, to compare after
+- [ ] **Wait for my word** that agy's turn has ended (it runs as `gofrado`)
+- [ ] Save anything open in `gofrado`'s desktop session (Antigravity, an editor): it is logged out below
+- [ ] Stop agy's lane: `sudo -iu gofrado systemctl --user stop gofrado-channel-agy.timer` (if it says it cannot reach the bus: `sudo -iu gofrado`, then `export XDG_RUNTIME_DIR=/run/user/$(id -u)` and the same `systemctl` line)
+- [ ] Turn off linger, so systemd doesn't start `gofrado`'s services again: `sudo loginctl disable-linger gofrado`
+- [ ] End everything of `gofrado`'s, the desktop included: `sudo loginctl terminate-user gofrado`; wait five seconds
+- [ ] `pgrep -u gofrado` prints nothing (if a few remain: `sudo pkill -u gofrado`, five seconds, then look again)
 
 ## 2. The rename (You)
 
 - [ ] `sudo usermod -l titania gofrado && sudo groupmod -n titania gofrado`
-- [ ] `sudo loginctl disable-linger titania 2>/dev/null; sudo loginctl enable-linger titania` (linger is kept by name)
-- [ ] If step 1 found a crontab: `sudo mv /var/spool/cron/crontabs/gofrado /var/spool/cron/crontabs/titania`
-- [ ] If step 1 found `gofrado` in `/etc/subuid` or `/etc/subgid`: `sudo sed -i 's/^gofrado:/titania:/' /etc/subuid /etc/subgid`
-- [ ] If step 1 found a udev or sudoers line naming `gofrado`: tell me the line first
+- [ ] `sudo sed -i 's/^gofrado:/titania:/' /etc/subuid /etc/subgid`
+- [ ] The desktop's record: `sudo systemctl stop accounts-daemon && sudo mv /var/lib/AccountsService/users/gofrado /var/lib/AccountsService/users/titania && sudo systemctl start accounts-daemon`
+- [ ] `sudo loginctl enable-linger titania` (linger is kept by name; `ls /var/lib/systemd/linger` shows `titania` and no `gofrado`)
 
 ## 3. Check (You, then titania)
 
-- [ ] `id titania`: the same number as before, the group `titania`, and `plugdev` still there (the Pixel); `getent passwd titania` shows the home `/home/gofrado`
+- [ ] `id titania`: the same uid as the `id gofrado` line noted above, the group `titania`, and `plugdev` still there (the Pixel); `getent passwd titania` shows the home `/home/gofrado`; `grep -c gofrado /etc/passwd /etc/group /etc/subuid /etc/subgid` gives 0 for each
 - [ ] `sudo -iu titania`, then `systemctl --user start gofrado-channel-agy.timer && systemctl --user is-active gofrado-channel-agy.timer` says `active`
 - [ ] `adb devices` lists the Pixel (if it is plugged in)
 - [ ] The prompt says `titania@uranus` in yellow
+- [ ] The desktop's login screen offers `titania` (its password is `gofrado`'s, unchanged)
 
 ## 4. The MacBook
 
