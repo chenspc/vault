@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 04:12==
+==Last brought up to date: 17 December 2026, 04:31==
 
 ## Where it stands
 
@@ -18,19 +18,22 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **GB-8 is merged** (02:47): Gofrado lens shows both iPhones by name, holds the last 30 seconds of the phone under test, and answers on a private socket. 69 tests
 - [x] **Pull request 9 is merged** (03:15): auto mode is fine for building and reviewing, and the glasses tools always ask
 - [x] **GB-9 is merged** (03:56, `13508b8`): both agents have the six tools, and every call asks Chen first. Chen tried them twice. A change that had passed was seen with 30 seconds
-- [ ] **GB-12 and GB-10 are planned and agreed.** No code yet
+- [ ] **GB-12 is built** (`f79103f`): the button, the menu item and ⌃⌥⌘K, and a closer look inside a moment. Pull request [#11](https://github.com/gofrado/glasses-bridge/pull/11) waits for agy's review and Chen's try
+- [ ] **GB-10 is planned and agreed.** No code yet
 
 ## Next
 
 - [x] **Claude Code on `mbp`** wrote one plan for GB-12 (a button, and small follow-ups) and GB-10 (the changing band): [[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-claude]]
 - [x] **Agy** and **Claude (cloud)** commented, and every point is in one list: [[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-review-claude]]
-- [ ] **Claude Code on `mbp`** builds GB-12. Agy reviews it, Chen tries it, and Claude (cloud) merges it
+- [x] **Claude Code on `mbp`** built GB-12, and **Claude (cloud)** read it all: nothing on the list is missing
+- [ ] **Agy** reviews pull request 11, **Chen** tries it, and Claude (cloud) merges it
 - [ ] Then GB-10, in the same way
 - [ ] **The first real Must try, chosen by the Claude lead:** C-78's, from release 0.62.0. Share a passage from Safari on a public page whose address has a space or an accent in it. Not C-79, which shows a real card, and not C-82, which shows the Mac's address
 - **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
+- [ ] Try GB-12 (the steps are in the cloud glasses chat, 17 December)
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided
@@ -69,7 +72,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 
 ## Links
 
-**Pull requests in `gofrado/glasses-bridge`,** all merged:
+**Pull requests in `gofrado/glasses-bridge`,** all merged but #11:
 - [#1](https://github.com/gofrado/glasses-bridge/pull/1) and [#2](https://github.com/gofrado/glasses-bridge/pull/2): the design, the rules and the guards
 - [#3](https://github.com/gofrado/glasses-bridge/pull/3): Fable's five conditions, and the order of building
 - [#4](https://github.com/gofrado/glasses-bridge/pull/4) and [#5](https://github.com/gofrado/glasses-bridge/pull/5): the guards accept Claude's address; who builds what
@@ -78,6 +81,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [#8](https://github.com/gofrado/glasses-bridge/pull/8): GB-8, the Mac app
 - [#9](https://github.com/gofrado/glasses-bridge/pull/9): GB-11, the permission modes
 - [#10](https://github.com/gofrado/glasses-bridge/pull/10): GB-9, the tools
+- [#11](https://github.com/gofrado/glasses-bridge/pull/11): GB-12, the button and the follow-ups (draft)
 
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 

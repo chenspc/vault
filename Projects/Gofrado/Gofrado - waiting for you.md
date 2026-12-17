@@ -62,6 +62,7 @@
 
 ## Yours to do
 
+- [ ] **The app 0.62.0** (04:36, 17 December; V-39 checked and passed, J-16 passed by agy): merged and built by you at 04:37; left: about ten minutes of Must try (Safari's site line, the etymology in black): [[Gofrado - release 0.62.0 your steps 17 December 2026|Gofrado: release 0.62.0, your steps (17 December 2026)]]
 - [ ] **The app 0.60.0** (merged by you at 01:49, `main` `a3bc73b8`, read by me; left: about fifteen minutes of Must try: [[Gofrado - release 0.60.0 your steps 14 December 2026|Gofrado: release 0.60.0, your steps (14 December 2026)]]
 - [x] **The service 0.54.1** (merged and deployed by you, 01:33; `main` `5c930317`; the tidy line in its note is checked and safe) (after 01:30; J-12 and V-37 passed): merge, deploy, one Must try line: [[Gofrado - release 0.54.1 of the service your steps 14 December 2026|Gofrado: release 0.54.1 of the service, your steps (14 December 2026)]]
 - [x] **Who builds the two joins:** agy, on `mbp` in sandbox worktrees, with the Claude lead reviewing (your word, 00:23 on 14 December); the briefs say so (`team` `main`)
