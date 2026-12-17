@@ -11,7 +11,7 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
 ## 1. C-86, your Mac's things read in once (needed before C-86 is queued)
 
 At 337, your "On this iPhone" won't be empty: you'll have used it for a week.
-- [ ] **(a) Read in beside the week's records** (the lead's suggestion): the Mac's ids are the same at every copy, so nothing comes in twice, and the week's records are never written over
+- [x] **(a) Read in beside the week's records** (the lead's suggestion): the Mac's ids are the same at every copy, so nothing comes in twice, and the week's records are never written over
 - [ ] **(b) Empty only**, as answer 142 said: you clear "On this iPhone" on both devices first
 
 ## 2. Anki's two deck types (`anki-deck-types-claude.md`)
