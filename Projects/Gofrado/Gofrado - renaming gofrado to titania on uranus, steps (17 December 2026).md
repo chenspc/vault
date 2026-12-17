@@ -30,16 +30,24 @@ Written at 15:15 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfS
 
 ## 3. Check (You, then titania)
 
-- [ ] `id titania`: the same uid as the `id gofrado` line noted above, the group `titania`, and `plugdev` still there (the Pixel); `getent passwd titania` shows the home `/home/gofrado`; `grep -c gofrado /etc/passwd /etc/group /etc/subuid /etc/subgid` gives 0 for each
-- [ ] `sudo -iu titania`, then `systemctl --user start gofrado-channel-agy.timer && systemctl --user is-active gofrado-channel-agy.timer` says `active`
-- [ ] `adb devices` lists the Pixel (if it is plugged in)
-- [ ] The prompt says `titania@uranus` in yellow
-- [ ] The rooms again, as `titania`: `tmux new -s runner`, one window per room, `cd /home/gofrado && ROOM=<room> /usr/local/gofrado-android/runner.sh` (their paths are under `/home/gofrado`, which stays)
+- [x] `id titania`: uid 1001, gid 1002, `plugdev` as before; home `/home/gofrado`; `/etc/passwd` still matches `gofrado` only on the home path and the full name (15:44)
+- [x] The desktop's record: accounts-daemon removed `gofrado`'s itself at 15:41; a new one is made for `titania` at the first desktop login
+- [x] Linger: `oberon`, `titania`, `vaultbot` (15:44)
+- [x] zsh reads `~/.profile` (where `ANDROID_HOME` is) through `~/.zprofile`: `emulate sh -c ". ~/.profile"` (15:49); `adb devices` from zsh lists the Pixel
+- [x] agy's timer: active as `titania`, idle runs since 15:46
+- [x] The prompt says `titania@uranus`
+- [ ] Optional: the full name the login screen shows, `sudo chfn -f Titania titania`
 - [ ] The desktop's login screen offers `titania` (its password is `gofrado`'s, unchanged)
+- [ ] The tmux rooms (runner v6.6): stopped for the rename; no room had started a session since about midday on 13 December, when the channel took over. **Your decision:** leave them stopped (my suggestion), or start them again as `titania` (`tmux new -s runner`, one window per room, `cd /home/gofrado && ROOM=<room> /usr/local/gofrado-android/runner.sh`)
 
 ## 4. The MacBook
 
-- [ ] In `~/.zshrc`: `export GOFRADO_LINUX_SSH=titania@uranus`; in `~/.ssh/config`, any `User gofrado` for uranus becomes `User titania`
-- [ ] `ssh titania@uranus true` answers with no password
-- [ ] `chen pollers status`: three pollers, "Linux (agy)" active
-- [ ] Tell me "titania done": I change `chen`'s default and the papers' prose, and start the Android rooms' next run with the new name in its notes
+- [x] `~/.ssh/config` has a `titania` host; `ssh titania` logs in (15:56)
+- [x] `GOFRADO_LINUX_SSH` set; `chen pollers status` shows three pollers, all idle (15:57)
+
+## 5. After (the lead, then you)
+
+- [x] `piece/T-9-fix-4` (16:00): `chen`'s default `titania@uranus`, its test, PROTOCOL and google-start; answer 329 recorded; a letter asking agy's level 1 check (16:02)
+- [ ] Its draft PR: GitHub answered 500 to the lead at 16:01 and 16:03, so from the MacBook: `cd /Users/chen/Code/gofrado-team && gh pr create -R gofrado/team --draft --base main --head piece/T-9-fix-4 --fill`
+- [ ] After agy's check: `chen merge team <N>`, `chen update`, `chen pollers`
+- [ ] Reboot `uranus` for kernel 6.8.0-149 when no piece is claimed; then `uname -r`, `sudo loginctl list-users`, `chen pollers status`
