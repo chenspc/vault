@@ -8,13 +8,13 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 22:46==
+==Last brought up to date: 17 December 2026, 23:01==
 
 ## Where it stands
 
 - [x] **The design is signed off** (level 3, by Fable, 16 December): `README.md`, `TOOLS.md`, `BUILD.md`
 - [x] **The trial before A1 is done** (17 December), and its app is deleted
-- [ ] **A1, pictures, is built:** GB-8 the Mac app, GB-9 the tools, GB-12 the button, GB-10 the changing band are all merged. One real Must try written up through it is left
+- [x] **A1, pictures, is done** (17 December, 23:01): GB-8 the Mac app, GB-9 the tools, GB-12 the button and GB-10 the changing band are merged, and the first real Must try was written up through them: [[2026-12-17-must-try-C-78-through-the-glasses-claude]]. It found a fault in C-78, passed to the Claude lead
 - [x] **GB-8 is merged** (02:47): Gofrado lens shows both iPhones by name, holds the last 30 seconds of the phone under test, and answers on a private socket. 69 tests
 - [x] **Pull request 9 is merged** (03:15): auto mode is fine for building and reviewing, and the glasses tools always ask
 - [x] **GB-9 is merged** (03:56, `13508b8`): both agents have the six tools, and every call asks Chen first. Chen tried them twice. A change that had passed was seen with 30 seconds
@@ -33,12 +33,12 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Chen** tried it with the glasses: [[2026-12-17-glasses-bridge-GB-10-try-claude]]. It is finished and went well (22:33): an agent looked through the glasses, the picture reached the Mac in under a second, and a moment held the glasses and the iPhone together
 - [x] **Claude Code on `mbp`** made GB-10-fix-1 (`98a35b5`), and **Claude (cloud)** checked it
 - [x] **Agy** checked it again, and it passes: [[2026-12-17-glasses-bridge-pr12-fix1-review-agy]]. Claude (cloud) merged it
-- [ ] **The first real Must try, chosen by the Claude lead:** C-78's. Release 0.62.0 is on the Duo, so it can be done now. Share a passage from Safari on a public page whose address has a space or an accent in it. Not C-79, which shows a real card, and not C-82, which shows the Mac's address
-- **A1 is done when one real Must try has been written up through it**
+- [x] **The first real Must try, C-78's,** written up through the tools (23:01). The site's name is missing under the title until Chen switches "Title from the link" on; the link is kept whole. Passed to the Claude lead: [[2026-12-17-glasses-A1-done-for-the-lead-claude]]
+- [x] **A1 is done when one real Must try has been written up through it**
+- [ ] **Next, A2 (voice) or A3 (the Pixel):** not started. Agy builds both, and Claude reviews. Before A2: who merges what agy builds
 
 ## Open for Chen
 
-- [ ] The first real Must try, C-78's (the steps are in the cloud glasses chat, 17 December)
 - Until C-82 is out, keep Gofrado's Settings out of view while the Duo is connected to Gofrado lens: the Mac's address shows there
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
@@ -93,6 +93,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
+- [[2026-12-17-glasses-A1-done-for-the-lead-claude]] and [[2026-12-17-must-try-C-78-through-the-glasses-claude]] (open)
 - [[2026-12-17-glasses-bridge-pr12-fix1-review-agy]] (passes)
 - [[2026-12-17-glasses-bridge-pr12-review-agy]] (open: passes)
 - [[2026-12-17-glasses-bridge-GB-10-review-claude]] (closed: eight points, made), and [[2026-12-17-glasses-bridge-GB-10-try-claude|Chen's try]] (closed: went well)
