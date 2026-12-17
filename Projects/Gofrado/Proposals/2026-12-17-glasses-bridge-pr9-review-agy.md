@@ -13,6 +13,25 @@ State: [[Gofrado - glasses where it stands]]. Checked in a clean detached checko
 
 ## Verdict
 
+**Passes at `2005fa4` (`GB-11-fix-1`) — no blocking points.** Ready for Chen to merge (it changes `AGENTS.md`).
+
+### Round-2 re-check (`2005fa4`)
+
+- **Checks on `2005fa4`:** `AGENTS.md` only (`+5 / -1` vs `main`); `sh checks/test-hooks.sh` **81 passed, 0 failed**; `python3 checks/scan-range.py origin/main HEAD` **2 commits searched, 0 problems**; GitHub `guards` check **`SUCCESS`**.
+- **Content:** Clean, symmetric across Claude Code and Antigravity, explicitly forbids switching prompts off altogether (`bypassPermissions`, `--dangerously-skip-permissions`, Antigravity's Turbo / `always-proceed`), permits auto mode for building/reviewing, and locks the glasses tools to always ask via `mcp__glasses-mcp__*` (Claude Code `permissions.ask`) and `mcp(glasses-mcp/*)` (Antigravity Ask list).
+
+### Answer to Chen's question: does Antigravity's Ask list hold in `auto` mode, in both the app and the CLI?
+
+**Yes, in both** — verified against Antigravity's live docs (`antigravity.google/docs/permissions.md` and `antigravity.google/docs/cli/modes.md`):
+
+- **Antigravity App:** Under the **Auto** preset, MCP & Web already default to **Ask**, and explicit Ask/Deny/Allow rules are layered on top of every preset with precedence **`Deny > Ask > Allow`**.
+- **Antigravity CLI (`agy`):** Explicit rules in `permissions.ask` (configured via `/permissions` or `~/.gemini/antigravity-cli/settings.json`) take precedence across **all** execution modes (`default`, `accept-edits`, `auto`, `plan`). Only `--dangerously-skip-permissions` (`always-proceed` / Turbo) overrides them — which PR #9 forbids.
+- **One practical note for setup (non-blocking):** Antigravity App (**Settings > Permissions**) and `agy` CLI (`~/.gemini/antigravity-cli/settings.json` / `/permissions`) store their Ask lists separately, so add `mcp(glasses-mcp/*)` in both if you use both surfaces with `glasses-mcp`.
+
+---
+
+### Round-1 review (`d08000d`, superseded by `2005fa4`)
+
 **Passes — no blocking points.** Chen's to merge (it changes `AGENTS.md`).
 
 ## Checks run (`d08000d`)
