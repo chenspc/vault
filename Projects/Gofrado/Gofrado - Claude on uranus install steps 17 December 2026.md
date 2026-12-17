@@ -136,11 +136,11 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
 ## 9. The rules `doctor` flagged (T-9-fix-3, `team` PR #46; added 15:07)
 
 `claude doctor` (step 6) and the probes (step 7) showed seven deny rules written in a form Claude Code never matches (`Bash(git -C * push:*)` and six more). The same fault would have kept a real turn from using git in its worktree. The sandbox's network wall held throughout (step 7: push and fetch blocked). #46 fixes both; agy checks it.
-- [ ] **You, on the MacBook:** `chen merge team 46`, once agy's check passes (I tell you), then `chen pollers`
-- [ ] **oberon:** `GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git -C ~/channel/bin pull -q`
-- [ ] **You:** both settings copies again:
+- [x] **You, on the MacBook:** `chen merge team 46` (merged 16:25, with #47), then `chen update` and `chen pollers`
+- [x] **oberon:** `git -C ~/channel/bin merge-base --is-ancestor dbc3049 HEAD && echo has-46` (corrected 16:27: `chen pollers` checks out `origin/main` detached, so a plain pull there has no branch to follow; if this prints nothing, `chen update && chen pollers` on the MacBook first)
+- [x] **You:** both settings copies again:
   ```
   sudo cp /home/oberon/channel/bin/tools/channel-systemd/claude-linux-settings.json /usr/local/gofrado-claude/settings.json
   sudo chattr -i /home/oberon/.claude/settings.json && sudo install -o oberon -g oberon -m 0644 /usr/local/gofrado-claude/settings.json /home/oberon/.claude/settings.json && sudo chattr +i /home/oberon/.claude/settings.json
   ```
-- [ ] **oberon:** `~/.local/bin/claude doctor` shows no "Permission rules that may not work as written"
+- [x] **oberon:** `~/.local/bin/claude doctor` shows no "Permission rules that may not work as written"
