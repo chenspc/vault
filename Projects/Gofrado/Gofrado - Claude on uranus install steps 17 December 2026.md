@@ -27,14 +27,14 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
 
 - [x] `sudo -iu oberon`
 - [x] `mkdir -p ~/.config/gofrado-channel && chmod 700 ~/.config/gofrado-channel`, then with an editor (`nano ~/.config/gofrado-channel/git-credentials`) one line: `https://gofrado-machines:<the token>@github.com`, saved; `chmod 600 ~/.config/gofrado-channel/git-credentials`
-- [ ] `git config --global user.name "Gofrado workshop"` and `git config --global user.email "<the noreply address>"`
-- [ ] Claude Code: `curl -fsSL https://claude.ai/install.sh | bash`; `~/.local/bin/claude --version` answers
-- [ ] `~/.local/bin/claude` then `/login` with your subscription (it prints a link to open on the MacBook); then `/exit`
+- [x] `git config --global user.name "Gofrado workshop"` and `git config --global user.email "<the noreply address>"`
+- [x] Claude Code: `curl -fsSL https://claude.ai/install.sh | bash`; `~/.local/bin/claude --version` answers
+- [x] `~/.local/bin/claude` then `/login` with your subscription (it prints a link to open on the MacBook); then `/exit`
 - [ ] uv: `curl -LsSf https://astral.sh/uv/install.sh | sh`, then:
   ```
   ~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service && ~/.local/bin/uv pip install --python ~/.venvs/duo-service pyflakes "fastapi>=0.115" "uvicorn>=0.30" "claude-agent-sdk>=0.2.182" "mcp>=2.3,<3" "anyio>=4" "pypdf>=5" "pillow>=10" "httpx2[http2]>=2.14" "pyjwt[crypto]>=2.10" "pytest>=8" "httpx>=0.27" "pyyaml>=6" "zstandard>=0.22"
   ```
-- [ ] The poller's own copy of `team`:
+- [x] The poller's own copy of `team`:
   ```
   GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git clone -q https://github.com/gofrado/team.git ~/channel/bin
   ```
