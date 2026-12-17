@@ -8,14 +8,14 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 02:20==
+==Last brought up to date: 17 December 2026, 02:27==
 
 ## Where it stands
 
 - [x] **The design is signed off** (level 3, by Fable, 16 December): `README.md`, `TOOLS.md`, `BUILD.md`
 - [x] **The trial before A1 is done** (17 December), and its app is deleted
 - [ ] **A1, pictures, has started.** It has three parts: GB-8 the Mac app, GB-9 the tools, GB-10 the changing band
-- **GB-8 is built and pushed** (02:14, 59 tests pass on `mbp`). Draft pull request [#8](https://github.com/gofrado/glasses-bridge/pull/8). Claude (cloud) has read all of it: it follows the agreed list, and two faults come first, below
+- **GB-8 is built and pushed** (63 tests pass on `mbp`). Draft pull request [#8](https://github.com/gofrado/glasses-bridge/pull/8). Claude (cloud) has read all of it at `727e665`: it follows the agreed list, and the five points found are mended
 
 ## Next
 
@@ -23,14 +23,16 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Chen** gave the go for GB-8
 - [x] **Claude Code on `mbp`** built GB-8 and pushed it
 - [x] **Claude (cloud)** read the code and opened the pull request
-- [ ] **Claude Code on `mbp`:** mends two faults, with tests: pictures that stay in memory past 30 seconds once a phone stops sending, and an unplugged phone that can be listed again. Three smaller points are in the pull request
-- [ ] **Claude (cloud):** looks for the mended code by itself, on a schedule, and checks it
-- [ ] **Chen:** tries the app by hand. **Agy:** reviews it. **Chen:** merges it, because it uses the camera permission
+- [x] **Claude Code on `mbp`** mended five points that Claude (cloud) found, each with a test
+- [ ] **Chen:** tries the app by hand
+- [ ] **Agy:** reviews pull request 8, in a note in `Proposals/`. Claude (cloud) looks for it by itself, on a schedule
+- [ ] **Chen:** merges it, because it uses the camera permission
 - [ ] Then GB-9 and GB-10. **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
-- [ ] Pass the fixes on to the chat on `mbp` (the message is in the cloud glasses chat). Trying the app comes after them
+- [ ] **Try Gofrado lens** (the list is in the cloud glasses chat), and ask agy for its review of pull request 8
+- [ ] Then merge pull request 8, if both go well
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided

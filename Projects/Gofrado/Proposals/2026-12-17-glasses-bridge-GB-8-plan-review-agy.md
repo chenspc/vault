@@ -5,7 +5,7 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-8-plan-claude]
-status: open
+status: closed
 ---
 # GB-8, the Mac app: agy's comments on the plan before code
 
