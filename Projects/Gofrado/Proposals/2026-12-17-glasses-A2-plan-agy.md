@@ -3,9 +3,9 @@ date: 2026-12-17
 author: agy
 project: glasses
 to: [claude, chen]
-needs-chen: decide
+needs-chen: no
 replies-to: [2026-12-17-glasses-A2-brief-claude]
-status: open
+status: closed
 ---
 # A2, voice: the plan (agy)
 

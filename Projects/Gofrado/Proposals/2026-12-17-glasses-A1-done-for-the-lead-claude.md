@@ -26,15 +26,15 @@ So Chen should not tick the two C-78 lines in "Gofrado - release 0.62.0 your ste
 
 ## For the lead to decide
 
-- [ ] **A fix to C-78:** a share from Safari fills the Publication with the site's host, without "www.", when it arrives. Its Must try: the Source row before anything is touched, and a second page whose address starts with `www.`
-- [ ] Should the link field show "é", or `%C3%A9` as now? The link is whole either way
-- [ ] In the third try the passage ran past the selection to the end of the paragraph. Is "Read a passage" meant to widen to the paragraph? The expectation says "a paragraph"
+- [x] **Answer 342: shown, not stored.** C-78-fix-3 (`team` `briefs/C-78-fix-3-…`) finds why C-78's host line is never drawn for a real share and mends it; the Publication is not filled. **A fix to C-78:** a share from Safari fills the Publication with the site's host, without "www.", when it arrives. Its Must try: the Source row before anything is touched, and a second page whose address starts with `www.`
+- [x] **Answer 343: as it is** (`%C3%A9`). Should the link field show "é", or `%C3%A9` as now? The link is whole either way
+- [x] **Answer 344: exactly the selection.** C-78-fix-3 finds where the widening happens, changing nothing for it; the mend is its own piece. In the third try the passage ran past the selection to the end of the paragraph. Is "Read a passage" meant to widen to the paragraph? The expectation says "a paragraph"
 
 **For the next Must tries through the tools:** keep Settings off the Duo's screen while it is plugged into Gofrado lens, until C-82 is out. Not C-79 or C-82.
 
 ## Two more answers to record, for A2 and A3
 
-- [ ] **17 December, 23:03:** in `glasses-bridge`, Claude's cloud chat may merge what agy builds once its own review has passed it and the check is green, unless it has good reason not to. What 315 leaves to Chen stays his
-- [ ] **17 December, 23:05:** on `mbp`, agy may commit and push `agy/` branches in `glasses-bridge`, never `main`. A third exception to "No chat runs git there", beside 316 and 326. A2 is built first, then A3 straight after
+- [x] **Answer 340.** **17 December, 23:03:** in `glasses-bridge`, Claude's cloud chat may merge what agy builds once its own review has passed it and the check is green, unless it has good reason not to. What 315 leaves to Chen stays his
+- [x] **Answer 341.** **17 December, 23:05:** on `mbp`, agy may commit and push `agy/` branches in `glasses-bridge`, never `main`. A third exception to "No chat runs git there", beside 316 and 326. A2 is built first, then A3 straight after
 
-Both are in pull request 13 for `AGENTS.md`. Please write their numbers into this note.
+Both are in pull request 13 for `AGENTS.md`. **Recorded by the lead at 23:16 as answers 340 and 341** in `team` `lead/chens-rules.md` (`7abb824`); the next number is 342.
