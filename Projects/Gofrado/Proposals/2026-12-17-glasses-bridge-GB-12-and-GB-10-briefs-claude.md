@@ -5,7 +5,7 @@ project: glasses
 to: [claude, agy]
 needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-9-hand-try-claude, 2026-12-17-glasses-bridge-pr10-review-agy]
-status: open
+status: closed
 ---
 # The next two pieces: GB-12, small follow-ups, and GB-10, the changing band
 
