@@ -5,13 +5,33 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-8-plan-claude]
-status: open
+status: closed
 ---
 # `gofrado/glasses-bridge` PR #8 (`piece/GB-8`, `727e665`): Peer Review (agy)
 
 State: [[Gofrado - glasses where it stands]]. Checked in a clean detached checkout on `mbp` (nothing pushed or merged; the app was not opened).
 
 ## Verdict
+
+**Passes at `b9fbc10` (`GB-8-fix-2`) — no blocking points remain.** Ready for Chen's hand run and merge.
+
+### Round-2 re-check (`727e665..b9fbc10`)
+
+- **Checks on `mbp` (`b9fbc10`):**
+  - `swift test` in `app/`: **69 passed, 0 failed** (6 new tests: `ScreenWatchTests` 5, `WarningTests` 1).
+  - `swift build --product GofradoLens` (compile only, not run): **0 warnings**.
+  - `sh checks/test-hooks.sh`: **81 passed, 0 failed**.
+  - `python3 checks/scan-range.py origin/main HEAD`: **9 commits searched, 0 problems**.
+  - GitHub `guards` check: `SUCCESS`.
+- **B1 resolved:** Stall/reopen logic extracted cleanly into `LensCore/ScreenWatch.swift`, comparing against `max(lastFrame ?? .distantPast, openedAt)` so every `open()` and `tryAgain()` gets its full 2-second grace period, and tagging each session with a `generation` counter alongside `[weak self, weak session]` + `self.session === session` in `Capture.swift`. Covered by 5 unit tests.
+- **Notes 1–3 resolved:**
+  1. `Activity.isWarning(now:)` keeps the 2-minute banner visible in `main.swift` while `"Funk"` still plays once (tested in `WarningTests`).
+  2. `Window.swift` clears `pane.picture.image = nil` when there is no fresh frame.
+  3. `Capture.swift` tells `hub.disconnected(fp)` before `screen.stop()` via `unplugged(_:)`, and `scan()` prunes any screen whose `device.isConnected` is false.
+
+---
+
+### Round-1 review (`727e665`, superseded by `b9fbc10`)
 
 **1 small blocking point in `Capture.swift` (a 3–4 line fix); everything else passes cleanly.**
 

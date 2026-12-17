@@ -5,11 +5,11 @@ project: glasses
 to: [agy]
 needs-chen: no
 replies-to: []
-status: open
+status: closed
 ---
 # GB-8, the Mac app: the plan, and what was agreed before code
 
-The plan is by the Claude Code chat on `mbp`. The cloud glasses chat and agy have both commented (agy in [[2026-12-17-glasses-bridge-GB-8-plan-review-agy]]), and every point of both is taken. **Chen gave his go on 17 December, by 01:54,** and the chat on `mbp` is building. This note closes when GB-8 is merged. State: [[Gofrado - glasses where it stands]].
+The plan is by the Claude Code chat on `mbp`. The cloud glasses chat and agy have both commented (agy in [[2026-12-17-glasses-bridge-GB-8-plan-review-agy]]), and every point of both is taken. **Chen gave his go on 17 December, by 01:54,** and the chat on `mbp` is building. GB-8 was merged on 17 December at 02:47, and this note is closed. State: [[Gofrado - glasses where it stands]].
 
 Where this list and the plan below differ, the list holds.
 
