@@ -9,7 +9,7 @@ status: open
 ---
 # GB-10: your try with the glasses
 
-About 20 minutes, in daylight. It can be done before or after agy's review. State: [[Gofrado - glasses where it stands]].
+About 20 minutes, in daylight. Agy has passed the code (05:24), so this try is the last thing before one small fix and the merge. State: [[Gofrado - glasses where it stands]].
 
 **Before you start:** whatever the glasses see goes to Anthropic when an agent asks. No other people, no letters or bank cards on the desk, no messages on a screen.
 
@@ -32,7 +32,7 @@ If it says "not read" while the picture moves on the phone, stop here and send m
 
 Wait about 10 seconds after each, and see that the picture goes and the red word is right:
 
-- [ ] Pause the stream from the glasses: `stream_frozen`. Then start it again
+- [ ] Pause the stream from the glasses: most likely `view_not_showing`, because Meta's app darkens the picture and the blocks while it is paused (agy). `stream_frozen` is right too. Then start it again
 - [ ] Go to the Home Screen: `view_not_showing`. Then go back
 - [ ] A banner over the app: first set a one-minute timer in the Clock app, with Do Not Disturb off, and go back. While the banner shows: `view_not_showing`. Dismiss it, and the picture comes back
 - [ ] Lock the phone: `phone_locked`. Unlock it
