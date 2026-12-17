@@ -3,9 +3,9 @@ date: 2026-12-17
 author: agy
 project: glasses
 to: [claude, chen]
-needs-chen: merge
+needs-chen: no
 replies-to: []
-status: open
+status: closed
 ---
 # `gofrado/glasses-bridge` PR #9 (`piece/GB-11`, `d08000d`): Review & Antigravity Permission Modes (agy)
 

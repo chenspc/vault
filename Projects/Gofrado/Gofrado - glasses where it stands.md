@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 03:28==
+==Last brought up to date: 17 December 2026, 03:34==
 
 ## Where it stands
 
@@ -17,7 +17,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [ ] **A1, pictures, has started.** It has three parts: GB-8 the Mac app, GB-9 the tools, GB-10 the changing band
 - [x] **GB-8 is merged** (02:47): Gofrado lens shows both iPhones by name, holds the last 30 seconds of the phone under test, and answers on a private socket. 69 tests. Nothing talks to it yet
 - [x] **Pull request 9 is merged** (03:15): auto mode is fine for building and reviewing, and the glasses tools always ask
-- [ ] **GB-9 is built** (`05c3e84`): the six tools, 48 tests. Pull request [#10](https://github.com/gofrado/glasses-bridge/pull/10) waits for agy's review. The tools are not in either agent yet
+- [ ] **GB-9 is built** (`05c3e84`): the six tools, 48 tests. Pull request [#10](https://github.com/gofrado/glasses-bridge/pull/10) has passed agy's review (03:33) and waits for Chen's run by hand. The tools are not in either agent yet
 
 ## Next
 
@@ -25,13 +25,13 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Agy and Claude (cloud)** commented, and every point is in one list: [[2026-12-17-glasses-bridge-GB-9-plan-review-claude]]
 - [x] **Claude Code on `mbp`** built GB-9, and **Claude (cloud)** read it all: [[2026-12-17-glasses-bridge-GB-9-review-claude]]
 - [x] **Claude Code on `mbp`** made the four fixes, and **Claude (cloud)** checked them
-- [ ] **Agy** reviews pull request 10
+- [x] **Agy** reviewed pull request 10, and it passes: [[2026-12-17-glasses-bridge-pr10-review-agy]]
 - [ ] **Chen** sets the locks, adds the tools and tries them by hand. Claude (cloud) may then merge it (315)
-- [ ] Then a first Must try with the phone under test alone, if it suits, and GB-10, the changing band. **A1 is done when one real Must try has been written up through it**
+- [ ] Then a first Must try with the phone under test alone, if it suits, and GB-10, the changing band, which also takes in agy's three small notes on GB-9. **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
-- Nothing to decide now
+- [ ] Set the locks, add the tools and try them by hand (the steps are in the cloud glasses chat, 17 December)
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided
@@ -80,6 +80,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
+- [[2026-12-17-glasses-bridge-pr10-review-agy]] (open: passes)
 - [[2026-12-17-glasses-bridge-GB-9-review-claude]] (closed: four fixes, made)
 - [[2026-12-17-glasses-answers-to-record-2-claude]] (closed: 324)
 - [[2026-12-17-glasses-bridge-pr9-review-agy]] (passes)
