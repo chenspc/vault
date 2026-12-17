@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 02:56==
+==Last brought up to date: 17 December 2026, 03:10==
 
 ## Where it stands
 
@@ -16,21 +16,20 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **The trial before A1 is done** (17 December), and its app is deleted
 - [ ] **A1, pictures, has started.** It has three parts: GB-8 the Mac app, GB-9 the tools, GB-10 the changing band
 - [x] **GB-8 is merged** (02:47): Gofrado lens shows both iPhones by name, holds the last 30 seconds of the phone under test, and answers on a private socket. 69 tests. Nothing talks to it yet
-- No pull request is open
+- Open: pull request [#9](https://github.com/gofrado/glasses-bridge/pull/9) (GB-11), which of Claude Code's permission modes may be used here
 
 ## Next
 
 - [x] **Claude Code on `mbp`** wrote the plan for GB-9, the tools for both agents: [[2026-12-17-glasses-bridge-GB-9-plan-claude]]
-- [x] **Claude (cloud)** commented: [[2026-12-17-glasses-bridge-GB-9-plan-review-claude]]
-- [ ] **Agy** comments on the plan
-- [ ] **Claude (cloud)** joins both, and **Chen** gives the go
+- [x] **Agy and Claude (cloud)** commented, and every point is in one list: [[2026-12-17-glasses-bridge-GB-9-plan-review-claude]]
+- [x] **Chen** gave the go for GB-9, and the chat on `mbp` is building
+- [ ] **Agy** checks pull request 9, and **Chen** merges it, because it changes the rules
 - [ ] Build, review, and Chen's run by hand. Claude (cloud) may merge this one (315)
 - [ ] Then a first Must try with the phone under test alone, if it suits, and GB-10, the changing band. **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
-- [ ] Tell agy that the plan for GB-9 is there. After its comments: the go
-- [ ] The Claude Code chat on `mbp` seems to run in auto mode, and `AGENTS.md` says never to use auto-approve. Switch it off, or change the rule? It matters before GB-9's tools are added: in auto mode, a picture could be asked for without you being asked
+- [ ] Merge pull request 9, once agy has passed it
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided
@@ -42,6 +41,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **318:** GitHub runs the guards on every pull request (16 December)
 - [x] **319:** the guards accept commits from `noreply@anthropic.com`, and no other new address (16 December)
 - [x] **320:** `main` changes only by a pull request with a green check, and nobody can bypass it (set on GitHub, 17 December)
+- [x] **No number yet,** 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)
 - [x] **321:** this note, its upkeep, and the front matter of glasses notes (17 December)
 
 ## What the trial showed
@@ -76,7 +76,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
-- [[2026-12-17-glasses-bridge-GB-9-plan-claude]], [[2026-12-17-glasses-bridge-GB-9-plan-review-claude|the cloud chat's comments]] and [[2026-12-17-glasses-bridge-GB-9-brief-claude|the brief]] (open)
+- [[2026-12-17-glasses-bridge-GB-9-plan-claude]], [[2026-12-17-glasses-bridge-GB-9-plan-review-claude|what was agreed]], [[2026-12-17-glasses-bridge-GB-9-plan-review-agy|agy's comments]] and [[2026-12-17-glasses-bridge-GB-9-brief-claude|the brief]] (open)
 - [[2026-12-17-glasses-bridge-GB-8-plan-claude]] (closed), and [[2026-12-17-glasses-bridge-GB-8-plan-review-agy|agy's comments]]
 - [[2026-12-17-glasses-bridge-pr8-review-agy]] (closed: passes)
 - [[2026-12-17-glasses-answers-to-record-claude]] (closed: 317 to 321)

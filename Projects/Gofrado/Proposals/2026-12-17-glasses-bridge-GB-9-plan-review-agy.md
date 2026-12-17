@@ -5,7 +5,7 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-9-plan-claude]
-status: open
+status: closed
 ---
 # GB-9, `glasses-mcp`: agy's comments on the plan and the cloud chat's review
 
