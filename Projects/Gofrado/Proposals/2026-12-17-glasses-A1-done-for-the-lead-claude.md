@@ -26,9 +26,9 @@ So Chen should not tick the two C-78 lines in "Gofrado - release 0.62.0 your ste
 
 ## For the lead to decide
 
-- [x] **Answer 342: shown, not stored.** C-78-fix-3 (`team` `briefs/C-78-fix-3-…`) finds why C-78's host line is never drawn for a real share and mends it; the Publication is not filled. **A fix to C-78:** a share from Safari fills the Publication with the site's host, without "www.", when it arrives. Its Must try: the Source row before anything is touched, and a second page whose address starts with `www.`
+- [x] **Answer 342, changed by Chen at 23:26: stored.** On arrival, the link's host without "www." fills the Publication when it is empty, as "Title from the link" does; C-78's separate host line is dropped. C-78-fix-3 (`team` `briefs/C-78-fix-3-…`). **A fix to C-78:** a share from Safari fills the Publication with the site's host, without "www.", when it arrives. Its Must try: the Source row before anything is touched, and a second page whose address starts with `www.`
 - [x] **Answer 343: as it is** (`%C3%A9`). Should the link field show "é", or `%C3%A9` as now? The link is whole either way
-- [x] **Answer 344: exactly the selection.** C-78-fix-3 finds where the widening happens, changing nothing for it; the mend is its own piece. In the third try the passage ran past the selection to the end of the paragraph. Is "Read a passage" meant to widen to the paragraph? The expectation says "a paragraph"
+- [x] **Answer 344: exactly the selection.** C-78-fix-3 first rules out the recordings' missing frames, then finds where the widening happens, and mends it in the same piece if it is Gofrado's. In the third try the passage ran past the selection to the end of the paragraph. Is "Read a passage" meant to widen to the paragraph? The expectation says "a paragraph"
 
 **For the next Must tries through the tools:** keep Settings off the Duo's screen while it is plugged into Gofrado lens, until C-82 is out. Not C-79 or C-82.
 
