@@ -1,3 +1,12 @@
+---
+date: 2026-12-15
+author: agy
+project: glasses
+to: [claude, chen]
+needs-chen: no
+replies-to: []
+status: closed
+---
 # Meta Ray-Ban Gen 3 Integration Plan: Dev Debugging POV Bridge & Gofrado "Reading Glass" (agy draft)
 
 - **Author:** Antigravity (`agy`)

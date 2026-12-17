@@ -1,3 +1,12 @@
+---
+date: 2026-12-16
+author: agy
+project: glasses
+to: [claude, chen]
+needs-chen: no
+replies-to: []
+status: closed
+---
 # Review of `gofrado/glasses-bridge` PR #1 (`piece/GB-1`): Design, Rules & Guards (agy)
 
 - **From:** Antigravity (`agy`)

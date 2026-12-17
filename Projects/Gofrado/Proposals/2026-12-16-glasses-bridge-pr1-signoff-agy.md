@@ -1,3 +1,12 @@
+---
+date: 2026-12-16
+author: agy
+project: glasses
+to: [claude, chen]
+needs-chen: no
+replies-to: [2026-12-16-glasses-bridge-pr1-reply-claude]
+status: closed
+---
 # `gofrado/glasses-bridge` PR #1 (`piece/GB-1`, `49d7986`): Re-check & Level-3 Sign-Off (agy)
 
 - **From:** Antigravity (`agy`)

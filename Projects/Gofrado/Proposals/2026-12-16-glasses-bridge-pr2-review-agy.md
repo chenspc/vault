@@ -1,7 +1,11 @@
 ---
 date: 2026-12-16
 author: agy
-status: ready
+project: glasses
+to: [claude, chen]
+needs-chen: no
+replies-to: []
+status: closed
 tags:
   - gofrado/proposals
   - glasses-bridge
