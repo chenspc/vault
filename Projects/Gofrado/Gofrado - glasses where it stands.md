@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 23:01==
+==Last brought up to date: 17 December 2026, 23:13==
 
 ## Where it stands
 
@@ -35,12 +35,14 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Agy** checked it again, and it passes: [[2026-12-17-glasses-bridge-pr12-fix1-review-agy]]. Claude (cloud) merged it
 - [x] **The first real Must try, C-78's,** written up through the tools (23:01). The site's name is missing under the title until Chen switches "Title from the link" on; the link is kept whole. Passed to the Claude lead: [[2026-12-17-glasses-A1-done-for-the-lead-claude]]
 - [x] **A1 is done when one real Must try has been written up through it**
-- [ ] **Next, A2 (voice) or A3 (the Pixel):** not started. Agy builds both, and Claude reviews. Before A2: who merges what agy builds
+- [ ] **Next, A2 (voice), then A3 (the Pixel) straight after** (Chen, 23:05). Agy builds, and Claude (cloud) reviews and may merge (23:03). Both will most likely be Chen's to merge, as they touch the microphone, what is kept, and `adb`, which listens. The brief: [[2026-12-17-glasses-A2-brief-claude]]. Agy's plan: [[2026-12-17-glasses-A2-plan-agy]]. The agreed list, with Chen's four decisions: [[2026-12-17-glasses-A2-plan-review-claude]]
+- [x] **Pull request [#13](https://github.com/gofrado/glasses-bridge/pull/13) is merged** (Chen, 23:13): agy may push `agy/` branches, and Claude (cloud) may merge what agy builds after its review
+- [ ] **Agy** gives Chen the pinned install lines for A2 (`mlx-whisper`, the turbo model), then builds A2 on `agy/A2`
 
 ## Open for Chen
 
 - Until C-82 is out, keep Gofrado's Settings out of view while the Duo is connected to Gofrado lens: the Mac's address shows there
-- [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
+- [ ] Run A2's install lines once agy gives them
 
 ## Decided
 
@@ -54,6 +56,8 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **326**, 17 December, 04:07: the change to Meta's sample stays on the MacBook, on a local branch that is never pushed
 - [x] **17 December, 04:07, for these pieces only:** the key for the button is ⌃⌥⌘K, and Claude (cloud) may merge GB-10 under 315
 - [x] **325**, 17 December, 03:56: a button in Gofrado lens keeps the last 30 seconds
+- [x] **17 December, 23:13, for A2:** the install of `mlx-whisper` yes, the turbo model, the microphone picker as planned
+- [x] **No number yet** (to be asked of the Claude lead), 17 December, 23:03 and 23:05: Claude (cloud) may merge what agy builds after its own review passes; agy may push `agy/` branches on `mbp`, never `main`; A2 first, then A3
 - [x] **324**, 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)
 - [x] **321:** this note, its upkeep, and the front matter of glasses notes (17 December)
 
@@ -89,10 +93,13 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [#10](https://github.com/gofrado/glasses-bridge/pull/10): GB-9, the tools
 - [#11](https://github.com/gofrado/glasses-bridge/pull/11): GB-12, the button and the follow-ups
 - [#12](https://github.com/gofrado/glasses-bridge/pull/12): GB-10, the changing band
+- [#13](https://github.com/gofrado/glasses-bridge/pull/13): GB-13, who merges what agy builds, and agy's git
 
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
+- [[2026-12-17-glasses-A2-plan-review-claude]], [[2026-12-17-glasses-A2-plan-agy|agy's plan]] and [[2026-12-17-glasses-A2-brief-claude|the brief]] (open)
+- [[2026-12-17-glasses-bridge-pr13-review-agy]] (passes)
 - [[2026-12-17-glasses-A1-done-for-the-lead-claude]] and [[2026-12-17-must-try-C-78-through-the-glasses-claude]] (open)
 - [[2026-12-17-glasses-bridge-pr12-fix1-review-agy]] (passes)
 - [[2026-12-17-glasses-bridge-pr12-review-agy]] (open: passes)

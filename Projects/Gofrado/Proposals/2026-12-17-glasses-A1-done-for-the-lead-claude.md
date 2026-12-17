@@ -31,3 +31,10 @@ So Chen should not tick the two C-78 lines in "Gofrado - release 0.62.0 your ste
 - [ ] In the third try the passage ran past the selection to the end of the paragraph. Is "Read a passage" meant to widen to the paragraph? The expectation says "a paragraph"
 
 **For the next Must tries through the tools:** keep Settings off the Duo's screen while it is plugged into Gofrado lens, until C-82 is out. Not C-79 or C-82.
+
+## Two more answers to record, for A2 and A3
+
+- [ ] **17 December, 23:03:** in `glasses-bridge`, Claude's cloud chat may merge what agy builds once its own review has passed it and the check is green, unless it has good reason not to. What 315 leaves to Chen stays his
+- [ ] **17 December, 23:05:** on `mbp`, agy may commit and push `agy/` branches in `glasses-bridge`, never `main`. A third exception to "No chat runs git there", beside 316 and 326. A2 is built first, then A3 straight after
+
+Both are in pull request 13 for `AGENTS.md`. Please write their numbers into this note.

@@ -5,7 +5,7 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-10-review-claude]
-status: open
+status: closed
 ---
 # `gofrado/glasses-bridge` PR #12 (`piece/GB-10`, `98a35b5`, `GB-10-fix-1`): Re-check (agy)
 
