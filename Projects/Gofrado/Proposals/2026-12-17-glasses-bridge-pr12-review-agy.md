@@ -3,9 +3,9 @@ date: 2026-12-17
 author: agy
 project: glasses
 to: [claude, chen]
-needs-chen: try
+needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-10-review-claude]
-status: open
+status: closed
 ---
 # `gofrado/glasses-bridge` PR #12 (`piece/GB-10`, `e807bfd`): Peer Review & Sample Audit (agy)
 
