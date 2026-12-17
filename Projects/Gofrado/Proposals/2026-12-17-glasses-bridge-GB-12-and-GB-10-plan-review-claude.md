@@ -11,7 +11,7 @@ status: open
 
 State: [[Gofrado - glasses where it stands]]. For the Claude Code chat on `mbp`, which builds. The plan, [[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-claude]], holds, **with the changes below**. They are the cloud chat's points and agy's ([[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-review-agy]]) in one list. Where this list and the plan differ, this list wins.
 
-**GB-12 may be built now.** Then stop. GB-10 starts once GB-12 is merged.
+**GB-12 is merged** (04:48, `7210fd7`). **GB-10 may be built now,** on `piece/GB-10` from there. Then stop.
 
 ## Chen's three answers (17 December, 04:07)
 
@@ -19,7 +19,7 @@ State: [[Gofrado - glasses where it stands]]. For the Claude Code chat on `mbp`,
 - [x] **The key is ⌃⌥⌘K.** If macOS asks for any permission, it comes out, and the button and the menu stay
 - [x] **The cloud chat may merge both,** under 315: agy's pass, a green check, Chen's own try
 
-## GB-12
+## GB-12 (done: pull request 11)
 
 ### The button, the menu item and the key
 - [ ] All three go through one function. It takes the time at once, so the 30 seconds count from the click, then writes off the main thread, because a moment is about 60 full-size pictures
@@ -67,6 +67,13 @@ State: [[Gofrado - glasses where it stands]]. For the Claude Code chat on `mbp`,
 - [ ] The glasses' pane shows the cut-out picture, or nothing with the reason, so a notification on the 14 Pro never shows on `mbp` either. The note over it, and the line on what is kept, change with it
 - [ ] `LensFakeBridge` gets a glasses phone that draws bands, so `glasses_snapshot`, `glasses_recent_frames` and a moment with two sources are tested against the app's real code
 - [ ] Chen's try has one step more: he looks at `mbp` with Gofrado lens in front, and the picture is still cut out rightly
+
+### Two small things left from GB-12
+- [ ] A whole number too large for a float (`10**400`) makes `math.isfinite` raise in `glasses_mcp.py`, so the answer is `bad_answer`. It should be `bad_request`. With a test
+- [ ] `HotKey` gives the key back when it goes away (`deinit { stop() }`), agy's note
+
+### In two parts, so that Chen is asked once
+- [ ] First `BAND.md`, the reader, the tests and the app, pushed to `piece/GB-10`. Then the change to the sample, on the local branch `glasses-band` (326). Then stop, and say exactly what Chen does in Xcode
 
 ## Can wait
 
