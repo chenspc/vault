@@ -13,20 +13,20 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
 
 ## 1. The user (You)
 
-- [ ] `sudo useradd -m -s /bin/bash -U oberon && sudo passwd -l oberon && sudo chmod 0750 /home/oberon && sudo loginctl enable-linger oberon`
-- [ ] `stat -c '%a %U:%G' /home/oberon` says `750 oberon:oberon`
-- [ ] `id oberon` shows no `plugdev` and no `sudo`
-- [ ] `sudo apt-get install -y bubblewrap socat` (Claude Code's sandbox needs both)
+- [x] `sudo useradd -m -s /bin/bash -U oberon && sudo passwd -l oberon && sudo chmod 0750 /home/oberon && sudo loginctl enable-linger oberon`
+- [x] `stat -c '%a %U:%G' /home/oberon` says `750 oberon:oberon`
+- [x] `id oberon` shows no `plugdev` and no `sudo`
+- [x] `sudo apt-get install -y bubblewrap socat` (Claude Code's sandbox needs both)
 
 ## 2. The token (GitHub, in a browser)
 
-- [ ] Signed in as `gofrado-machines`: Settings, Developer settings, Fine-grained tokens, Generate new token. Repository access: **only `team`, `service` and `android`**. Permissions: **Contents: Read and write**, Metadata: Read-only, nothing else. Copy it once
-- [ ] Note `gofrado-machines`'s noreply address (Settings, Emails: `…@users.noreply.github.com`)
+- [x] Signed in as `gofrado-machines`: Settings, Developer settings, Fine-grained tokens, Generate new token. Repository access: **only `team`, `service` and `android`**. Permissions: **Contents: Read and write**, Metadata: Read-only, nothing else. Copy it once
+- [x] Note `gofrado-machines`'s noreply address (Settings, Emails: `…@users.noreply.github.com`)
 
 ## 3. The account's tools (oberon)
 
-- [ ] `sudo -iu oberon`
-- [ ] `mkdir -p ~/.config/gofrado-channel && chmod 700 ~/.config/gofrado-channel`, then with an editor (`nano ~/.config/gofrado-channel/git-credentials`) one line: `https://gofrado-machines:<the token>@github.com`, saved; `chmod 600 ~/.config/gofrado-channel/git-credentials`
+- [x] `sudo -iu oberon`
+- [x] `mkdir -p ~/.config/gofrado-channel && chmod 700 ~/.config/gofrado-channel`, then with an editor (`nano ~/.config/gofrado-channel/git-credentials`) one line: `https://gofrado-machines:<the token>@github.com`, saved; `chmod 600 ~/.config/gofrado-channel/git-credentials`
 - [ ] `git config --global user.name "Gofrado workshop"` and `git config --global user.email "<the noreply address>"`
 - [ ] Claude Code: `curl -fsSL https://claude.ai/install.sh | bash`; `~/.local/bin/claude --version` answers
 - [ ] `~/.local/bin/claude` then `/login` with your subscription (it prints a link to open on the MacBook); then `/exit`
