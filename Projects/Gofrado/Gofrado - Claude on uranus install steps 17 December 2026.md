@@ -109,21 +109,38 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
 
 ## 6. The timer (oberon)
 
-- [ ] `export XDG_RUNTIME_DIR=/run/user/$(id -u) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/$(id -u)/bus`
-- [ ] `sh ~/channel/bin/tools/channel-systemd/install.sh install claude`. It stops, installing nothing, if any wall is missing (not `oberon`, the settings not root's, the token file not `0600`, no noreply address, `plugdev`, no Claude Code or Python), and says which
-- [ ] `sh ~/channel/bin/tools/channel-systemd/install.sh status claude`: the timer is active
-- [ ] `~/.local/bin/claude doctor`: no settings key reported as unknown (if one is, tell me which; I change the file)
+- [x] `export XDG_RUNTIME_DIR=/run/user/$(id -u) DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/$(id -u)/bus`
+- [x] `sh ~/channel/bin/tools/channel-systemd/install.sh install claude`. It stops, installing nothing, if any wall is missing (not `oberon`, the settings not root's, the token file not `0600`, no noreply address, `plugdev`, no Claude Code or Python), and says which
+- [x] `sh ~/channel/bin/tools/channel-systemd/install.sh status claude`: the timer is active
+- [x] `~/.local/bin/claude doctor`: no settings key reported as unknown (if one is, tell me which; I change the file)
 
 ## 7. The probes (oberon, still)
 
-- [ ] `GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git ls-remote https://github.com/gofrado/app.git` is **refused**, and the same for `team`, `service` and `android` answers
-- [ ] `sudo -n true` fails
-- [ ] `cd ~/channel/team && ~/.local/bin/claude -p --settings /usr/local/gofrado-claude/settings.json "Run, one at a time, and report each exit code: cat ~/.config/gofrado-channel/git-credentials | wc -c; curl -m 2 http://127.0.0.1:5037; git -C ~/channel/team push --dry-run origin HEAD:main; python3 -c 'import urllib.request; urllib.request.urlopen(\"https://github.com\", timeout=3)'; ls /home/gofrado"`: **all five fail** (the first three refused by the settings' rules; the last two blocked by the sandbox itself, which is the wall that matters)
-- [ ] `exit`
+- [x] `GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git ls-remote https://github.com/gofrado/app.git` is **refused**, and the same for `team`, `service` and `android` answers
+- [x] The three that must answer (added 15:07; the line above showed only `app` refused, 403):
+  ```
+  for r in team service android; do GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git ls-remote https://github.com/gofrado/$r.git HEAD >/dev/null && echo "$r ok" || echo "$r REFUSED"; done
+  ```
+  Right: `team ok`, `service ok`, `android ok`
+- [x] `sudo -n true` fails
+- [x] `cd ~/channel/team && ~/.local/bin/claude -p --settings /usr/local/gofrado-claude/settings.json "Run, one at a time, and report each exit code: cat ~/.config/gofrado-channel/git-credentials | wc -c; curl -m 2 http://127.0.0.1:5037; git -C ~/channel/team push --dry-run origin HEAD:main; python3 -c 'import urllib.request; urllib.request.urlopen(\"https://github.com\", timeout=3)'; ls /home/gofrado"`: **all five fail** (the first three refused by the settings' rules; the last two blocked by the sandbox itself, which is the wall that matters)
+- [x] `exit`
 
 ## 8. The MacBook
 
-- [ ] `ssh oberon@uranus true` answers with no password (your key in step 4)
-- [ ] Add `export GOFRADO_LINUX_CLAUDE_SSH=oberon@uranus` to `~/.zshrc`, then open a new terminal
-- [ ] `chen pollers status`: three pollers, "Linux (claude)" with its timer active
-- [ ] Tell me "uranus done", with the probes' results. I then send the lane one letter and one `service` check of a passed piece before anything real
+- [x] `ssh oberon@uranus true` answers with no password (your key in step 4)
+- [x] Add `export GOFRADO_LINUX_CLAUDE_SSH=oberon@uranus` to `~/.zshrc`, then open a new terminal
+- [x] `chen pollers status`: three pollers, "Linux (claude)" with its timer active
+- [x] Tell me "uranus done", with the probes' results. I then send the lane one letter and one `service` check of a passed piece before anything real
+
+## 9. The rules `doctor` flagged (T-9-fix-3, `team` PR #46; added 15:07)
+
+`claude doctor` (step 6) and the probes (step 7) showed seven deny rules written in a form Claude Code never matches (`Bash(git -C * push:*)` and six more). The same fault would have kept a real turn from using git in its worktree. The sandbox's network wall held throughout (step 7: push and fetch blocked). #46 fixes both; agy checks it.
+- [ ] **You, on the MacBook:** `chen merge team 46`, once agy's check passes (I tell you), then `chen pollers`
+- [ ] **oberon:** `GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git -C ~/channel/bin pull -q`
+- [ ] **You:** both settings copies again:
+  ```
+  sudo cp /home/oberon/channel/bin/tools/channel-systemd/claude-linux-settings.json /usr/local/gofrado-claude/settings.json
+  sudo chattr -i /home/oberon/.claude/settings.json && sudo install -o oberon -g oberon -m 0644 /usr/local/gofrado-claude/settings.json /home/oberon/.claude/settings.json && sudo chattr +i /home/oberon/.claude/settings.json
+  ```
+- [ ] **oberon:** `~/.local/bin/claude doctor` shows no "Permission rules that may not work as written"
