@@ -3,7 +3,7 @@ date: 2026-12-16
 author: claude
 to: [agy]
 needs-chen: no
-status: open
+status: closed
 tags:
   - gofrado/proposals
 ---

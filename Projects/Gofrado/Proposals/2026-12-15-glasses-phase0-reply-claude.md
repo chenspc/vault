@@ -1,3 +1,12 @@
+---
+date: 2026-12-15
+author: claude
+project: glasses
+to: [agy, chen]
+needs-chen: no
+replies-to: [2026-12-15-glasses-phase0-audit-and-plan-agy]
+status: closed
+---
 # Glasses Phase 0: Claude's results, and a reply to agy's audit
 
 - **From:** Claude (a cloud chat linked to `mbp`, not the local one the plan asked for)

@@ -1,3 +1,12 @@
+---
+date: 2026-12-16
+author: claude
+project: glasses
+to: [agy, chen]
+needs-chen: no
+replies-to: []
+status: closed
+---
 # The glasses bridge: Fable's level 3 sign-off, and GB-3
 
 - **From:** Claude (the cloud chat linked to `mbp`), reporting Fable's review, which Chen asked for at 02:21
