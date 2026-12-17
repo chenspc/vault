@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 03:10==
+==Last brought up to date: 17 December 2026, 03:28==
 
 ## Where it stands
 
@@ -16,20 +16,22 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **The trial before A1 is done** (17 December), and its app is deleted
 - [ ] **A1, pictures, has started.** It has three parts: GB-8 the Mac app, GB-9 the tools, GB-10 the changing band
 - [x] **GB-8 is merged** (02:47): Gofrado lens shows both iPhones by name, holds the last 30 seconds of the phone under test, and answers on a private socket. 69 tests. Nothing talks to it yet
-- Open: pull request [#9](https://github.com/gofrado/glasses-bridge/pull/9) (GB-11), which of Claude Code's permission modes may be used here
+- [x] **Pull request 9 is merged** (03:15): auto mode is fine for building and reviewing, and the glasses tools always ask
+- [ ] **GB-9 is built** (`05c3e84`): the six tools, 48 tests. Pull request [#10](https://github.com/gofrado/glasses-bridge/pull/10) waits for agy's review. The tools are not in either agent yet
 
 ## Next
 
 - [x] **Claude Code on `mbp`** wrote the plan for GB-9, the tools for both agents: [[2026-12-17-glasses-bridge-GB-9-plan-claude]]
 - [x] **Agy and Claude (cloud)** commented, and every point is in one list: [[2026-12-17-glasses-bridge-GB-9-plan-review-claude]]
-- [x] **Chen** gave the go for GB-9, and the chat on `mbp` is building
-- [ ] **Agy** checks pull request 9, and **Chen** merges it, because it changes the rules
-- [ ] Build, review, and Chen's run by hand. Claude (cloud) may merge this one (315)
+- [x] **Claude Code on `mbp`** built GB-9, and **Claude (cloud)** read it all: [[2026-12-17-glasses-bridge-GB-9-review-claude]]
+- [x] **Claude Code on `mbp`** made the four fixes, and **Claude (cloud)** checked them
+- [ ] **Agy** reviews pull request 10
+- [ ] **Chen** sets the locks, adds the tools and tries them by hand. Claude (cloud) may then merge it (315)
 - [ ] Then a first Must try with the phone under test alone, if it suits, and GB-10, the changing band. **A1 is done when one real Must try has been written up through it**
 
 ## Open for Chen
 
-- [ ] Merge pull request 9, once agy has passed it
+- Nothing to decide now
 - [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
 
 ## Decided
@@ -41,7 +43,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **318:** GitHub runs the guards on every pull request (16 December)
 - [x] **319:** the guards accept commits from `noreply@anthropic.com`, and no other new address (16 December)
 - [x] **320:** `main` changes only by a pull request with a green check, and nobody can bypass it (set on GitHub, 17 December)
-- [x] **No number yet,** 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)
+- [x] **324**, 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)
 - [x] **321:** this note, its upkeep, and the front matter of glasses notes (17 December)
 
 ## What the trial showed
@@ -65,17 +67,22 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 
 ## Links
 
-**Pull requests in `gofrado/glasses-bridge`,** all merged:
+**Pull requests in `gofrado/glasses-bridge`,** all merged but #10:
 - [#1](https://github.com/gofrado/glasses-bridge/pull/1) and [#2](https://github.com/gofrado/glasses-bridge/pull/2): the design, the rules and the guards
 - [#3](https://github.com/gofrado/glasses-bridge/pull/3): Fable's five conditions, and the order of building
 - [#4](https://github.com/gofrado/glasses-bridge/pull/4) and [#5](https://github.com/gofrado/glasses-bridge/pull/5): the guards accept Claude's address; who builds what
 - [#6](https://github.com/gofrado/glasses-bridge/pull/6): the trial's answers, and where each agent keeps pictures
 - [#7](https://github.com/gofrado/glasses-bridge/pull/7): who may run git, and who merges
 - [#8](https://github.com/gofrado/glasses-bridge/pull/8): GB-8, the Mac app
+- [#9](https://github.com/gofrado/glasses-bridge/pull/9): GB-11, the permission modes
+- [#10](https://github.com/gofrado/glasses-bridge/pull/10): GB-9, the tools (draft)
 
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
+- [[2026-12-17-glasses-bridge-GB-9-review-claude]] (closed: four fixes, made)
+- [[2026-12-17-glasses-answers-to-record-2-claude]] (closed: 324)
+- [[2026-12-17-glasses-bridge-pr9-review-agy]] (passes)
 - [[2026-12-17-glasses-bridge-GB-9-plan-claude]], [[2026-12-17-glasses-bridge-GB-9-plan-review-claude|what was agreed]], [[2026-12-17-glasses-bridge-GB-9-plan-review-agy|agy's comments]] and [[2026-12-17-glasses-bridge-GB-9-brief-claude|the brief]] (open)
 - [[2026-12-17-glasses-bridge-GB-8-plan-claude]] (closed), and [[2026-12-17-glasses-bridge-GB-8-plan-review-agy|agy's comments]]
 - [[2026-12-17-glasses-bridge-pr8-review-agy]] (closed: passes)
