@@ -17,7 +17,9 @@ Written at 15:15 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfS
 - [ ] Stop agy's lane: `sudo -iu gofrado systemctl --user stop gofrado-channel-agy.timer` (if it says it cannot reach the bus: `sudo -iu gofrado`, then `export XDG_RUNTIME_DIR=/run/user/$(id -u)` and the same `systemctl` line)
 - [ ] Turn off linger, so systemd doesn't start `gofrado`'s services again: `sudo loginctl disable-linger gofrado`
 - [ ] End everything of `gofrado`'s, the desktop included: `sudo loginctl terminate-user gofrado`; wait five seconds
-- [ ] `pgrep -u gofrado` prints nothing (if a few remain: `sudo pkill -u gofrado`, five seconds, then look again)
+- [ ] The room runners and the rest live in the tmux session `runner`, which outlives a logout. Check that no room is mid-turn (`ps -o pid,etime,cmd -u gofrado`: runner.sh children are only `sleep`), then `sudo -u gofrado tmux kill-server`
+- [ ] `sudo pkill -u gofrado` (adb server, Gradle daemon); five seconds; then `sudo pkill -9 -u gofrado` for any that stay
+- [ ] `pgrep -u gofrado` prints nothing
 
 ## 2. The rename (You)
 
@@ -32,6 +34,7 @@ Written at 15:15 by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfS
 - [ ] `sudo -iu titania`, then `systemctl --user start gofrado-channel-agy.timer && systemctl --user is-active gofrado-channel-agy.timer` says `active`
 - [ ] `adb devices` lists the Pixel (if it is plugged in)
 - [ ] The prompt says `titania@uranus` in yellow
+- [ ] The rooms again, as `titania`: `tmux new -s runner`, one window per room, `cd /home/gofrado && ROOM=<room> /usr/local/gofrado-android/runner.sh` (their paths are under `/home/gofrado`, which stays)
 - [ ] The desktop's login screen offers `titania` (its password is `gofrado`'s, unchanged)
 
 ## 4. The MacBook
