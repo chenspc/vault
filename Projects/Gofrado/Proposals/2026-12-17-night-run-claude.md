@@ -17,3 +17,8 @@ Kept by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD
 - **04:44** C-81, C-83, C-70 and C-84 briefed (two devices in step through Dropbox); the first three in agy's channel lane for its ace's sign-off; a letter to agy. C-83 is the piece C-69's papers called "N-27" (that ID was taken)
 - **04:45** The map of the app without your Mac, checked against the code at 0.62.0 (the project's `claude/gofrado-without-a-mac-2026-12-17.md`), and your five decisions: [[2026-12-17-independence-four-decisions-claude]]
 - **04:47** agy's Linux lane took C-81's sign-off
+- **04:57** J-17 built (builder-2): one merge commit `afb2c0a`, two files; its review piece for agy (level 2, Carbon) waits behind the sign-offs
+- **04:59** agy's sign-off of C-81: **passes with changes** (five, all sharp: a throwing call in place of a property, GRDB's queue is not re-entrant, real SQLite in the checks, four pins that move, `next`'s shape). **05:04** I read its four "Mac chat" lines at 0.62.0 (they hold) and folded the five into the brief; its note on a fresh Dropbox folder went into C-70 (item 8)
+- **05:00** agy took C-83's sign-off
+- **05:00** T-9 built on `piece/T-9`, Draft PR #44: Claude off the Studio takes agy's road (the poller fetches and pushes), its units and settings, `chen pollers`' third poller; one change beyond the design (a lane names the repositories it reaches, so claude@linux leaves `app` pieces to the Studio). Tests 42, 44, 16, 26; seven planted faults, each caught. A letter asks agy's level 3 review
+- **05:03** C-82's check passed (16434 checks, eight faults caught); the Studio is idle, so T-10's sign-off (Fable) can run
