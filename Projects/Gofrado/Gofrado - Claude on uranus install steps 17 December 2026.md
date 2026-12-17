@@ -49,19 +49,19 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
   ```
   GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=credential.helper GIT_CONFIG_VALUE_0="store --file=$HOME/.config/gofrado-channel/git-credentials" git clone -q https://github.com/gofrado/team.git ~/channel/bin
   ```
-- [ ] `exit` (back to You)
+- [x] `exit` (back to You)
 
 ## 4. The walls (You)
 
-- [ ] The settings, root's, from the clone just made:
+- [x] The settings, root's, from the clone just made:
   ```
   sudo mkdir -p /usr/local/gofrado-claude && sudo cp /home/oberon/channel/bin/tools/channel-systemd/claude-linux-settings.json /usr/local/gofrado-claude/settings.json && sudo chmod 0755 /usr/local/gofrado-claude && sudo chmod 0644 /usr/local/gofrado-claude/settings.json
   ```
-- [ ] The same file as the user's own settings, made unchangeable:
+- [x] The same file as the user's own settings, made unchangeable:
   ```
   sudo install -d -o oberon -g oberon -m 0700 /home/oberon/.claude && sudo install -o oberon -g oberon -m 0644 /usr/local/gofrado-claude/settings.json /home/oberon/.claude/settings.json && echo '{}' | sudo tee /home/oberon/.claude/settings.local.json >/dev/null && sudo chown oberon: /home/oberon/.claude/settings.local.json && sudo chattr +i /home/oberon/.claude/settings.json /home/oberon/.claude/settings.local.json
   ```
-- [ ] Your MacBook's key, alone: `sudo install -d -o oberon -g oberon -m 0700 /home/oberon/.ssh`, then paste the MacBook's public key (one line, from `cat ~/.ssh/id_ed25519.pub` there) into `sudo -u oberon tee /home/oberon/.ssh/authorized_keys`, Ctrl-D; `sudo chmod 600 /home/oberon/.ssh/authorized_keys`
+- [x] Your MacBook's key, alone: `sudo install -d -o oberon -g oberon -m 0700 /home/oberon/.ssh`, then paste the MacBook's public key (one line, from `cat ~/.ssh/id_ed25519.pub` there) into `sudo -u oberon tee /home/oberon/.ssh/authorized_keys`, Ctrl-D; `sudo chmod 600 /home/oberon/.ssh/authorized_keys`
 
 ## 5. The timer (oberon)
 
