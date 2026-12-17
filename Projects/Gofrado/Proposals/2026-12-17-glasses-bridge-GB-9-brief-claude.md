@@ -5,7 +5,7 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: []
-status: open
+status: closed
 ---
 # GB-9, `glasses-mcp`: the brief
 
