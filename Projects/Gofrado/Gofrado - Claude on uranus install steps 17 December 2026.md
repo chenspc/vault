@@ -30,7 +30,7 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
 - [x] `git config --global user.name "Gofrado workshop"` and `git config --global user.email "<the noreply address>"`
 - [x] Claude Code: `curl -fsSL https://claude.ai/install.sh | bash`; `~/.local/bin/claude --version` answers
 - [x] `~/.local/bin/claude` then `/login` with your subscription (it prints a link to open on the MacBook); then `/exit`
-- [ ] zsh, as the rest of the team (from **You**, before `sudo -iu oberon`): `sudo apt-get install -y zsh && sudo chsh -s "$(command -v zsh)" oberon`; then, as `oberon`: `RUNZSH=no CHSH=no sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`, `sed -i 's/^ZSH_THEME=.*/ZSH_THEME="wezm"/' ~/.zshrc`, and at the end of `~/.zshrc` the team's prompt (the machine's colour: `mbp` green, `menglou` magenta, `uranus` yellow, others cyan):
+- [x] zsh, as the rest of the team (from **You**, before `sudo -iu oberon`): `sudo apt-get install -y zsh && sudo chsh -s "$(command -v zsh)" oberon`; then, as `oberon`: `RUNZSH=no CHSH=no sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`, `sed -i 's/^ZSH_THEME=.*/ZSH_THEME="wezm"/' ~/.zshrc`, and at the end of `~/.zshrc` the team's prompt (the machine's colour: `mbp` green, `menglou` magenta, `uranus` yellow, others cyan):
   ```
   case ${HOST%%.*} in
     mbp*)     _host_colour=green ;;
@@ -41,7 +41,7 @@ Never paste the token or `gofrado-machines`'s email address into a chat, a note 
   PROMPT="%B%F{${_host_colour}}%n@%m%f%b $PROMPT"
   ```
   with two more lines there: `source $HOME/.local/bin/env` and `export UV_CONCURRENT_DOWNLOADS=1`. The agent cannot edit these files (T-9-fix-2)
-- [ ] uv: `curl -LsSf https://astral.sh/uv/install.sh | sh`, then, **one download at a time** (`uranus` corrupted parallel downloads on 17 December: twice a "Bad CRC" in different packages; the files arrive whole and unpack cleanly alone):
+- [x] uv: `curl -LsSf https://astral.sh/uv/install.sh | sh`, then, **one download at a time** (`uranus` corrupted parallel downloads on 17 December: twice a "Bad CRC" in different packages; the files arrive whole and unpack cleanly alone):
   ```
   ~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service && UV_CONCURRENT_DOWNLOADS=1 ~/.local/bin/uv pip install --python ~/.venvs/duo-service pyflakes "fastapi>=0.115" "uvicorn>=0.30" "claude-agent-sdk>=0.2.182" "mcp>=2.3,<3" "anyio>=4" "pypdf>=5" "pillow>=10" "httpx2[http2]>=2.14" "pyjwt[crypto]>=2.10" "pytest>=8" "httpx>=0.27" "pyyaml>=6" "zstandard>=0.22"
   ```
