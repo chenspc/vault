@@ -35,9 +35,10 @@ Wait about 10 seconds after each, and see that the picture goes and the red word
 
 - [x] Pause the stream from the glasses: most likely `view_not_showing`, because Meta's app darkens the picture and the blocks while it is paused (agy). `stream_frozen` is right too. Then start it again
 - [x] Go to the Home Screen: `view_not_showing`. Then go back
-- [ ] A banner over the app: first set a one-minute timer in the Clock app, with Do Not Disturb off, and go back. While the banner shows: `view_not_showing`. Dismiss it, and the picture comes back
-- [ ] Lock the phone: `phone_locked`. Unlock it
-- [ ] Unplug it: `source_missing`. Plug it in again, and the picture comes back by itself
+- [x] A banner over the app: first set a one-minute timer in the Clock app, with Do Not Disturb off, and go back. While the banner shows: `view_not_showing`. Dismiss it, and the picture comes back
+>The banner didn't disrupt the stream
+- [x] Lock the phone: `phone_locked`. Unlock it
+- [x] Unplug it: `source_missing`. Plug it in again, and the picture comes back by itself
 
 ## 4. An agent looks through the glasses
 
