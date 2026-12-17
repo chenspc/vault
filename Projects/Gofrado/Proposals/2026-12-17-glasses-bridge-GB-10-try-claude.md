@@ -15,16 +15,17 @@ About 20 minutes, in daylight. Agy has passed the code (05:24), so this try is t
 
 ## 1. The changed app on the 14 Pro
 
-- [ ] Open `/Users/chen/Code/meta-dat-sample/samples/CameraAccess/CameraAccess.xcodeproj` in Xcode
-- [ ] Choose the 14 Pro and press Run, signed as in your trials. If it does not build, send the first red line to Claude Code
-- [ ] On the 14 Pro: start a session and turn on Preview. **You should see the glasses' picture, smaller than before, with a row of black and white blocks above it and below it, flickering**
+- [x] Open `/Users/chen/Code/meta-dat-sample/samples/CameraAccess/CameraAccess.xcodeproj` in Xcode
+- [x] Choose the 14 Pro and press Run, signed as in your trials. If it does not build, send the first red line to Claude Code
+- [x] On the 14 Pro: start a session and turn on Preview. **You should see the glasses' picture, smaller than before, with a row of black and white blocks above it and below it, flickering**
 
 ## 2. Gofrado lens
 
-- [ ] Quit it and open it again, because it was rebuilt
-- [ ] Plug in the 14 Pro, unlocked. The Duo is not needed yet
-- [ ] **The glasses' pane shows only the picture, cut out.** Under it a grey line begins "Band: read"
-- [ ] Copy that grey line here, with its numbers for white, black and "off its place":
+- [x] Quit it and open it again, because it was rebuilt
+- [x] Plug in the 14 Pro, unlocked. The Duo is not needed yet
+- [x] **The glasses' pane shows only the picture, cut out.** Under it a grey line begins "Band: read"
+- [x] Copy that grey line here, with its numbers for white, black and "off its place":
+>Band: read, number 156. White 255 (needs 215 or more), black 0 (needs 40 or less). Off its place: top +0,+0 pt, bottom +0,-0 pt.
 
 If it says "not read" while the picture moves on the phone, stop here and send me the line.
 
@@ -32,8 +33,8 @@ If it says "not read" while the picture moves on the phone, stop here and send m
 
 Wait about 10 seconds after each, and see that the picture goes and the red word is right:
 
-- [ ] Pause the stream from the glasses: most likely `view_not_showing`, because Meta's app darkens the picture and the blocks while it is paused (agy). `stream_frozen` is right too. Then start it again
-- [ ] Go to the Home Screen: `view_not_showing`. Then go back
+- [x] Pause the stream from the glasses: most likely `view_not_showing`, because Meta's app darkens the picture and the blocks while it is paused (agy). `stream_frozen` is right too. Then start it again
+- [x] Go to the Home Screen: `view_not_showing`. Then go back
 - [ ] A banner over the app: first set a one-minute timer in the Clock app, with Do Not Disturb off, and go back. While the banner shows: `view_not_showing`. Dismiss it, and the picture comes back
 - [ ] Lock the phone: `phone_locked`. Unlock it
 - [ ] Unplug it: `source_missing`. Plug it in again, and the picture comes back by itself
