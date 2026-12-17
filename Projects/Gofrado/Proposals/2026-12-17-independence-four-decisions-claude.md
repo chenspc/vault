@@ -14,7 +14,7 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
 
 There is no iCloud engine in the app today: `SpaceCloud` (C-01) is a door with nothing behind it.
 - [ ] **(a) The same folder road on iCloud Drive** (the lead's suggestion): the app's own iCloud Drive folder holds the same numbered files Dropbox does. One road, plain files, every rule already checked; iPhone, iPad and Mac only (306 says so already). Unknown: how iCloud Drive's "not downloaded yet" files behave, which C-85 would find out first
-- [ ] **(b) CloudKit:** Apple's sync engine behind `SpaceCloud`, as C-01 planned. Closer to Apple's way and quicker between devices; a second road to build and keep, with rules of its own
+- [x] **(b) CloudKit:** Apple's sync engine behind `SpaceCloud`, as C-01 planned. Closer to Apple's way and quicker between devices; a second road to build and keep, with rules of its own
 - [ ] **(c) Dropbox only for now;** iCloud later, if a tester asks
 
 ## 2. Anki
