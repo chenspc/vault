@@ -13,7 +13,7 @@ State: [[Gofrado - glasses where it stands]]. Pull request [#12](https://github.
 
 **The band itself is right.** I looked above all for a way an old picture could pass for a live one, and found none: one picture for each number, timed when it was first seen; the first number after any interruption proves nothing; and only the band's reader can open the way into the ring.
 
-Agy has passed the code and the change to the sample: [[2026-12-17-glasses-bridge-pr12-review-agy]]. Chen's try with the glasses (17 December, 20:28, steps 1 to 3) gave the levels. **The seven points below are one GB-10-fix-1.**
+Agy has passed the code and the change to the sample: [[2026-12-17-glasses-bridge-pr12-review-agy]]. Chen's try with the glasses is finished and went well (17 December, 22:33): [[2026-12-17-glasses-bridge-GB-10-try-claude]]. The picture reaches the Mac in under a second, and a moment holds both sources. **The eight points below are one GB-10-fix-1.**
 
 ## For GB-10-fix-1
 
@@ -28,6 +28,7 @@ Agy has passed the code and the change to the sample: [[2026-12-17-glasses-bridg
 - [ ] **7. A notification banner does not cover the top band** (Chen's try: the picture went on). `BAND.md`, `TOOLS.md`, the plan and the cloud chat all said that it does. As far as the layout tells, it ends above the top band, which starts at 168 points, so it is not in the cut-out picture either, and nothing of it is given or kept. Anything that reaches further down meets the band before the picture. So the behaviour is right and the words are wrong:
   - `BAND.md`, "What it does not catch", `TOOLS.md`, the line for `view_not_showing`, and the description of `glasses_snapshot`: a banner above the top band changes nothing, because only what is between the bands is given. One that reaches the band stops the picture
   - Tests: a banner that ends above the top band, where the picture is still read and holds none of it; and one that reaches 5 points into the band, which is not read
+- [ ] **8. A test that the times are London time in summer too.** The try's chat thought `received_at` was UTC, because in December it ends in `Z`. It is not: `LondonTime` writes Europe/London, which is `Z` in winter and `+01:00` in summer. Add a test with a date in July that expects `+01:00`, so that nobody has to wonder again
 
 ## Not seen by the cloud chat
 
