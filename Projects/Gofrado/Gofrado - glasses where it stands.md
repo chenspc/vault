@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 23:29==
+==Last brought up to date: 17 December 2026, 23:45==
 
 ## Where it stands
 
@@ -38,12 +38,13 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [ ] **Next, A2 (voice), then A3 (the Pixel) straight after** (Chen, 23:05). Agy builds, and Claude (cloud) reviews and may merge (23:03). Both will most likely be Chen's to merge, as they touch the microphone, what is kept, and `adb`, which listens. The brief: [[2026-12-17-glasses-A2-brief-claude]]. Agy's plan: [[2026-12-17-glasses-A2-plan-agy]]. The agreed list, with Chen's four decisions: [[2026-12-17-glasses-A2-plan-review-claude]]
 - [x] **Pull request [#13](https://github.com/gofrado/glasses-bridge/pull/13) is merged** (Chen, 23:13): agy may push `agy/` branches, and Claude (cloud) may merge what agy builds after its review
 - [x] **Agy** built A2 on `agy/A2`: pull request [#14](https://github.com/gofrado/glasses-bridge/pull/14), with install lines: [[2026-12-17-glasses-A2-install-and-pr-agy]]
-- [ ] **Agy** makes A2-fix-1, five points from Claude (cloud)'s review: [[2026-12-17-glasses-bridge-pr14-review-claude]]. Nothing is installed until then
+- [x] **Agy** made A2-fix-1, and **Claude (cloud)** passed it: [[2026-12-17-glasses-bridge-pr14-review-claude]]
+- [ ] **Chen** installs the speech model, tries A2, and merges it: [[2026-12-17-glasses-A2-try-claude]]
 
 ## Open for Chen
 
 - Until C-82 is out, keep Gofrado's Settings out of view while the Duo is connected to Gofrado lens: the Mac's address shows there
-- [ ] Run A2's install lines once A2-fix-1 has pinned them all (not yet)
+- [ ] A2: install, try and merge: [[2026-12-17-glasses-A2-try-claude]]
 
 ## Decided
 
@@ -100,7 +101,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
-- [[2026-12-17-glasses-bridge-pr14-review-claude]] and [[2026-12-17-glasses-A2-install-and-pr-agy]] (open)
+- [[2026-12-17-glasses-A2-try-claude]] (open), [[2026-12-17-glasses-bridge-pr14-review-claude]] (closed: passes), [[2026-12-17-glasses-A2-fix1-agy]]
 - [[2026-12-17-glasses-A2-plan-review-claude]], [[2026-12-17-glasses-A2-plan-agy|agy's plan]] and [[2026-12-17-glasses-A2-brief-claude|the brief]] (open)
 - [[2026-12-17-glasses-bridge-pr13-review-agy]] (passes)
 - [[2026-12-17-glasses-A1-done-for-the-lead-claude]] and [[2026-12-17-must-try-C-78-through-the-glasses-claude]] (open)

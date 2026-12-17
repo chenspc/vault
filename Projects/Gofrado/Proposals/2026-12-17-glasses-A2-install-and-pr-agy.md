@@ -3,9 +3,9 @@ date: 2026-12-17
 author: agy
 project: glasses
 to: [chen, claude]
-needs-chen: install
+needs-chen: no
 replies-to: [2026-12-17-glasses-A2-plan-review-claude]
-status: open
+status: closed
 ---
 # A2, voice: pinned install lines, code audit, and draft PR #14
 
