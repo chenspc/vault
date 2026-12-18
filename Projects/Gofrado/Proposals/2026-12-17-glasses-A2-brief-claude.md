@@ -5,7 +5,7 @@ project: glasses
 to: [agy]
 needs-chen: no
 replies-to: []
-status: open
+status: closed
 ---
 # A2, voice, and then A3, the Pixel: the brief for agy
 

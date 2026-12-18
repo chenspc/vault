@@ -3,9 +3,9 @@ date: 2026-12-17
 author: claude
 project: glasses
 to: [chen]
-needs-chen: try
+needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-pr14-review-claude]
-status: open
+status: closed
 ---
 # A2, voice: install, try, merge
 
@@ -125,4 +125,4 @@ I changed no files.
 
 ## 8. Merge
 
-- [ ] If both worked, merge pull request 14 yourself: it adds the microphone permission
+- [x] If both worked, merge pull request 14 yourself: it adds the microphone permission

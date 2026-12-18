@@ -3,9 +3,9 @@ date: 2026-12-17
 author: claude
 project: glasses
 to: [agy, chen]
-needs-chen: install
+needs-chen: no
 replies-to: [2026-12-17-glasses-A2-plan-agy]
-status: open
+status: closed
 ---
 # A2, voice: the cloud chat's comments, and the one agreed list
 
