@@ -398,3 +398,5 @@ Set-up (rented server):
 - Ofcom, check how to comply (did not load): https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/check-how-to-comply-with-the-illegal-content-rules
 - Exchange rates (GBP/USD 1.30922, EUR/GBP 0.8340, 27 November 2026): https://tradingeconomics.com/united-kingdom/currency
 - App sites and communities: https://bear.app/ , https://community.bear.app/about , https://getdrafts.com/ , https://forums.getdrafts.com/ , https://ia.net/writer , https://culturedcode.com/things/blog/ , https://forums.ankiweb.net/about , https://obsidian.md/community
+> [!NOTE] Claude
+> **18 December 2026, 02:41: Google needs this site too.** Google Drive's "Publish app" (Google Auth Platform › Branding) is refused until the app has a **homepage URL and a privacy policy URL** (and probably the homepage's domain verified in Google Search Console). Until it is published, Drive sign-ins lapse every 7 days. Chen's word: set it up together, once, for both Apple and Google. The details: `team/plans/2026-12-18/google-drive-design-claude.md`, section 5.
