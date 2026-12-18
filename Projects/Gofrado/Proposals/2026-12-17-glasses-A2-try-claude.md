@@ -110,4 +110,18 @@ I changed no files.
 
 - [x] Write here how it went, or tell the cloud chat. It gives you one line that deletes the try's chat and moment
 >It seems that I need to be quite close to the XDR screen for my sentences to be picked up. 
-- [ ] **Wait for A2-fix-2** (a lower loudness bar, and a level meter), then merge pull request 14 yourself: it adds the microphone permission
+- [x] A2-fix-2 is in (`5f55a0e`), and has passed the cloud chat's review
+
+## 7. A short try of the fix (about 5 minutes)
+
+- [x] Paste to the Claude Code chat that builds: "Please check out agy/A2 at 5f55a0e in /Users/chen/Code/glasses-bridge, detached, build and sign Gofrado lens as before, and stop. Change no file and commit nothing."
+- [x] Set the Studio Display microphone's input volume back to where it was, in System Settings > Sound > Input
+- [x] Open Gofrado lens, choose the Studio Display microphone, and switch it on
+- [ ] Sit as you normally do, and read two sentences aloud at a normal voice. Copy the grey "Level:" line here:
+>I'm not sure if this was captured at the right moment. ""
+- [ ] Wait a few seconds, then say "mark this", alone. You should hear the ting
+- [ ] Quit Gofrado lens: that clears the words heard
+
+## 8. Merge
+
+- [ ] If both worked, merge pull request 14 yourself: it adds the microphone permission

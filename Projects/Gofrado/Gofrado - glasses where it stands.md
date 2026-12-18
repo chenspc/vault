@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 18 December 2026, 00:20==
+==Last brought up to date: 18 December 2026, 00:30==
 
 ## Where it stands
 
@@ -40,7 +40,8 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Agy** built A2 on `agy/A2`: pull request [#14](https://github.com/gofrado/glasses-bridge/pull/14), with install lines: [[2026-12-17-glasses-A2-install-and-pr-agy]]
 - [x] **Agy** made A2-fix-1, and **Claude (cloud)** passed it: [[2026-12-17-glasses-bridge-pr14-review-claude]]
 - [x] **Chen** installed the speech model and tried A2 (18 December, 00:19): it hears, speaks without writing down its own voice, and "mark this" keeps a moment. But normal speech is too quiet for it, and a spoken mark loses its first 3 seconds: [[2026-12-17-glasses-A2-try-claude]]
-- [ ] **Agy** makes A2-fix-2: points 6 to 10 in [[2026-12-17-glasses-bridge-pr14-review-claude]]. Then Chen tries the loudness again, and merges
+- [x] **Agy** made A2-fix-2 (`5f55a0e`), and **Claude (cloud)** passed it: [[2026-12-18-glasses-A2-fix2-agy]]
+- [ ] **Chen** tries the loudness and a plain "mark this" (five minutes), then merges pull request 14
 
 ## Open for Chen
 

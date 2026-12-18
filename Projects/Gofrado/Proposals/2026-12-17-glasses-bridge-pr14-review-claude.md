@@ -5,7 +5,7 @@ project: glasses
 to: [agy, chen]
 needs-chen: no
 replies-to: [2026-12-17-glasses-A2-install-and-pr-agy]
-status: open
+status: closed
 ---
 # A2, voice: the cloud chat's review of pull request 14 (`agy/A2`, `e2a9657`)
 
@@ -55,12 +55,18 @@ Next: Chen installs, tries it, and merges: [[2026-12-17-glasses-A2-try-claude]].
 
 Chen's try (steps 1 to 4) went well: it heard his sentence, with its time, and did not write down its own voice. One fault:
 
-- [ ] **6. Normal speech was below the loudness bar.** At the Studio Display microphone's default input volume nothing was heard, until Chen turned the input volume up. `VoiceActivity.baseThreshold` is 0.015 (about -36 dB). Lower it, for example to 0.005 (about -46 dB): `whisper_worker.py` already drops what has no speech in it, so a lower bar does not bring invented words
-- [ ] **7. Say when speech was too quiet.** A live level under the microphone line in the window, in dB, with the bar marked, as the band's line does. Chen then reads it at a normal voice, and the bar is set from that, as the band's levels were. `glasses_status` may say how many quiet stretches were dropped since the microphone was switched on
-- [ ] **8. A plain "mark this", said alone, was not heard, twice** (00:13 to 00:15). The first moment was kept by a sentence that happened to contain the words. Test a short phrase alone: about half a second, at the level Chen's meter shows for a normal voice. If `minSpeechFrames` (300 ms) or the bar drops it, change them
-- [ ] **9. Reading aloud came through in fragments** ("More recently,", "alongside the growing popularity of"), and Chen had to sit close to the Studio Display. Same cause as 6. After the fix, a paragraph read at a normal voice, a metre away, should come through whole
-- [ ] **10. A spoken mark lost its first 3 seconds:** it counts back from when speech began, but it is made after the words are written down (2.8 s later), and by then the ring has dropped the oldest pictures. **Chen agreed at 00:20: the ring holds pictures in memory for 45 seconds instead of 30.** Moments stay 30 seconds long, and `glasses_recent_frames` still takes 1 to 30. `README.md`'s table says 45 seconds, memory only. A test: a spoken mark made 3 seconds after its start holds the full 30 seconds
+- [x] **6. Normal speech was below the loudness bar.** At the Studio Display microphone's default input volume nothing was heard, until Chen turned the input volume up. `VoiceActivity.baseThreshold` is 0.015 (about -36 dB). Lower it, for example to 0.005 (about -46 dB): `whisper_worker.py` already drops what has no speech in it, so a lower bar does not bring invented words
+- [x] **7. Say when speech was too quiet.** A live level under the microphone line in the window, in dB, with the bar marked, as the band's line does. Chen then reads it at a normal voice, and the bar is set from that, as the band's levels were. `glasses_status` may say how many quiet stretches were dropped since the microphone was switched on
+- [x] **8. A plain "mark this", said alone, was not heard, twice** (00:13 to 00:15). The first moment was kept by a sentence that happened to contain the words. Test a short phrase alone: about half a second, at the level Chen's meter shows for a normal voice. If `minSpeechFrames` (300 ms) or the bar drops it, change them
+- [x] **9. Reading aloud came through in fragments** ("More recently,", "alongside the growing popularity of"), and Chen had to sit close to the Studio Display. Same cause as 6. After the fix, a paragraph read at a normal voice, a metre away, should come through whole
+- [x] **10. A spoken mark lost its first 3 seconds:** it counts back from when speech began, but it is made after the words are written down (2.8 s later), and by then the ring has dropped the oldest pictures. **Chen agreed at 00:20: the ring holds pictures in memory for 45 seconds instead of 30.** Moments stay 30 seconds long, and `glasses_recent_frames` still takes 1 to 30. `README.md`'s table says 45 seconds, memory only. A test: a spoken mark made 3 seconds after its start holds the full 30 seconds
 
 Not faults: the glasses' "phone_locked" while the 14 Pro was plugged in and locked is right; the times end in `Z` because London is on UTC in December, and a test shows `+01:00` in July.
 
 Chen merges pull request 14 once this fix has passed.
+
+## Looked at again: A2-fix-2 (`5f55a0e`), 18 December, 00:30
+
+**Passes:** [[2026-12-18-glasses-A2-fix2-agy]]. The bar is about -46 dB, with a live level under the microphone line; a short phrase of 160 ms counts; reading pauses up to 0.9 s stay in one line; the ring holds 45 seconds in memory, while moments, `at` and `glasses_recent_frames` stay at 30, and `README.md` says so. The commit is Antigravity's. The 49 Python tests here, the 81 guard tests and the range scan pass, and the check is green; Swift rests on agy's 126.
+
+Next: Chen's short try, then he merges.
