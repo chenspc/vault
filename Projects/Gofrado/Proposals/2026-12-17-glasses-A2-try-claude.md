@@ -61,15 +61,53 @@ I changed no files.
 ## 5. "Mark this"
 
 - [x] Say "mark this". You should hear the short sound
->It worked once. But when I try to do it a second time, it no longer works
-- [ ] Ask the same chat: "Open the newest moment. Which words and pictures does it hold?"
+>It worked once. But when I try to do it a second time, it would not do a refresh. I'm assuming this was by design.
+- [x] Ask the same chat: "Open the newest moment. Which words and pictures does it hold?"
+>Claude Code:
+```
+The newest moment is m-20261218-001356659-60d4. It was kept when you said "mark this", so the voice trigger works.
+
+Words: one entry at 00:13:53.876 London time: "This is the try of Mark This." That time is when the speech began, and it's also the moment's end point, as designed.
+
+Pictures: 55 from the iPhone and none from the glasses, which matches status showing the glasses as not live. They run from 00:13:26.742 to 00:13:53.747. I looked at one, the last. It shows a reading app's Capture screen with a short public encyclopedia passage about cafés. Two words are highlighted as possibly new, with the app's colour key below. The 09:41 in the corner is the fake status bar that USB mirroring always shows.
+
+One for the A2 review: this moment covers about 27 seconds, while the two kept with the button hold 60 pictures over about 30 seconds each. The moment was made at 00:13:56.659, about 2.8 seconds after the speech began, while transcription finished. The picture buffer only keeps the last 30 seconds, so by then it had already dropped the first ~3 seconds of the window. So a "mark this" moment loses as much from its start as transcription takes. The fix would be to hold pictures a little longer than 30 seconds, or to fix the moment's window when speech starts.
+
+I changed no files.
+```
 
 ## 6. Off
 
-- [ ] Switch the microphone off. Say another sentence
-- [ ] Ask the chat for the session log once more: the second sentence must not be there, the first still is
+- [x] Switch the microphone off. Say another sentence
+- [x] Ask the chat for the session log once more: the second sentence must not be there, the first still is
+>Claude Code: (session log)
+```
+The microphone is now off, and the log still holds the sitting's earlier words, as designed. It has seven entries, all London time:
 
+┌──────────┬───────────────────────────────────────┐
+│   Time   │                 Heard                 │
+├──────────┼───────────────────────────────────────┤
+│ 00:06:39 │ "Testing the microphone."             │
+├──────────┼───────────────────────────────────────┤
+│ 00:13:53 │ "This is the try of Mark This."       │
+├──────────┼───────────────────────────────────────┤
+│ 00:14:03 │ "I'm going to read you something."    │
+├──────────┼───────────────────────────────────────┤
+│ 00:14:06 │ "More recently,"                      │
+├──────────┼───────────────────────────────────────┤
+│ 00:14:24 │ "More recently..."                    │
+├──────────┼───────────────────────────────────────┤
+│ 00:14:26 │ "alongside the growing popularity of" │
+├──────────┼───────────────────────────────────────┤
+│ 00:15:24 │ "More recently..."                    │
+└──────────┴───────────────────────────────────────┘
+
+The entries from 00:14:06 onwards look like you reading the café passage aloud, and the log only got fragments of it. If you read a sentence or more each time, most of it went missing. That fits the loudness bar again: the detector picks up the opening words and loses the rest whenever your voice drops, especially when reading, which tends to be quieter. I'd add that to the A2 review next to the loudness-bar point, as evidence that it affects whole sentences, not just the start of speech.
+
+I changed no files.
+```
 ## Afterwards
 
-- [ ] Write here how it went, or tell the cloud chat. It gives you one line that deletes the try's chat and moment
+- [x] Write here how it went, or tell the cloud chat. It gives you one line that deletes the try's chat and moment
+>It seems that I need to be quite close to the XDR screen for my sentences to be picked up. 
 - [ ] **Wait for A2-fix-2** (a lower loudness bar, and a level meter), then merge pull request 14 yourself: it adds the microphone permission

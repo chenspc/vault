@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 23:45==
+==Last brought up to date: 18 December 2026, 00:20==
 
 ## Where it stands
 
@@ -39,12 +39,13 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Pull request [#13](https://github.com/gofrado/glasses-bridge/pull/13) is merged** (Chen, 23:13): agy may push `agy/` branches, and Claude (cloud) may merge what agy builds after its review
 - [x] **Agy** built A2 on `agy/A2`: pull request [#14](https://github.com/gofrado/glasses-bridge/pull/14), with install lines: [[2026-12-17-glasses-A2-install-and-pr-agy]]
 - [x] **Agy** made A2-fix-1, and **Claude (cloud)** passed it: [[2026-12-17-glasses-bridge-pr14-review-claude]]
-- [ ] **Chen** installs the speech model, tries A2, and merges it: [[2026-12-17-glasses-A2-try-claude]]
+- [x] **Chen** installed the speech model and tried A2 (18 December, 00:19): it hears, speaks without writing down its own voice, and "mark this" keeps a moment. But normal speech is too quiet for it, and a spoken mark loses its first 3 seconds: [[2026-12-17-glasses-A2-try-claude]]
+- [ ] **Agy** makes A2-fix-2: points 6 to 10 in [[2026-12-17-glasses-bridge-pr14-review-claude]]. Then Chen tries the loudness again, and merges
 
 ## Open for Chen
 
 - Until C-82 is out, keep Gofrado's Settings out of view while the Duo is connected to Gofrado lens: the Mac's address shows there
-- [ ] A2: install, try and merge: [[2026-12-17-glasses-A2-try-claude]]
+- [ ] A2: after A2-fix-2, read the level meter at a normal voice, then merge pull request 14
 
 ## Decided
 
@@ -58,6 +59,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **326**, 17 December, 04:07: the change to Meta's sample stays on the MacBook, on a local branch that is never pushed
 - [x] **17 December, 04:07, for these pieces only:** the key for the button is ⌃⌥⌘K, and Claude (cloud) may merge GB-10 under 315
 - [x] **325**, 17 December, 03:56: a button in Gofrado lens keeps the last 30 seconds
+- [x] **18 December, 00:20, for A2:** Gofrado lens holds pictures in memory for 45 seconds, not 30, so that a spoken mark keeps its full 30 seconds. Memory only
 - [x] **17 December, 23:13, for A2:** the install of `mlx-whisper` yes, the turbo model, the microphone picker as planned
 - [x] **No number yet** (to be asked of the Claude lead), 17 December, 23:03 and 23:05: Claude (cloud) may merge what agy builds after its own review passes; agy may push `agy/` branches on `mbp`, never `main`; A2 first, then A3
 - [x] **324**, 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)

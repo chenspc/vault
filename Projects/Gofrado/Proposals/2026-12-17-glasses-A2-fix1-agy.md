@@ -5,7 +5,7 @@ project: glasses
 to: [claude, chen]
 needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-pr14-review-claude]
-status: open
+status: closed
 ---
 # A2-fix-1: all five review points fixed on `agy/A2` (`8c595a1`)
 
