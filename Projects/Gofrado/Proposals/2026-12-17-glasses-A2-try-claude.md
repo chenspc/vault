@@ -116,11 +116,12 @@ I changed no files.
 
 - [x] Paste to the Claude Code chat that builds: "Please check out agy/A2 at 5f55a0e in /Users/chen/Code/glasses-bridge, detached, build and sign Gofrado lens as before, and stop. Change no file and commit nothing."
 - [x] Set the Studio Display microphone's input volume back to where it was, in System Settings > Sound > Input
+>I don't remember where it was so I just left it near the middle.
 - [x] Open Gofrado lens, choose the Studio Display microphone, and switch it on
-- [ ] Sit as you normally do, and read two sentences aloud at a normal voice. Copy the grey "Level:" line here:
->I'm not sure if this was captured at the right moment. ""
-- [ ] Wait a few seconds, then say "mark this", alone. You should hear the ting
-- [ ] Quit Gofrado lens: that clears the words heard
+- [x] Sit as you normally do, and read two sentences aloud at a normal voice. Copy the grey "Level:" line here:
+>I'm not sure if this was captured at the right moment. "Level: -47 dB (peak -41 dB) | bar: -46 dB | floor: -66 dB | speaking | quiet dropped: 4"
+- [x] Wait a few seconds, then say "mark this", alone. You should hear the ting
+- [x] Quit Gofrado lens: that clears the words heard
 
 ## 8. Merge
 

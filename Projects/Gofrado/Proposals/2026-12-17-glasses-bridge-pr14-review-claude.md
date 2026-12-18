@@ -70,3 +70,7 @@ Chen merges pull request 14 once this fix has passed.
 **Passes:** [[2026-12-18-glasses-A2-fix2-agy]]. The bar is about -46 dB, with a live level under the microphone line; a short phrase of 160 ms counts; reading pauses up to 0.9 s stay in one line; the ring holds 45 seconds in memory, while moments, `at` and `glasses_recent_frames` stay at 30, and `README.md` says so. The commit is Antigravity's. The 49 Python tests here, the 81 guard tests and the range scan pass, and the check is green; Swift rests on agy's 126.
 
 Next: Chen's short try, then he merges.
+
+## Chen's try of A2-fix-2 (00:37)
+
+A plain "mark this", said alone, was heard and kept. His level at a normal voice, the Studio Display's input volume near the middle: **peak -41 dB, bar -46 dB, floor -66 dB, quiet dropped: 4.** It works, with a thin margin: some quieter speech is still dropped. For a small follow-up after the merge, not blocking: with the input volume at about three-quarters, read the level again, and set the bar from it, likely about -52 dB (still 14 dB above the room's quiet)
