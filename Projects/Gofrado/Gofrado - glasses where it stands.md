@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 18 December 2026, 01:10==
+==Last brought up to date: 18 December 2026, 01:20==
 
 ## Where it stands
 
@@ -46,7 +46,9 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Agy** planned A3: [[2026-12-18-glasses-A3-plan-agy]]. **Claude (cloud)** made one list with Chen's two answers: [[2026-12-18-glasses-A3-plan-review-claude]]
 - [x] **Agy** built A3: pull request 15 (`d7c4488`) and [[2026-12-18-glasses-A3-install-and-pr-agy]]
 - [x] **Claude (cloud)** reviewed it (01:10): not yet. `-H 127.0.0.1` would stop adb starting, and adb's own log in /tmp would name the Pixel. Both checksums hold: [[2026-12-18-glasses-bridge-pr15-review-claude]]
-- [ ] **Agy** pushes A3-fix-1. Then Claude (cloud) re-checks, and Chen installs `adb`, tries and merges
+- [x] **Agy** pushed A3-fix-1 (`69958c8`, 01:11): `localhost`, no `adb` log, the key in Gofrado lens's folder, a stricter sleep test, safer install lines
+- [x] **Claude (cloud)** re-checked it (01:20): passes
+- [ ] **Chen** builds, installs `adb`, tries A3 and merges pull request 15: [[2026-12-18-glasses-A3-try-claude]]
 
 ## Open for Chen
 
@@ -110,7 +112,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
-- [[2026-12-18-glasses-bridge-pr15-review-claude]] (open: not yet), [[2026-12-18-glasses-A3-install-and-pr-agy]]
+- [[2026-12-18-glasses-A3-try-claude]] (open), [[2026-12-18-glasses-bridge-pr15-review-claude]] (closed: passes), [[2026-12-18-glasses-A3-install-and-pr-agy]]
 - [[2026-12-18-glasses-A3-plan-review-claude]], [[2026-12-18-glasses-A3-plan-agy|agy's plan]] and [[2026-12-18-glasses-A3-brief-claude|the brief]] (open)
 - [[2026-12-17-glasses-A2-try-claude]] (closed: merged), [[2026-12-17-glasses-bridge-pr14-review-claude]] (closed: passes), [[2026-12-17-glasses-A2-fix1-agy]]
 - [[2026-12-17-glasses-A2-plan-review-claude]], [[2026-12-17-glasses-A2-plan-agy|agy's plan]] and [[2026-12-17-glasses-A2-brief-claude|the brief]] (open)

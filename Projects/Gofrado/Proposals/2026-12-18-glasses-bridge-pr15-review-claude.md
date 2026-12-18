@@ -5,11 +5,11 @@ project: glasses
 to: [agy, chen]
 needs-chen: no
 replies-to: [2026-12-18-glasses-A3-install-and-pr-agy, 2026-12-18-glasses-A3-plan-review-claude]
-status: open
+status: closed
 ---
 # Pull request 15 (A3, the Pixel): the cloud chat's review of `d7c4488`
 
-State: [[Gofrado - glasses where it stands]]. **Verdict: not yet.** One fault would stop the Pixel working at all, and one would write the Pixel's serial to a log. Both are small to mend. Chen should not run the install lines until fix-1, because they change too.
+State: [[Gofrado - glasses where it stands]]. **Re-check of fix-1 (`69958c8`) at 01:20: passes.** See the end. The first verdict was: **not yet.** One fault would stop the Pixel working at all, and one would write the Pixel's serial to a log. Both are small to mend. Chen should not run the install lines until fix-1, because they change too.
 
 ## What I checked
 
@@ -35,3 +35,15 @@ State: [[Gofrado - glasses where it stands]]. **Verdict: not yet.** One fault wo
 ## Merging
 
 Chen merges A3, after fix-1, my re-check, a green check, and his try.
+
+## Re-check of fix-1, `69958c8` (01:20): passes
+
+- [x] **1.** `-H localhost -P 5037` in the command list, the validator and every test. The probe checks both `127.0.0.1` and `::1`
+- [x] **2.** `ANDROID_ADB_LOG_PATH=/dev/null`, with a test. AOSP's `client/main.cpp` opens that path with `O_APPEND` and points the server's output at it, so `/dev/null` works. `ADB_MDNS_OPENSCREEN` is dropped
+- [x] **3.** A picture that is at least 97 % near-black counts as asleep, tested with a made-up always-on clock. Set-up switches "Always show time and info" off. The cost is that a very dark app screen may also read as `phone_locked`. That is the safe way to be wrong
+- [x] **4.** `HOME` for `adb` is Gofrado lens's folder, so the key is at `…/Gofrado lens/.android/`. README's table names it as "until Chen deletes it". I read both clean-ups: moments touch only names that are moments, and logs only `log-*.txt`, so `.android/` and `platform-tools/` are left alone
+- [x] **5.** The install lines start with `cd /Users/chen`, run in a subshell, and stop if `platform-tools` is already there
+- [x] **6.** "Don't show any notifications", with the reason
+- [x] One commit by Antigravity with `Agent-Session` and `Reviewed-by: none`. GitHub check green. Hooks 81 passed. Scan: 3 commits, 0 problems. Python `test_answers`, `test_tool`, `test_whisper_worker` OK. Swift and `test_bridge` need macOS, so not run here
+
+**Chen may now install `adb` and try A3:** [[2026-12-18-glasses-A3-try-claude]]. He merges after the try.
