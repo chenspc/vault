@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 18 December 2026, 02:32==
+==Last brought up to date: 18 December 2026, 03:12==
 
 ## Where it stands
 
@@ -53,7 +53,8 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Claude (cloud)** checked it and marked pull request 15 ready (02:30)
 - [x] **Chen** merged pull request 15 (02:29, `e985c11`). **A3 is done, and so is step A:** pictures, voice and the Pixel, all over cables
 - [ ] **The Claude lead** numbers the three answers of 23:13, 00:20 and 00:52: [[2026-12-18-glasses-A2-A3-answers-for-the-lead-claude]]
-- [ ] **Later:** clean up the A3 try's chat (it holds a Pixel picture); the open trial checks below; then step B, which needs its own sign-off
+- [x] **Chen** cleaned up (03:11): the last three try moments and the two Claude Code chats that still held glasses pictures are deleted, after a read-only list and a test on made-up files. Antigravity's picture files of the last three days hold no glasses picture (agy's design sheets and a plan picture, left alone)
+- [ ] **Later:** the open trial checks below; using step A for a sitting or two; then step B only if Chen wants it, with its own sign-off
 
 ## Open for Chen
 
