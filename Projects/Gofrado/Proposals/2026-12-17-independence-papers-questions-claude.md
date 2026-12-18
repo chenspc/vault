@@ -17,7 +17,7 @@ At 337, your "On this iPhone" won't be empty: you'll have used it for a week.
 ## 2. Anki's two deck types (`anki-deck-types-claude.md`)
 
 AnkiWeb lets only Anki's own apps sync with it (Anki, AnkiMobile, AnkiDroid, AnkiUniversal), and has said no to others asking. So "the way Anki's mobile apps work" isn't open to Gofrado directly.
-- [ ] **Anki on `uranus` for your own Anki decks:** Anki itself runs there with AnkiConnect, syncing with your AnkiWeb account as it does on your Mac; the phone's sitting reaches it with the Mac off. You type your AnkiWeb password once in Anki's own window there (NoMachine), never in a chat or a file
+- [x] **Anki on `uranus` for your own Anki decks:** Anki itself runs there with AnkiConnect, syncing with your AnkiWeb account as it does on your Mac; the phone's sitting reaches it with the Mac off. You type your AnkiWeb password once in Anki's own window there (NoMachine), never in a chat or a file
 - [ ] **Ask Ankitects anyway** for Gofrado to be an approved app? A short, polite request; the forum suggests a no. I'd draft it
 - [ ] **For other users, for now:** Gofrado's own decks (already syncing with the space), plus packages in and out. A server of the user's own only if users ask, and after a lawyer's view
 - [ ] **For a lawyer, before a sold app:** AGPL code or formats in an App Store app; the name "Anki" in the app
@@ -25,18 +25,21 @@ AnkiWeb lets only Anki's own apps sync with it (Anki, AnkiMobile, AnkiDroid, Ank
 ## 3. Wiktionary (`wiktionary-claude.md`)
 
 Wikimedia's route made for definitions sits on an API being retired, and didn't answer when I tried it today. Wikimedia's main API does.
-- [ ] **A trial on your own copy, behind a switch:** the phone asks Wiktionary for a word when you look it up and keeps only those; Claude stays the fallback; "From Wiktionary, CC BY-SA 4.0" under each entry
+- [x] **A trial on your own copy, behind a switch:** the phone asks Wiktionary for a word when you look it up and keeps only those; Claude stays the fallback; "From Wiktionary, CC BY-SA 4.0" under each entry
 - [ ] **The comparison:** 200 words of your Vocabulary deck at random (the lead's suggestion), or words you pick?
 - [ ] **The Chinese line from Wiktionary's translations**, where there is one?
-- [ ] For a sold app later: a small server of Gofrado's own serving Wiktionary one word at a time, and a lawyer's view on cards made from CC BY-SA text
+- [x] For a sold app later: a small server of Gofrado's own serving Wiktionary one word at a time, and a lawyer's view on cards made from CC BY-SA text
 
 ## 4. CloudKit (`cloudkit-design-claude.md`; after C-85 works)
 
-- [ ] **When CloudKit works, does it take iCloud Drive's place** (the lead's suggestion: one iCloud road, the folder road kept for Dropbox), or do both stay?
+- [x] **When CloudKit works, does it take iCloud Drive's place** (the lead's suggestion: one iCloud road, the folder road kept for Dropbox), or do both stay?
+> yes. the iCloud road. (I think I've answered this somewhere else too)
 - [ ] **The copy for others:** iCloud there from the start, or your devices first and testers after your try?
 - [ ] **Is Advanced Data Protection on** for your Apple Account? It decides whether the records' text is end to end in iCloud; the design is the same either way
+>I'm not sure. How to check? Does this matter or block anything in the near term?
 
 ## What I need from you, once, later
 
 - [ ] Before C-85 runs on your phone: iCloud Documents added to the App ID in the Apple Developer site (steps in the release note)
 - [ ] Before CloudKit goes to testers: the schema deployed to Production in the CloudKit Console
+>No problem. Give me the instructions and I'll add them when needed. 
