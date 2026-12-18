@@ -54,7 +54,7 @@
 
 ## Yours to answer
 
-- [ ] **Gofrado without your Mac (17 December, 04:45):** five decisions only you can make (iCloud's road, Anki, the dictionaries, the word bank, and when your own day moves), each with its choices; none holds up the sync work (C-81, C-83, C-70, C-84 briefed, with agy for sign-off): [[2026-12-17-independence-four-decisions-claude|Proposals: five decisions]]
+- [x] **Gofrado without your Mac (17 December, 04:45):** five decisions only you can make (iCloud's road, Anki, the dictionaries, the word bank, and when your own day moves), each with its choices; none holds up the sync work (C-81, C-83, C-70, C-84 briefed, with agy for sign-off): [[2026-12-17-independence-four-decisions-claude|Proposals: five decisions]]
 - [x] **282 and 283** (answered as suggested, read 11:32): the line on Anki's back for a meaning not from Oxford, and what must be ready for the day Oxford goes: [[Gofrado - questions for you 30 November 2026#72. The dictionary mix: the line on Anki's back, and the day Oxford goes (9 December 2026, 01:58, run 24)|section 72]]
 - [x] **284 to 293** (answered as suggested, read 11:32; 02:02, goal 1: the phone's day, the words you know on your phone, shelf photos, the inbox, the news streak, the cards as text, the full entry, a picture, the phone's pages, the first TestFlight copy; none urgent before tomorrow evening): [[Gofrado - questions for you 30 November 2026#73. Goal 1: ten choices for the pieces after the first ones (9 December 2026, 02:02, run 24)|section 73]]. The order, to rearrange: [[Gofrado - goal 1 the pieces and their order 9 December 2026|Gofrado: goal 1, the pieces and their order (9 December 2026)]]
 - [x] **280 and 281** (the Android lead, 00:03): which readers Android's camera uses (Google's ML Kit sends usage figures to Google, not pictures or text), and the price of ChatGPT's and Gemini's calls: [[Gofrado - questions for you 30 November 2026#71. Two choices for the Android line: the camera's readers, and the price of ChatGPT and Gemini (9 December 2026, 00:03, run 24)|section 71]]
@@ -63,6 +63,8 @@
 
 ## Yours to do
 
+- [ ] **The service with J-17** (13:47, 17 December; you fast-forwarded it at 13:45): deploy and one Must try line: [[Gofrado - service J-17 your steps 17 December 2026]]
+- [ ] **Claude on uranus (T-9, merged 13:45):** the install, about half an hour, in order: [[Gofrado - Claude on uranus install steps 17 December 2026]]
 - [ ] **The app 0.62.0** (04:36, 17 December; V-39 checked and passed, J-16 passed by agy): merged and built by you at 04:37; left: about ten minutes of Must try (Safari's site line, the etymology in black): [[Gofrado - release 0.62.0 your steps 17 December 2026|Gofrado: release 0.62.0, your steps (17 December 2026)]]
 - [ ] **The app 0.60.0** (merged by you at 01:49, `main` `a3bc73b8`, read by me; left: about fifteen minutes of Must try: [[Gofrado - release 0.60.0 your steps 14 December 2026|Gofrado: release 0.60.0, your steps (14 December 2026)]]
 - [x] **The service 0.54.1** (merged and deployed by you, 01:33; `main` `5c930317`; the tidy line in its note is checked and safe) (after 01:30; J-12 and V-37 passed): merge, deploy, one Must try line: [[Gofrado - release 0.54.1 of the service your steps 14 December 2026|Gofrado: release 0.54.1 of the service, your steps (14 December 2026)]]

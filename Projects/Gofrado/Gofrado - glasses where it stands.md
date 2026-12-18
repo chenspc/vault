@@ -8,18 +8,18 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 17 December 2026, 05:24==
+==Last brought up to date: 18 December 2026, 03:12==
 
 ## Where it stands
 
 - [x] **The design is signed off** (level 3, by Fable, 16 December): `README.md`, `TOOLS.md`, `BUILD.md`
 - [x] **The trial before A1 is done** (17 December), and its app is deleted
-- [ ] **A1, pictures, has started.** It has three parts: GB-8 the Mac app, GB-9 the tools, GB-10 the changing band
+- [x] **A1, pictures, is done** (17 December, 23:01): GB-8 the Mac app, GB-9 the tools, GB-12 the button and GB-10 the changing band are merged, and the first real Must try was written up through them: [[2026-12-17-must-try-C-78-through-the-glasses-claude]]. It found a fault in C-78, passed to the Claude lead
 - [x] **GB-8 is merged** (02:47): Gofrado lens shows both iPhones by name, holds the last 30 seconds of the phone under test, and answers on a private socket. 69 tests
 - [x] **Pull request 9 is merged** (03:15): auto mode is fine for building and reviewing, and the glasses tools always ask
 - [x] **GB-9 is merged** (03:56, `13508b8`): both agents have the six tools, and every call asks Chen first. Chen tried them twice. A change that had passed was seen with 30 seconds
 - [x] **GB-12 is merged** (04:48, `7210fd7`): the button, the menu item and ⌃⌥⌘K keep the last 30 seconds, and an agent can look closer inside a moment. Chen tried all three ways, and the app's log shows each press
-- [ ] **GB-10 is built** (`e807bfd`): the glasses' picture for the agents, proved live by two bands. Pull request [#12](https://github.com/gofrado/glasses-bridge/pull/12) has passed agy's review. The change to Meta's sample has passed too. It is on `mbp` only, not yet on the phone
+- [x] **GB-10 is merged** (22:46, `c1b6e36`): an agent can look through the glasses. Two changing bands in Chen's copy of Meta's sample prove each picture live, and only the picture between them is given or kept. Chen tried it with the glasses: under a second's delay, and a moment holds the glasses and the iPhone together
 
 ## Next
 
@@ -30,17 +30,36 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] Claude (cloud) merged it
 - [x] **Claude Code on `mbp`** built GB-10 and changed Meta's sample, and **Claude (cloud)** read it: [[2026-12-17-glasses-bridge-GB-10-review-claude]]
 - [x] **Agy** reviewed pull request 12 and the change to the sample, and both pass: [[2026-12-17-glasses-bridge-pr12-review-agy]]
-- [ ] **Chen** tries it with the glasses: [[2026-12-17-glasses-bridge-GB-10-try-claude]]
-- [ ] One fix with the levels from his try and the small points, then the merge
-- [ ] **The first real Must try, chosen by the Claude lead:** C-78's. Release 0.62.0 is on the Duo, so it can be done now. Share a passage from Safari on a public page whose address has a space or an accent in it. Not C-79, which shows a real card, and not C-82, which shows the Mac's address
-- **A1 is done when one real Must try has been written up through it**
+- [x] **Chen** tried it with the glasses: [[2026-12-17-glasses-bridge-GB-10-try-claude]]. It is finished and went well (22:33): an agent looked through the glasses, the picture reached the Mac in under a second, and a moment held the glasses and the iPhone together
+- [x] **Claude Code on `mbp`** made GB-10-fix-1 (`98a35b5`), and **Claude (cloud)** checked it
+- [x] **Agy** checked it again, and it passes: [[2026-12-17-glasses-bridge-pr12-fix1-review-agy]]. Claude (cloud) merged it
+- [x] **The first real Must try, C-78's,** written up through the tools (23:01). The site's name is missing under the title until Chen switches "Title from the link" on; the link is kept whole. Passed to the Claude lead: [[2026-12-17-glasses-A1-done-for-the-lead-claude]]
+- [x] **A1 is done when one real Must try has been written up through it**
+- [ ] **Next, A2 (voice), then A3 (the Pixel) straight after** (Chen, 23:05). Agy builds, and Claude (cloud) reviews and may merge (23:03). Both will most likely be Chen's to merge, as they touch the microphone, what is kept, and `adb`, which listens. The brief: [[2026-12-17-glasses-A2-brief-claude]]. Agy's plan: [[2026-12-17-glasses-A2-plan-agy]]. The agreed list, with Chen's four decisions: [[2026-12-17-glasses-A2-plan-review-claude]]
+- [x] **Pull request [#13](https://github.com/gofrado/glasses-bridge/pull/13) is merged** (Chen, 23:13): agy may push `agy/` branches, and Claude (cloud) may merge what agy builds after its review
+- [x] **Agy** built A2 on `agy/A2`: pull request [#14](https://github.com/gofrado/glasses-bridge/pull/14), with install lines: [[2026-12-17-glasses-A2-install-and-pr-agy]]
+- [x] **Agy** made A2-fix-1, and **Claude (cloud)** passed it: [[2026-12-17-glasses-bridge-pr14-review-claude]]
+- [x] **Chen** installed the speech model and tried A2 (18 December, 00:19): it hears, speaks without writing down its own voice, and "mark this" keeps a moment. But normal speech is too quiet for it, and a spoken mark loses its first 3 seconds: [[2026-12-17-glasses-A2-try-claude]]
+- [x] **Agy** made A2-fix-2 (`5f55a0e`), and **Claude (cloud)** passed it: [[2026-12-18-glasses-A2-fix2-agy]]
+- [x] **Chen** tried the fix (00:37): a plain "mark this" is heard. His voice peaks only 5 dB over the bar, so a small follow-up lowers it, after a reading with the input volume at three-quarters
+- [x] **A2 is merged** (Chen, 00:47, `dd3b877`): the microphone, offline speech to text, the words of a sitting, "mark this" spoken, and the agents speaking through the Mac
+- [x] **Agy** planned A3: [[2026-12-18-glasses-A3-plan-agy]]. **Claude (cloud)** made one list with Chen's two answers: [[2026-12-18-glasses-A3-plan-review-claude]]
+- [x] **Agy** built A3: pull request 15 (`d7c4488`) and [[2026-12-18-glasses-A3-install-and-pr-agy]]
+- [x] **Claude (cloud)** reviewed it (01:10): not yet. `-H 127.0.0.1` would stop adb starting, and adb's own log in /tmp would name the Pixel. Both checksums hold: [[2026-12-18-glasses-bridge-pr15-review-claude]]
+- [x] **Agy** pushed A3-fix-1 (`69958c8`, 01:11): `localhost`, no `adb` log, the key in Gofrado lens's folder, a stricter sleep test, safer install lines
+- [x] **Claude (cloud)** re-checked it (01:20): passes
+- [x] **Chen** built it, installed `adb` (both checksums and Google's signature checked) and tried A3 (02:05): the Pixel is live in the pane and to an agent; `adb` is on loopback only, with no UDP, no log in /tmp, its key in Gofrado lens's folder; a locked Pixel answers `phone_locked`; the -52 dB bar hears his normal voice; nothing is left on 5037 after quitting: [[2026-12-18-glasses-A3-try-claude]]
+- [x] **Agy** pushed A3-fix-2 (`67e39b4`): `codesign -dvv` in README's install lines
+- [x] **Claude (cloud)** checked it and marked pull request 15 ready (02:30)
+- [x] **Chen** merged pull request 15 (02:29, `e985c11`). **A3 is done, and so is step A:** pictures, voice and the Pixel, all over cables
+- [ ] **The Claude lead** numbers the three answers of 23:13, 00:20 and 00:52: [[2026-12-18-glasses-A2-A3-answers-for-the-lead-claude]]
+- [x] **Chen** cleaned up (03:11): the last three try moments and the two Claude Code chats that still held glasses pictures are deleted, after a read-only list and a test on made-up files. Antigravity's picture files of the last three days hold no glasses picture (agy's design sheets and a plan picture, left alone)
+- [ ] **Later:** the open trial checks below; using step A for a sitting or two; then step B only if Chen wants it, with its own sign-off
 
 ## Open for Chen
 
-- [ ] The first real Must try, C-78's (the steps are in the cloud glasses chat, 17 December)
-- [ ] GB-10's try, in daylight: [[2026-12-17-glasses-bridge-GB-10-try-claude]]
 - Until C-82 is out, keep Gofrado's Settings out of view while the Duo is connected to Gofrado lens: the Mac's address shows there
-- [ ] When A2 starts: who merges what agy builds? 315 covers only what agy has passed, and agy cannot pass its own work
+- [ ] A2: after A2-fix-2, read the level meter at a normal voice, then merge pull request 14
 
 ## Decided
 
@@ -54,6 +73,10 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **326**, 17 December, 04:07: the change to Meta's sample stays on the MacBook, on a local branch that is never pushed
 - [x] **17 December, 04:07, for these pieces only:** the key for the button is ⌃⌥⌘K, and Claude (cloud) may merge GB-10 under 315
 - [x] **325**, 17 December, 03:56: a button in Gofrado lens keeps the last 30 seconds
+- [x] **No number yet:** **18 December, 00:52, for A3:** `adb` from Google's zip, direct, pinned and checked; a lit lock screen is handled on the Pixel (no notification content shown, Do Not Disturb on), with no `adb shell`
+- [x] **No number yet:** **18 December, 00:20, for A2:** Gofrado lens holds pictures in memory for 45 seconds, not 30, so that a spoken mark keeps its full 30 seconds. Memory only
+- [x] **No number yet:** **17 December, 23:13, for A2:** the install of `mlx-whisper` yes, the turbo model, the microphone picker as planned
+- [x] **340 and 341**, 17 December, 23:03 and 23:05: Claude (cloud) may merge what agy builds after its own review passes; agy may push `agy/` branches on `mbp`, never `main`; A2 first, then A3
 - [x] **324**, 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)
 - [x] **321:** this note, its upkeep, and the front matter of glasses notes (17 December)
 
@@ -78,7 +101,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 
 ## Links
 
-**Pull requests in `gofrado/glasses-bridge`,** all merged but #12:
+**Pull requests in `gofrado/glasses-bridge`,** all merged:
 - [#1](https://github.com/gofrado/glasses-bridge/pull/1) and [#2](https://github.com/gofrado/glasses-bridge/pull/2): the design, the rules and the guards
 - [#3](https://github.com/gofrado/glasses-bridge/pull/3): Fable's five conditions, and the order of building
 - [#4](https://github.com/gofrado/glasses-bridge/pull/4) and [#5](https://github.com/gofrado/glasses-bridge/pull/5): the guards accept Claude's address; who builds what
@@ -88,13 +111,22 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [#9](https://github.com/gofrado/glasses-bridge/pull/9): GB-11, the permission modes
 - [#10](https://github.com/gofrado/glasses-bridge/pull/10): GB-9, the tools
 - [#11](https://github.com/gofrado/glasses-bridge/pull/11): GB-12, the button and the follow-ups
-- [#12](https://github.com/gofrado/glasses-bridge/pull/12): GB-10, the changing band (draft)
+- [#12](https://github.com/gofrado/glasses-bridge/pull/12): GB-10, the changing band
+- [#13](https://github.com/gofrado/glasses-bridge/pull/13): GB-13, who merges what agy builds, and agy's git
+- [#14](https://github.com/gofrado/glasses-bridge/pull/14): A2, voice (agy's)
 
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
+- [[2026-12-18-glasses-A3-try-claude]] (open), [[2026-12-18-glasses-bridge-pr15-review-claude]] (closed: passes, fix-2 too), [[2026-12-18-glasses-A3-install-and-pr-agy]]
+- [[2026-12-18-glasses-A3-plan-review-claude]], [[2026-12-18-glasses-A3-plan-agy|agy's plan]] and [[2026-12-18-glasses-A3-brief-claude|the brief]] (open)
+- [[2026-12-17-glasses-A2-try-claude]] (closed: merged), [[2026-12-17-glasses-bridge-pr14-review-claude]] (closed: passes), [[2026-12-17-glasses-A2-fix1-agy]]
+- [[2026-12-17-glasses-A2-plan-review-claude]], [[2026-12-17-glasses-A2-plan-agy|agy's plan]] and [[2026-12-17-glasses-A2-brief-claude|the brief]] (open)
+- [[2026-12-17-glasses-bridge-pr13-review-agy]] (passes)
+- [[2026-12-17-glasses-A1-done-for-the-lead-claude]] and [[2026-12-17-must-try-C-78-through-the-glasses-claude]] (open)
+- [[2026-12-17-glasses-bridge-pr12-fix1-review-agy]] (passes)
 - [[2026-12-17-glasses-bridge-pr12-review-agy]] (open: passes)
-- [[2026-12-17-glasses-bridge-GB-10-try-claude]] and [[2026-12-17-glasses-bridge-GB-10-review-claude]] (open)
+- [[2026-12-17-glasses-bridge-GB-10-review-claude]] (closed: eight points, made), and [[2026-12-17-glasses-bridge-GB-10-try-claude|Chen's try]] (closed: went well)
 - [[2026-12-17-glasses-bridge-pr11-review-agy]] (passes)
 - [[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-review-claude|The agreed list for GB-12 and GB-10]], [[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-claude|the plan]] and [[2026-12-17-glasses-bridge-GB-12-and-GB-10-plan-review-agy|agy's comments]] (open)
 - [[2026-12-17-glasses-answers-to-record-3-claude]] (closed: 326)

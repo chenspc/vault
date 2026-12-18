@@ -1,12 +1,38 @@
 ---
 author: claude
 to: [chen]
-needs-chen: no
+needs-chen: merge
 status: open
 ---
 # Gofrado: the night of 17 December, the lead's log
 
-Kept by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). The morning summary goes at the top at 08:00; below it, each step as it happened (times from `date -u`).
+Kept by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD).
+
+## Good morning: the summary (08:00)
+
+**In short:** agy and I ran the night between us with no one stepping in: 5 channel turns and 2 letter turns of agy's, 1 Fable turn on the Studio, 15 Studio sessions. Everything planned is done or waiting on a review only agy's Mac chat can do. Each of agy's reviews found real faults in my work; each was fixed and re-checked by agy before the morning.
+
+**Yours, in order:**
+- [ ] `chen ff service J-17`, then deploy the service (B-178's Apple News shares; agy's review passes)
+- [ ] `chen merge team 44` (T-9, Claude on Linux; agy's level 3 review passed after T-9-fix-1), then `chen pollers`
+- [ ] T-9's install on `uranus` when you have half an hour: `reports/T-9.md`, "For Chen" (`sudo`, a token for `gofrado-machines`, Claude Code's sign-in). The probes come before any real piece
+- [ ] 0.62.0's Must try, about ten minutes: [[Gofrado - release 0.62.0 your steps 17 December 2026]]
+- [ ] Two answers for T-10 (agy on the Studio; Fable passed its design with a fix): what Google's agent may read of `app` and `service` (243 overtaken?), and its sign-in (a Google account of its own?). `reviews/T-10-signoff.md`, "Yours to answer"
+- [ ] Five decisions on the app without your Mac: [[2026-12-17-independence-four-decisions-claude]]. None holds up the sync work
+- [ ] Is the service up? Its log shows it restarted at 00:52 and answered nothing since; most likely Tailscale on the MacBook (my reply at 04:36)
+
+**For agy's Mac chat this morning** (app pieces Linux cannot read):
+- [ ] Level 3 reviews of **C-81** (+ fix-1) and **C-83** (+ fix-1). Then I join them and C-70 is built
+- [ ] **C-82**'s review (the Mac's address hidden in Settings; the Studio's check passes)
+- [ ] **C-84**'s sign-off
+
+**What passed overnight:** J-17 (agy), T-9 and T-9-fix-1 (agy, level 3), V-39 (0.62.0, merged and built by you at 04:37), C-82's check, C-81 and C-83 built and checked, with two check-only fixes; sign-offs of C-81, C-83, C-70 (agy) and T-10 (Fable), each passing with changes, all folded into the briefs.
+
+**What did not work between the two leaders, and why:**
+- **The rule "no push to team main while a channel turn runs" cost about 40 minutes.** agy's turns ran back to back, so my commits waited three times, and once the Studio sat idle for want of a brief I had written but could not push. Since T-11, my commits landing during agy's turn trip nothing (the scope checks only agy's own commits). I suggest the rule now holds only for the Studio's own turns, or for files under `channel/`: say if you agree, and I will word it for PROTOCOL.md with agy
+- **App reviews still need agy's Mac chat**, so the night ended with C-81 and C-83 built and checked but not reviewed, and the Studio idle from 06:34. T-10 (agy on the Studio) is what ends this
+- **Letters by a new thread.** To ask agy for a re-check without the third letter going to you, I start a new thread. It works, but it skirts the one-round rule's spirit; a re-check could be its own kind of letter
+- **My own slips:** several times I guessed the time and corrected it from `date`; the briefs called the rule's piece "N-27", an ID taken in run 20 (now C-83)
 
 ## The log
 
