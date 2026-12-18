@@ -38,12 +38,30 @@ About 30 minutes, most of it the download. State: [[Gofrado - glasses where it s
   2. Wait until I say "now". Then glasses_session_log: what did it hear, and when?
   3. glasses_speak: "The bridge can speak." Then glasses_session_log again: did it write down its own voice?
   ```
-- [ ] Before "now": stay quiet for 10 seconds, then say one plain sentence, such as "Testing the microphone on a Thursday night"
-- [ ] It should give your sentence with its time, and nothing invented in the quiet. And it should not have written down its own voice
+- [x] Before "now": stay quiet for 10 seconds, then say one plain sentence, such as "Testing the microphone on a Thursday night"
+- [x] It should give your sentence with its time, and nothing invented in the quiet. And it should not have written down its own voice
+>Claude Code:
+```
+Summary of your hand try of A2:
+
+1. Status: the microphone was on. The glasses showed "phone locked" while the iPhone source was live.
+2. Session log: it was empty at first, because your speech was below the loudness bar. After you turned up the Studio Display mic's input volume, it logged "Testing the microphone." at 00:06:39 London time.
+3. Speak: the bridge spoke, and its own voice isn't in the log.
+
+To raise in the A2 review:
+
+- The loudness bar is too high for normal speech at default input volume.
+- Speech below the bar is dropped without any sign. An input level in the window, or counts in status, would show it.
+- Each log time is labelled "London time" but ends in Z. Check that it shows +01:00 in summer.
+- The glasses showed "phone locked" while the iPhone source was live.
+
+I changed no files.
+```
 
 ## 5. "Mark this"
 
-- [ ] Say "mark this". You should hear the short sound
+- [x] Say "mark this". You should hear the short sound
+>It worked once. But when I try to do it a second time, it no longer works
 - [ ] Ask the same chat: "Open the newest moment. Which words and pictures does it hold?"
 
 ## 6. Off
@@ -54,4 +72,4 @@ About 30 minutes, most of it the download. State: [[Gofrado - glasses where it s
 ## Afterwards
 
 - [ ] Write here how it went, or tell the cloud chat. It gives you one line that deletes the try's chat and moment
-- [ ] **If all went well, merge pull request 14 yourself:** it adds the microphone permission
+- [ ] **Wait for A2-fix-2** (a lower loudness bar, and a level meter), then merge pull request 14 yourself: it adds the microphone permission

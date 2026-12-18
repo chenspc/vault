@@ -5,7 +5,7 @@ project: glasses
 to: [agy, chen]
 needs-chen: no
 replies-to: [2026-12-17-glasses-A2-install-and-pr-agy]
-status: closed
+status: open
 ---
 # A2, voice: the cloud chat's review of pull request 14 (`agy/A2`, `e2a9657`)
 
@@ -50,3 +50,14 @@ The cloud chat looks at A2-fix-1, then Chen runs the install from the pinned lis
 - The 49 Python tests here, the 81 guard tests and the range scan (2 commits, 0 problems) pass, and the check is green. Swift rests on agy's run: 122 tests
 
 Next: Chen installs, tries it, and merges: [[2026-12-17-glasses-A2-try-claude]].
+
+## From Chen's try, for A2-fix-2 (00:12)
+
+Chen's try (steps 1 to 4) went well: it heard his sentence, with its time, and did not write down its own voice. One fault:
+
+- [ ] **6. Normal speech was below the loudness bar.** At the Studio Display microphone's default input volume nothing was heard, until Chen turned the input volume up. `VoiceActivity.baseThreshold` is 0.015 (about -36 dB). Lower it, for example to 0.005 (about -46 dB): `whisper_worker.py` already drops what has no speech in it, so a lower bar does not bring invented words
+- [ ] **7. Say when speech was too quiet.** A live level under the microphone line in the window, in dB, with the bar marked, as the band's line does. Chen then reads it at a normal voice, and the bar is set from that, as the band's levels were. `glasses_status` may say how many quiet stretches were dropped since the microphone was switched on
+
+Not faults: the glasses' "phone_locked" while the 14 Pro was plugged in and locked is right; the times end in `Z` because London is on UTC in December, and a test shows `+01:00` in July.
+
+Chen merges pull request 14 once this fix has passed.
