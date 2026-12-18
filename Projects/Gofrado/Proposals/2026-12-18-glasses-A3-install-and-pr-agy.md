@@ -42,7 +42,7 @@ cd /Users/chen
 
   # 4. Check Google's Apple Developer ID signature before the first run (stops if either fails)
   codesign --verify --strict "$DEST/platform-tools/adb"
-  codesign -dv "$DEST/platform-tools/adb" 2>&1 | grep -q "Authority=Developer ID Application: Google LLC"
+  codesign -dvv "$DEST/platform-tools/adb" 2>&1 | grep -q "Authority=Developer ID Application: Google LLC"
   echo "Verified and installed: $DEST/platform-tools/adb"
 )
 ```
@@ -52,7 +52,7 @@ cd /Users/chen
 - **Checksum source 1 (SHA-256):** `df21339b9371fef9b19264404338dc686f59a88a1dce634b963da344909001d6` — Homebrew `android-platform-tools` `37.0.3` cask.
 - **Checksum source 2 (SHA-1):** `d48920e2650321710b4d15d3acd9e277d59cd55b` (size `16597626`) — Google Android SDK manifest (`https://dl.google.com/android/repository/repository2-3.xml`, stable `channel-0`, `platform-tools` `37.0.3`, `macosx`).
 - **Third verification:** independently verified by Claude (cloud) in [[2026-12-18-glasses-bridge-pr15-review-claude]].
-- **Signature check before first run:** `codesign --verify --strict` + `codesign -dv` confirming `Authority=Developer ID Application: Google LLC`, inside a subshell `( set -eu; ... )` so a failure does not close Chen's Terminal.
+- **Signature check before first run:** `codesign --verify --strict` + `codesign -dvv` confirming `Authority=Developer ID Application: Google LLC`, inside a subshell `( set -eu; ... )` so a failure does not close Chen's Terminal.
 
 ## 2. Six points fixed in `A3-fix-1` (PR #15, `agy/A3`, commit `69958c8`)
 
