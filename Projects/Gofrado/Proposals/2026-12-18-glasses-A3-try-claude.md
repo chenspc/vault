@@ -67,26 +67,26 @@ The checkout is detached at 69958c8. I changed no file and committed nothing. Th
 
 ## 3. Set up the Pixel, once
 
-- [ ] Developer options on (tap Build number 7 times), then USB debugging on
-- [ ] Lock screen: "Don't show any notifications". Display › Lock screen: "Always show time and info" off
-- [ ] Do Not Disturb on
+- [x] Developer options on (tap Build number 7 times), then USB debugging on
+- [x] Lock screen: "Don't show any notifications". Display › Lock screen: "Always show time and info" off
+- [x] Do Not Disturb on
 
 ## 4. The Pixel in Gofrado lens
 
-- [ ] Quit any other `adb` or Android Studio. Open Gofrado lens
-- [ ] Unlock the Pixel, plug it into the Mac, and tap **Allow**, with "Always allow from this computer"
-- [ ] The window says "A Pixel is plugged in that has no name". Press **"This is the Pixel under test"**
-- [ ] The Pixel pane shows its screen, and changes within about a second when you scroll
+- [x] Quit any other `adb` or Android Studio. Open Gofrado lens
+- [x] Unlock the Pixel, plug it into the Mac, and tap **Allow**, with "Always allow from this computer"
+- [x] The window says "A Pixel is plugged in that has no name". Press **"This is the Pixel under test"**
+- [x] The Pixel pane shows its screen, and changes within about a second when you scroll
 
 ## 5. Nothing on the network, and nothing left about
 
-- [ ] In Terminal: `cd /Users/chen && lsof -nP -iTCP -iUDP | grep adb`. It should show `adb` listening only on `127.0.0.1:5037` (or `[::1]:5037`), and **no UDP line**
-- [ ] `cd /Users/chen && ls /tmp/adb.*.log`. It should say "no matches found"
-- [ ] `cd /Users/chen && ls "Library/Application Support/Gofrado lens/.android"`. It should list `adbkey` and `adbkey.pub`
+- [x] In Terminal: `cd /Users/chen && lsof -nP -iTCP -iUDP | grep adb`. It should show `adb` listening only on `127.0.0.1:5037` (or `[::1]:5037`), and **no UDP line**
+- [x] `cd /Users/chen && ls /tmp/adb.*.log`. It should say "no matches found"
+- [x] `cd /Users/chen && ls "Library/Application Support/Gofrado lens/.android"`. It should list `adbkey` and `adbkey.pub`
 
 ## 6. An agent looks
 
-- [ ] Start a **new** Claude Code chat in `/Users/chen/Code/glasses-bridge`, and paste:
+- [x] Start a **new** Claude Code chat in `/Users/chen/Code/glasses-bridge`, and paste:
   ```
   Chen's hand try of A3. Change no file. Use the glasses tools, and describe pictures in words only:
   1. glasses_status: is the Pixel connected and live?
