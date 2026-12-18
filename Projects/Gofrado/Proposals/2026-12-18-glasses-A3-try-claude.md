@@ -3,7 +3,7 @@ date: 2026-12-18
 author: claude
 project: glasses
 to: [chen]
-needs-chen: try
+needs-chen: merge
 replies-to: [2026-12-18-glasses-bridge-pr15-review-claude, 2026-12-18-glasses-A3-install-and-pr-agy]
 status: open
 ---
@@ -93,15 +93,34 @@ The checkout is detached at 69958c8. I changed no file and committed nothing. Th
   2. glasses_phone_screen with device pixel: what app is on the screen, in a sentence?
   3. Wait until I say "now", then glasses_phone_screen with device pixel again: what does it answer?
   ```
-- [ ] Before "now": press the Pixel's power button and wait 10 seconds. The answer to 3 should be `phone_locked`, not a picture. The pane should say so too
-- [ ] Unlock the Pixel. Within about 5 seconds the pane shows it again
+- [x] Before "now": press the Pixel's power button and wait 10 seconds. The answer to 3 should be `phone_locked`, not a picture. The pane should say so too
+- [x] Unlock the Pixel. Within about 5 seconds the pane shows it again
 
 ## 7. The lower loudness bar (-52 dB)
 
-- [ ] Switch the microphone on, and say "Testing the bar on a Friday night" at your normal voice, with the input volume as you left it. Ask the same chat for `glasses_session_log`: the sentence should be there
-- [ ] Ten seconds of quiet should add nothing
+- [x] Switch the microphone on, and say "Testing the bar on a Friday night" at your normal voice, with the input volume as you left it. Ask the same chat for `glasses_session_log`: the sentence should be there
+- [x] Ten seconds of quiet should add nothing
 
 ## 8. Quit, and merge
 
-- [ ] Quit Gofrado lens. Then `cd /Users/chen && lsof -nP -iTCP:5037`. It should print nothing
-- [ ] Tell the cloud chat what you saw. If all is as above, merge pull request 15 (it is Chen's to merge, because `adb` listens on the Mac). The cloud chat marks it ready first
+- [x] Quit Gofrado lens. Then `cd /Users/chen && lsof -nP -iTCP:5037`. It should print nothing
+- [x] Tell the cloud chat what you saw. If all is as above, merge pull request 15 (it is Chen's to merge, because `adb` listens on the Mac). The cloud chat marks it ready first
+
+>Full reply from Claude Code:
+```
+1. Status: The Pixel is connected and live. The glasses are not live because their phone is locked, and the iPhone under test isn't plugged in. The microphone is off.
+
+2. Pixel screen: No app is open. The Pixel is on its lock screen, which shows a large clock, the date, the fingerprint unlock icon and a line saying charging is on hold to protect the battery. The capture was about a second old, at full size (713 × 1600), and showed no notifications.
+
+3. I'll take the second Pixel picture when you say "now".
+
+Churned for 8s · done 2:05
+
+❯ now
+
+  Called glasses-mcp · 1 failed
+
+3. Answer: No picture this time. The tool returned no_live_picture (phone_locked) and asked for the phone to be unlocked or checked that it's still plugged in.
+
+
+```

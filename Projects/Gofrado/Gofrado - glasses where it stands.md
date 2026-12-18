@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 18 December 2026, 01:20==
+==Last brought up to date: 18 December 2026, 02:12==
 
 ## Where it stands
 
@@ -48,7 +48,9 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Claude (cloud)** reviewed it (01:10): not yet. `-H 127.0.0.1` would stop adb starting, and adb's own log in /tmp would name the Pixel. Both checksums hold: [[2026-12-18-glasses-bridge-pr15-review-claude]]
 - [x] **Agy** pushed A3-fix-1 (`69958c8`, 01:11): `localhost`, no `adb` log, the key in Gofrado lens's folder, a stricter sleep test, safer install lines
 - [x] **Claude (cloud)** re-checked it (01:20): passes
-- [ ] **Chen** builds, installs `adb`, tries A3 and merges pull request 15: [[2026-12-18-glasses-A3-try-claude]]
+- [x] **Chen** built it, installed `adb` (both checksums and Google's signature checked) and tried A3 (02:05): the Pixel is live in the pane and to an agent; `adb` is on loopback only, with no UDP, no log in /tmp, its key in Gofrado lens's folder; a locked Pixel answers `phone_locked`; the -52 dB bar hears his normal voice; nothing is left on 5037 after quitting: [[2026-12-18-glasses-A3-try-claude]]
+- [ ] **Agy** pushes A3-fix-2: `codesign -dvv` in README's install lines (the `-dv` line stopped the block silently)
+- [ ] **Claude (cloud)** checks it and marks pull request 15 ready. **Chen** merges it
 
 ## Open for Chen
 
