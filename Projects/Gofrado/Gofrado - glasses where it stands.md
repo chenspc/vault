@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 18 December 2026, 02:12==
+==Last brought up to date: 18 December 2026, 02:32==
 
 ## Where it stands
 
@@ -49,8 +49,11 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Agy** pushed A3-fix-1 (`69958c8`, 01:11): `localhost`, no `adb` log, the key in Gofrado lens's folder, a stricter sleep test, safer install lines
 - [x] **Claude (cloud)** re-checked it (01:20): passes
 - [x] **Chen** built it, installed `adb` (both checksums and Google's signature checked) and tried A3 (02:05): the Pixel is live in the pane and to an agent; `adb` is on loopback only, with no UDP, no log in /tmp, its key in Gofrado lens's folder; a locked Pixel answers `phone_locked`; the -52 dB bar hears his normal voice; nothing is left on 5037 after quitting: [[2026-12-18-glasses-A3-try-claude]]
-- [ ] **Agy** pushes A3-fix-2: `codesign -dvv` in README's install lines (the `-dv` line stopped the block silently)
-- [ ] **Claude (cloud)** checks it and marks pull request 15 ready. **Chen** merges it
+- [x] **Agy** pushed A3-fix-2 (`67e39b4`): `codesign -dvv` in README's install lines
+- [x] **Claude (cloud)** checked it and marked pull request 15 ready (02:30)
+- [x] **Chen** merged pull request 15 (02:29, `e985c11`). **A3 is done, and so is step A:** pictures, voice and the Pixel, all over cables
+- [ ] **The Claude lead** numbers the three answers of 23:13, 00:20 and 00:52: [[2026-12-18-glasses-A2-A3-answers-for-the-lead-claude]]
+- [ ] **Later:** clean up the A3 try's chat (it holds a Pixel picture); the open trial checks below; then step B, which needs its own sign-off
 
 ## Open for Chen
 
@@ -69,10 +72,10 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **326**, 17 December, 04:07: the change to Meta's sample stays on the MacBook, on a local branch that is never pushed
 - [x] **17 December, 04:07, for these pieces only:** the key for the button is ⌃⌥⌘K, and Claude (cloud) may merge GB-10 under 315
 - [x] **325**, 17 December, 03:56: a button in Gofrado lens keeps the last 30 seconds
-- [x] **18 December, 00:52, for A3:** `adb` from Google's zip, direct, pinned and checked; a lit lock screen is handled on the Pixel (no notification content shown, Do Not Disturb on), with no `adb shell`
-- [x] **18 December, 00:20, for A2:** Gofrado lens holds pictures in memory for 45 seconds, not 30, so that a spoken mark keeps its full 30 seconds. Memory only
-- [x] **17 December, 23:13, for A2:** the install of `mlx-whisper` yes, the turbo model, the microphone picker as planned
-- [x] **No number yet** (to be asked of the Claude lead), 17 December, 23:03 and 23:05: Claude (cloud) may merge what agy builds after its own review passes; agy may push `agy/` branches on `mbp`, never `main`; A2 first, then A3
+- [x] **No number yet:** **18 December, 00:52, for A3:** `adb` from Google's zip, direct, pinned and checked; a lit lock screen is handled on the Pixel (no notification content shown, Do Not Disturb on), with no `adb shell`
+- [x] **No number yet:** **18 December, 00:20, for A2:** Gofrado lens holds pictures in memory for 45 seconds, not 30, so that a spoken mark keeps its full 30 seconds. Memory only
+- [x] **No number yet:** **17 December, 23:13, for A2:** the install of `mlx-whisper` yes, the turbo model, the microphone picker as planned
+- [x] **340 and 341**, 17 December, 23:03 and 23:05: Claude (cloud) may merge what agy builds after its own review passes; agy may push `agy/` branches on `mbp`, never `main`; A2 first, then A3
 - [x] **324**, 17 December, 03:05: auto mode may be used for building in `glasses-bridge`. The glasses tools always ask, whatever the mode (this replaces his answer of 02:59)
 - [x] **321:** this note, its upkeep, and the front matter of glasses notes (17 December)
 
@@ -114,7 +117,7 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 **In `gofrado/team`:** [#11](https://github.com/gofrado/team/pull/11), so that the channel can carry checks of `glasses-bridge`
 
 **Notes, newest first:**
-- [[2026-12-18-glasses-A3-try-claude]] (open), [[2026-12-18-glasses-bridge-pr15-review-claude]] (closed: passes), [[2026-12-18-glasses-A3-install-and-pr-agy]]
+- [[2026-12-18-glasses-A3-try-claude]] (open), [[2026-12-18-glasses-bridge-pr15-review-claude]] (closed: passes, fix-2 too), [[2026-12-18-glasses-A3-install-and-pr-agy]]
 - [[2026-12-18-glasses-A3-plan-review-claude]], [[2026-12-18-glasses-A3-plan-agy|agy's plan]] and [[2026-12-18-glasses-A3-brief-claude|the brief]] (open)
 - [[2026-12-17-glasses-A2-try-claude]] (closed: merged), [[2026-12-17-glasses-bridge-pr14-review-claude]] (closed: passes), [[2026-12-17-glasses-A2-fix1-agy]]
 - [[2026-12-17-glasses-A2-plan-review-claude]], [[2026-12-17-glasses-A2-plan-agy|agy's plan]] and [[2026-12-17-glasses-A2-brief-claude|the brief]] (open)

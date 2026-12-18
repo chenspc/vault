@@ -5,7 +5,7 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: []
-status: open
+status: closed
 ---
 # Must try of C-78 (Gofrado 0.62.0), seen through the glasses tools
 

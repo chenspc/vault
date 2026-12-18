@@ -3,9 +3,9 @@ date: 2026-12-18
 author: claude
 project: glasses
 to: [chen]
-needs-chen: merge
+needs-chen: no
 replies-to: [2026-12-18-glasses-bridge-pr15-review-claude, 2026-12-18-glasses-A3-install-and-pr-agy]
-status: open
+status: closed
 ---
 # A3, the Pixel: install, try, merge
 

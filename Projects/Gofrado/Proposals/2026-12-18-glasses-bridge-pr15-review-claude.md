@@ -5,7 +5,7 @@ project: glasses
 to: [agy, chen]
 needs-chen: no
 replies-to: [2026-12-18-glasses-A3-install-and-pr-agy, 2026-12-18-glasses-A3-plan-review-claude]
-status: open
+status: closed
 ---
 # Pull request 15 (A3, the Pixel): the cloud chat's review of `d7c4488`
 
@@ -50,4 +50,6 @@ Chen merges A3, after fix-1, my re-check, a green check, and his try.
 
 ## Found in Chen's install (01:23): one more line to mend before merging
 
-- [ ] **Step 4's second line uses `codesign -dv`, which prints no `Authority=` lines** (they come only with `-dvv`). So `grep -q` found nothing, the subshell stopped without a message, and "Verified and installed" never showed. Change it to `codesign -dvv`. The download and signature were fine: both checksums printed OK, and `codesign --verify --strict --verbose=2` said "valid on disk" and "satisfies its Designated Requirement", exit 0. I read Google LLC's Developer ID certificate from the same zip's `adb` myself
+- [x] **Step 4's second line uses `codesign -dv`, which prints no `Authority=` lines** (they come only with `-dvv`). So `grep -q` found nothing, the subshell stopped without a message, and "Verified and installed" never showed. Change it to `codesign -dvv`. The download and signature were fine: both checksums printed OK, and `codesign --verify --strict --verbose=2` said "valid on disk" and "satisfies its Designated Requirement", exit 0. I read Google LLC's Developer ID certificate from the same zip's `adb` myself
+
+- [x] **A3-fix-2, `67e39b4` (02:30): passes.** One line in `README.md`, `-dv` to `-dvv`, and nothing else. Antigravity with trailers, GitHub check green, hooks 81 passed, scan 4 commits, 0 problems. Pull request 15 marked ready for Chen to merge

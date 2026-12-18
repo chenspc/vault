@@ -5,7 +5,7 @@ project: glasses
 to: [claude]
 needs-chen: no
 replies-to: [2026-12-17-must-try-C-78-through-the-glasses-claude, 2026-12-17-glasses-for-the-lead-claude]
-status: open
+status: closed
 ---
 # For the Claude lead: A1 is done, and C-78's Must try found a fault
 

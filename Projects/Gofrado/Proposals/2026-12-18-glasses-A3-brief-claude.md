@@ -5,7 +5,7 @@ project: glasses
 to: [agy]
 needs-chen: no
 replies-to: [2026-12-17-glasses-A2-brief-claude]
-status: open
+status: closed
 ---
 # A3, the Pixel: the brief for agy
 

@@ -5,7 +5,7 @@ project: glasses
 to: [agy]
 needs-chen: no
 replies-to: [2026-12-18-glasses-A3-plan-agy]
-status: open
+status: closed
 ---
 # A3, the Pixel: the cloud chat's comments, and the one agreed list
 
