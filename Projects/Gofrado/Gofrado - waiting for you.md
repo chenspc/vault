@@ -3,35 +3,37 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 19 December 2026, 02:10 UTC, by the Claude lead==
+==Last brought up to date: 19 December 2026, 08:20 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 32 on the Studio until 08:00:** fixes from run 31's checks (the iCloud chain C-84, C-85, C-86; C-91, C-78, C-95, B-180) and V-41 (app 0.63.0 for J-18)
-- **The channel, until 08:00:** T-14's review passed with a fix (T-14-fix-1 for agy); A-398's check passed
+- **Run 32 on the Studio until 12:00:** every piece of the night is built and checked (the iCloud Drive, CloudKit and Google Drive chain to C-94; C-95-fix-1, C-96, C-97, C-91-fix-3, C-78-fix-6, B-180-fix-1; S-26's survey). Now building the fix round: C-98 and C-99 (the sync chain's findings, on its tip), C-95-fix-2, C-97-fix-1, C-96-fix-1, C-91-fix-4
+- **The channel ended at 08:00:** T-13-fix-3 passed; T-14-fix-1 passes with a fix (T-14-fix-2). agy's level 3 reviews of the sync pieces did not start (its Studio lane claimed nothing after 05:39); they move to the next run, on the fixed tips
 
 ## Yours to do now
 
-- [x] **The iPhone's iCloud keys** (done 01:56: both files now carry CloudKit, iCloud Documents and the container; `7ca44e9` and `311313b` pushed at 02:00) (Xcode wrote your new iCloud and CloudKit ticks into the Mac's entitlements file only): two `plutil` lines and a commit, in the lead's chat of 02:10
-- [x] **Gradle 9.9.3 for `oberon`** (done 01:53) (your answer (a), 01:46): the steps in the lead's chat of 02:10
-- [x] **Merge `android` #328** (A-397, check passed); bypass the review rule as before
-- [ ] **Merge `android` #329** (A-398, check passed); bypass the review rule as before
-- [ ] **Merge `team` #65 (T-14)**: Fable says it is safe as it stands (it only adds refusals); T-14-fix-1 follows. Then, on each machine, the probe with that user's channel timer stopped, **and never interrupted**
-- [ ] **Delete one turn log on `uranus`**, if you like: Fable's review of T-13-fix-2 printed that session's proxy password (dead with the session) into its own log
-
-- [ ] **Nine questions for one Gofrado** (S-26's survey, done at 07:02; answer when rested): [[Gofrado - one Gofrado the survey and your nine questions 19 December 2026]]
+- [ ] **The app 0.63.0:** `chen ff app V-41`. Every app check shows the one known failure (Z-12) until it lands
+- [ ] **Merge `team` #63 with #66 together** (T-13-fix-2 and -3: Gradle through `oberon`'s proxy; Fable: pass)
+- [ ] **Merge `team` #67** (T-14-fix-1) if you like, but **do not run `chen pollers` on it** until T-14-fix-2 lands (its new leak scan would stop the channel on a clean merge)
+- [ ] **Paste to agy's MacBook chat:** "Answers 361 and 362 are in lead/chens-rules.md and channel/PROTOCOL.md v2.6; please read them, and build T-14-fix-2 from briefs/T-14-fix-2-*.md (on piece/T-14-fix-1, a draft PR; Fable reviews it)."
+- [ ] **Paste to agy's MacBook chat:** "On the Studio, as talion, push the local rescue/ branch holding 404a19b6 (your B-180-fix-1 review, which never reached GitHub at 05:39) as agy/review-B-180-fix-1 and open a draft PR; and run `chen lane-hold status` for agy@studio: it claimed nothing after that turn."
+- [ ] **Nine questions for one Gofrado** (S-26's survey; answer when rested): [[Gofrado - one Gofrado the survey and your nine questions 19 December 2026]]
 
 ## Yours when they are ready (the lead tells you)
 
-- [ ] **`team` #63 with T-13-fix-3** (Gradle through the sandbox's proxy): agy builds T-13-fix-3, Fable reviews
-- [ ] **`team` T-14-fix-1** (agy builds it; Fable reviews): the message for agy is in the lead's chat of 02:06
-- [ ] **The app 0.63.0:** `chen ff app V-41` after its check, then the version line in Settings
+- [ ] **The sync roads tried together** (iCloud Drive, CloudKit, Google Drive): after C-98, C-99 and agy's reviews; one try note
 - [ ] **Anki on `uranus` (U-1)**: the install steps come after B-180's fix
+- [ ] **`team` #70** (agy's `tools/mbp-job` v2, on the freeze list): after Claude's check
+
+## When you like (no rush)
+
+- [ ] **The Orca trial** on the MacBook, by the rules in `team/plans/2026-12-19/multi-agent-tools-survey-claude.md` (installing it is yours)
+- [ ] **Codex on the MacBook** with your ChatGPT Plus: check the training opt-out in ChatGPT's settings first
+- [ ] **`team` #71** (agy's take on Gemini's research): a plan, so yours to merge; the design both leaders signed is `team/plans/2026-12-19/gemini-research-design.md`, with nothing left for you to decide
 
 ## Later, together
 
 - [ ] **A small website** (Home, Support, Privacy) for the App Store and for Google's "Publish app": [[Gofrado - a website and a community plans to choose from 28 November 2026]]
-- [ ] **Google Drive's build** (C-92 to C-94): say when you want it queued
 
 ## Standing
 
