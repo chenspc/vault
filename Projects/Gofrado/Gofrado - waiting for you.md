@@ -13,8 +13,9 @@
 
 ## Yours to do now
 
+- [ ] **B-180 (Anki on `uranus`) passes agy's merge review:** `chen ff service B-180-fix-3`. U-1's install note follows from the lead
 - [ ] **Answer the four Android questions** in [[Gofrado - Android to one Gofrado, your questions 19 December 2026]]
-- [ ] **Merge team #77** (T-13-rejoin: the Gradle helper, T-13-fix-2 and fix-3, never reached `main`; their PRs were stacked), then `chen update` and `chen pollers`: Claude's Android lane needs it (answer 396). The lead then runs the trial again
+- [x] **Merge team #77** (merged 21:01). - [ ] Then `chen update` and `chen pollers`, so Claude's Android lane has the Gradle helper; the lead then runs the trial again
 - [x] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
 - [x] **Answer questions 16 to 20** at the end of the same note (recorded as 390 to 394)
 - [x] If not yet done after #76: `chen update`, then `chen pollers`
