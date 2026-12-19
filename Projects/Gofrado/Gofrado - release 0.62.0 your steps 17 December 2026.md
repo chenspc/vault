@@ -41,11 +41,11 @@ On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-ou
 **Shares (C-78)**
 - [x] Share a paragraph from Safari with "Read a passage": Capture's Source shows the page's title and, under it, the site's name (its host, without "www.")
 >I went into Source, and toggled Title from the link on, the site name is without "www." which was in the link. 
->BTW
-- [ ] The same from a page whose address has a space or an accent in it: the site's name under the title, and the passage opens with its whole link kept
+>BTW, I think the detection should be automatic without needing me to toggle first. 
+- [x] The same from a page whose address has a space or an accent in it: the site's name under the title, and the passage opens with its whole link kept
 
 **Etymology (C-79)**
-- [ ] On a card's back with an etymology, the words are black on the purple and easy to read; the same on the third side
+- [x] On a card's back with an etymology, the words are black on the purple and easy to read; the same on the third side
 
 **Left from 0.61.0**
 - [ ] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
