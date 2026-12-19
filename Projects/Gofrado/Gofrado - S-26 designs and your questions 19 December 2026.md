@@ -92,3 +92,35 @@ Your answer: As suggested.
 - When Anki on uranus does not answer: one line; nothing of Anki is kept on the phone
 - Export everything carries the page photos (if question 10 is yes)
 - A "never" you gave Claude on this iPhone in the Mac's mode carries over to the one Settings
+
+## Five more questions, from the two new designs (19 December 2026, evening)
+
+From your answers 378 and 382: `team/plans/2026-12-19/s26-designs/O-7-obsidian-thoughts.md` and `O-8-exact-figures.md`, each checked against the code and revised. In short: a thought you file is written once as a Markdown note into `notes/` in Gofrado's Dropbox app folder, sorted by Claude on the phone into folders that follow your Bear places (Inbox, Day, Tomorrow, Projects, Compare words, Deck ideas, and any folder you make); Gofrado never edits, moves or deletes a note, so they are yours in Obsidian. And Anki's exact stability and recall are worked out by Gofrado itself, from each card's review history, with no add-on, checked against Anki's own bands.
+
+### 16. Bear and the notes
+(a) both for now: every thought becomes a note, and your Mac still files it in Bear (your planning and `/compare-words inbox` stay fed); (b) the notes replace Bear for the phone's thoughts. Suggestion: **(a) for a week or two, then decide**
+
+Your answer:
+
+### 17. Earlier thoughts
+(a) only new thoughts become notes; (b) once, every thought already in the space goes to `Inbox`. Suggestion: **(a)** ("Share as Markdown" hands over the old)
+
+Your answer:
+
+### 18. "Claude decides" with your Mac in reach
+(a) the phone's Claude, at once, among your own folders too (about $0.0001 a thought; at most 30 a day, then the inbox); (b) your Mac's Claude, as today, asking when unsure. Suggestion: **(a)**, one sorting system; a chip still chooses by hand
+
+Your answer:
+
+### 19. How Anki's worked-out figures are shown
+Each is checked to sit in Anki's own band, but within a band it can be off (9 days could show where Anki holds 15). (a) Plain numbers, with one line under the map saying so; (b) each marked "≈". Suggestion: **(a)**
+
+Your answer:
+
+### 20. The terrain when neither your Mac nor uranus answers
+That would need a copy with card words in Gofrado's Dropbox folder. Suggestion: **no**: with either computer on, you get the figures, and nothing of your cards goes to Dropbox
+
+Your answer:
+
+### Once, before the notes are built
+- [ ] In Finder: Dropbox → Apps: is Gofrado's folder named "Gofrado"? (The code can't see its real name.)
