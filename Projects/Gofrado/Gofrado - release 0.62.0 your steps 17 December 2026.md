@@ -49,7 +49,7 @@ On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-ou
 
 **Left from 0.61.0**
 - [x] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
-There are still problem with words like `paddy`, I think it should be three consecutive but consistent entries. At the moment, the entries from the second would be formatted differently. See my example in the vault (Attachements/paddy.png)
+>There are still problem with words like `paddy`, I think it should be three consecutive but consistent entries. At the moment, the entries from the second would be formatted differently. See my example in the vault (Attachements/paddy.png)
 
 ## Try later
 
