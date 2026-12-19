@@ -8,7 +8,7 @@ status: open
 
 Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below. A glasses chat that starts again or is compacted reads this first. If it is behind, `gofrado/glasses-bridge` `main` is right.
 
-==Last brought up to date: 18 December 2026, 03:12==
+==Last brought up to date: 19 December 2026, 13:10==
 
 ## Where it stands
 
@@ -55,6 +55,8 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [ ] **The Claude lead** numbers the three answers of 23:13, 00:20 and 00:52: [[2026-12-18-glasses-A2-A3-answers-for-the-lead-claude]]
 - [x] **Chen** cleaned up (03:11): the last three try moments and the two Claude Code chats that still held glasses pictures are deleted, after a read-only list and a test on made-up files. Antigravity's picture files of the last three days hold no glasses picture (agy's design sheets and a plan picture, left alone)
 - [ ] **Later:** the open trial checks below; using step A for a sitting or two; then step B only if Chen wants it, with its own sign-off
+- [x] **Research** (18 December): "Smart glasses for Gofrado development". Read text from a full still, cropped, never from the stream, and never film screens. Photos from the capture button can be 3024 × 4032 or, sometimes, about 2706 × 3608 (likely straightening)
+- [ ] **A4, the button still** (Chen, 19 December, 13:03: "let's build it"): the capture button makes the sample take its own full still, crop it and read it on the phone, with no import. A prototype on a local branch `glasses-still` of Meta's sample. Claude Code plans, Claude (cloud) reads the plan, Claude Code builds, agy reviews, Chen tries: [[2026-12-19-glasses-A4-button-still-brief-claude]]
 
 ## Open for Chen
 
