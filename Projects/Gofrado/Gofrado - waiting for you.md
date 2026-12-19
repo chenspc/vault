@@ -13,6 +13,7 @@
 
 ## Yours to do now
 
+- [ ] **Answer the four Android questions** in [[Gofrado - Android to one Gofrado, your questions 19 December 2026]]
 - [ ] **Merge team #77** (T-13-rejoin: the Gradle helper, T-13-fix-2 and fix-3, never reached `main`; their PRs were stacked), then `chen update` and `chen pollers`: Claude's Android lane needs it (answer 396). The lead then runs the trial again
 - [x] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
 - [x] **Answer questions 16 to 20** at the end of the same note (recorded as 390 to 394)
