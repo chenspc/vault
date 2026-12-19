@@ -59,7 +59,8 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [ ] **A4, the button still** (Chen, 19 December, 13:03: "let's build it"): the capture button makes the sample take its own full still, crop it and read it on the phone, with no import. A prototype on a local branch `glasses-still` of Meta's sample. Claude Code plans, Claude (cloud) reads the plan, Claude Code builds, agy reviews, Chen tries: [[2026-12-19-glasses-A4-button-still-brief-claude]]
 - [x] **Claude Code** answered the brief's questions from Meta's docs and planned A4 (13:08): [[2026-12-19-glasses-A4-plan-claude]]. **Claude (cloud)**'s comments: show only the app's own photo, no language correction, honest names, and log which path worked: [[2026-12-19-glasses-A4-plan-review-claude]]
 - [x] **Chen** linked `MWDATInputs` in Xcode (13:30). **Claude Code** built A4 on the local branch `glasses-still` (`5d054e3`, 13:55): 14 tests pass on the simulator with the mock glasses; Vision offers only `en-US` for accurate reading: [[2026-12-19-glasses-A4-build-claude]]
-- [ ] **Agy** reviews `5d054e3`. Then Chen tries it on the 14 Pro with a real book
+- [x] **Agy** reviewed `5d054e3` (14:13): passes, with small notes for after the try: [[2026-12-19-glasses-A4-review-agy]]
+- [ ] **Chen** tries it on the 14 Pro with a real book: the try in [[2026-12-19-glasses-A4-build-claude]]
 
 ## Open for Chen
 
