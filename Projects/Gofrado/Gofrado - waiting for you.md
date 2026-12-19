@@ -15,6 +15,7 @@
 
 - [x] **B-180 (Anki on `uranus`) passes agy's merge review:** `chen ff service B-180-fix-3` (done 21:34). U-1's install note is with agy for review (`team/plans/2026-12-19/u1-anki-on-uranus-install-note-claude.md`); it comes to you once it passes
 - [x] **Answer the four Android questions** in [[Gofrado - Android to one Gofrado, your questions 19 December 2026]] (answered 21:37: 398–401)
+- [ ] **Seed Gradle 9.9.3 into `oberon`'s Gradle home on `uranus`** so Claude's Android lane can build (A-398-check-claude paused at 21:37: the zip's download is redirected to a host the sandbox doesn't allow). The lead's chat has the commands
 - [ ] **Paste agy's MacBook chat the wave 0 message** (from the lead's chat, 21:35): A-401 (AF-06) and A-400
 - [ ] **When convenient: the Android sign-in client for Google Drive** in your Google Cloud project (answer 398); the lead will write the steps
 - [ ] **When convenient: the text-camera try on your Pixel** (answer 399): one test build, ML Kit against Tesseract
