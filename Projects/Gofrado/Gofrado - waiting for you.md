@@ -7,15 +7,15 @@
 
 ## Where the run stands
 
-- **Run 32 on the Studio, until 22:00:** the fix round from this afternoon's checks is building: C-103-fix-1 then C-107 (the space opened in both modes, answer 374; a try-out kind), C-104-fix-2, C-101-fix-3 (a removed article came back at the next sync), C-96-fix-3, C-105-fix-1 and C-106-fix-1 (the two sync roads), then O-7-b and O-11-b. agy re-reviews both sync roads once C-106-fix-1 is checked
+- **Run 32 on the Studio, until 08:00 on 20 December (your word at 21:34):** the fix round from this afternoon's checks is building: C-103-fix-1 then C-107 (the space opened in both modes, answer 374; a try-out kind), C-104-fix-2, C-101-fix-3 (a removed article came back at the next sync), C-96-fix-3, C-105-fix-1 and C-106-fix-1 (the two sync roads), then O-7-b and O-11-b. agy re-reviews both sync roads once C-106-fix-1 is checked
 - **S-26 moves 6 to 13 designed** (your 18:04 word): six designs, checked and revised, with agy for one level 3 sign-off: `team/plans/2026-12-19/s26-designs/`
 - **Done today:** #76 (T-14-fix-4) merged; the Command Centre counts a line done once its report or check is on main, and shows the MacBook's jobs; the Orca trial set up
 
 ## Yours to do now
 
-- [ ] **B-180 (Anki on `uranus`) passes agy's merge review:** `chen ff service B-180-fix-3`. U-1's install note follows from the lead
+- [x] **B-180 (Anki on `uranus`) passes agy's merge review:** `chen ff service B-180-fix-3` (done 21:34). U-1's install note is with agy for review (`team/plans/2026-12-19/u1-anki-on-uranus-install-note-claude.md`); it comes to you once it passes
 - [ ] **Answer the four Android questions** in [[Gofrado - Android to one Gofrado, your questions 19 December 2026]]
-- [x] **Merge team #77** (merged 21:01). - [ ] Then `chen update` and `chen pollers`, so Claude's Android lane has the Gradle helper; the lead then runs the trial again
+- [x] **Merge team #77** (merged 21:01). - [x] Then `chen update` and `chen pollers` (done 21:34); the Android lane's second trial, A-398-check-claude, is running again
 - [x] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
 - [x] **Answer questions 16 to 20** at the end of the same note (recorded as 390 to 394)
 - [x] If not yet done after #76: `chen update`, then `chen pollers`
