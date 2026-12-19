@@ -66,5 +66,5 @@ Your answer: yes
 
 ## What happens next
 
-- [ ] The lead queues the five small moves (Capture's captured words, Library's shelves and lists, the page grid, Review's try-out and Home's due card, the Words pane) without waiting
-- [ ] Your answers become numbered answers in `lead/chens-rules.md`; the moves that depend on them are briefed in the order of the paper's section 7
+- [x] The lead queues the five small moves: C-100 (Capture's captured words), C-101 (Library's shelves and lists), C-102 (the page grid), C-103 (Review's try-out and Home's due card), C-104 (the Words pane); building from 12:05 on 19 December
+- [x] Your answers are answers 363 to 371 in `lead/chens-rules.md`; the moves that depend on them come next, in the order of the paper's section 7

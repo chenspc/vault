@@ -16,8 +16,8 @@
 - [ ] **Merge `team` #63 with #66 together** (T-13-fix-2 and -3: Gradle through `oberon`'s proxy; Fable: pass)
 - [ ] **Merge `team` #67** (T-14-fix-1) if you like, but **do not run `chen pollers` on it** until T-14-fix-2 lands (its new leak scan would stop the channel on a clean merge)
 - [ ] **Paste to agy's MacBook chat:** "Answers 361 and 362 are in lead/chens-rules.md and channel/PROTOCOL.md v2.6; please read them, and build T-14-fix-2 from briefs/T-14-fix-2-*.md (on piece/T-14-fix-1, a draft PR; Fable reviews it)."
-- [ ] **Paste to agy's MacBook chat:** "On the Studio, as talion, push the local rescue/ branch holding 404a19b6 (your B-180-fix-1 review, which never reached GitHub at 05:39) as agy/review-B-180-fix-1 and open a draft PR; and run `chen lane-hold status` for agy@studio: it claimed nothing after that turn."
-- [ ] **Nine questions for one Gofrado** (S-26's survey; answer when rested): [[Gofrado - one Gofrado the survey and your nine questions 19 December 2026]]
+- [ ] **Paste to agy's MacBook chat:** "On the Studio, as talion, push the local rescue/ branch holding 404a19b6 (your B-180-fix-1 review, which never reached GitHub at 05:39) as agy/review-B-180-fix-1 and open a draft PR; "
+  Then, in your own terminal: `chen pollers status` (changes nothing), to see why agy@studio claimed nothing after that turn.
 
 ## Yours when they are ready (the lead tells you)
 
