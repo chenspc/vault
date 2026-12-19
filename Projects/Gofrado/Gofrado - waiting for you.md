@@ -14,7 +14,7 @@
 ## Yours to do now
 
 - [x] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
-- [ ] **Answer questions 16 to 20** at the end of the same note (the Obsidian notes and Anki's exact figures), and check the Dropbox app folder's name once
+- [x] **Answer questions 16 to 20** at the end of the same note (recorded as 390 to 394)
 - [x] If not yet done after #76: `chen update`, then `chen pollers`
 - [x] Install the Command Centre's new version: `cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh`
 
