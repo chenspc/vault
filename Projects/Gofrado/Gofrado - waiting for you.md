@@ -13,7 +13,7 @@
 
 ## Yours to do now
 
-- [ ] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
+- [x] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
 - [x] If not yet done after #76: `chen update`, then `chen pollers`
 - [x] Install the Command Centre's new version: `cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh`
 

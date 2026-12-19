@@ -8,6 +8,9 @@
 
 ## Your questions
 
+> [!NOTE] Claude
+> Answered at 18:41 and recorded as answers 375 to 389. Two lead to new designs, drafted now and checked against the code like the rest: question 4 (thoughts filed by Claude on the phone into an Obsidian folder in Dropbox, with a sorting system) and question 8 (exact stability and recall without the add-on).
+
 ### 1. The phone's day sent straight to the Mac, for now
 Until the Mac can read the space (a later piece), may the phone send the day's reading and your ticks straight to the Mac when it is back? This bends answer 364 for a while; Bear keeps the day's plan's text (366) until the phone can plan. Suggestion: **yes, as a bridge**
 
@@ -46,42 +49,42 @@ Your answer: yes
 ### 8. The Language Bridge add-on on uranus
 Without it, the terrain from uranus lacks exact stability and recall figures (same colours). Install it there too? Suggestion: **no**
 
-Your answer: yes
+Your answer: No, but can this be built into the app with Dropbox synchronisation?
 
 ### 9. Your streaks while the phone is in "On my Mac"
 (a) the phone uses the space's streaks in both modes once the Mac's are read in (Mac and phone ticks don't meet until the Mac reads the space); (b) in "On my Mac" the phone keeps showing the Mac's streaks, as today, until then. Suggestion: **(b)**, nothing split
 
-Your answer:
+Your answer: (b)
 
 ### 10. Photos of kept pages to your other devices
 Today they stay on the phone. A separate switch, "Send page photos to your other devices", off until you turn it on; about 1 MB each. Suggestion: **yes, a separate switch, off**
 
-Your answer:
+Your answer:  yes
 
 ### 11. Which book PDFs the Mac copies to Gofrado's Dropbox folder
 They count against your Dropbox space twice. Suggestion: **every book with a PDF linked, under 200 MB each** (online-only files are never opened)
 
-Your answer:
+Your answer: As suggested. 
 
 ### 12. Home with the Mac off all morning
 No plan written that day: (a) no timetable, only the cards, the day's ending and the bell; (b) yesterday's blocks as today's, to tick. Suggestion: **(a)** for now
 
-Your answer:
+Your answer: As suggested.
 
 ### 13. "Remind me to end the day"
 A notice on the phone, off by default, set on one device, skipped on days already ended; at 21:30 when on. It comes with the last move. Suggestion: **yes**
 
-Your answer:
+Your answer: As suggested.
 
 ### 14. When a new day starts
 One "A new day starts at" for the space (06:00), with "The cards' day begins at" (18:00 unless set) under it. Suggestion: **yes**
 
-Your answer:
+Your answer: As suggested.
 
 ### 15. "On this iPhone" in plain sentences
 Answer 371 retires the name. May sentences still say "Saved on this iPhone", or a toggle read "Leave Gofrado's space closed next time"? No title, header or folder uses it. Suggestion: **yes**
 
-Your answer:
+Your answer: As suggested.
 
 ## Decided by the lead (tell me if not)
 - With no word list on the phone yet: words are split, nothing marked, and one line says why
