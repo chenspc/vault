@@ -39,14 +39,17 @@ cd ~/Code/Duo && git push origin --delete piece/C-69 piece/C-69-fix-1 piece/C-71
 On the iPhone, with Gofrado opened from the Home screen. "On this iPhone (try-out)" unless a line says otherwise. Made-up words are fine.
 
 **Shares (C-78)**
-- [ ] Share a paragraph from Safari with "Read a passage": Capture's Source shows the page's title and, under it, the site's name (its host, without "www.")
-- [ ] The same from a page whose address has a space or an accent in it: the site's name under the title, and the passage opens with its whole link kept
+- [x] Share a paragraph from Safari with "Read a passage": Capture's Source shows the page's title and, under it, the site's name (its host, without "www.")
+>I went into Source, and toggled Title from the link on, the site name is without "www." which was in the link. 
+>BTW, I think the detection should be automatic without needing me to toggle first. 
+- [x] The same from a page whose address has a space or an accent in it: the site's name under the title, and the passage opens with its whole link kept
 
 **Etymology (C-79)**
-- [ ] On a card's back with an etymology, the words are black on the purple and easy to read; the same on the third side
+- [x] On a card's back with an etymology, the words are black on the purple and easy to read; the same on the third side
 
 **Left from 0.61.0**
-- [ ] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
+- [x] A word with two Oxford entries (`bear`, say): the word once with its IPA, and no stray number
+>There are still problem with words like `paddy`, I think it should be three consecutive but consistent entries. At the moment, the entries from the second would be formatted differently. See my example in the vault (Attachements/paddy.png)
 
 ## Try later
 

@@ -138,6 +138,7 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 - [[Gofrado - any Anki deck drawn as Anki draws it paper S-21 26 November 2026|Gofrado: any Anki deck, drawn as Anki draws it (paper S-21, 26 November 2026)]]
 - [[Gofrado - one look for both modes what it would take 5 December 2026|Gofrado: one look for both modes, what it would take (5 December 2026)]]: why "On this iPhone" looks plainer than "On my Mac", the tabs side by side, three ways to one look and their sizes (questions 179 to 181)
 - [[Gofrado - an entry in a file the export read back and the Dropbox folder a design 7 December 2026|Gofrado: an entry in a file, the export read back, and the Dropbox folder, a design (7 December 2026)]]: how one record lies in a file, what "Export everything" becomes, the Dropbox folder's layout, room for locking. Its questions are 227 to 231
+- [[Gofrado - one Gofrado the survey and your nine questions 19 December 2026|Gofrado: one Gofrado, the survey and your nine questions (19 December 2026)]]
 
 ## Cards, Anki and review
 

@@ -19,4 +19,4 @@ cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && g
 
 ## Must try (two minutes, "On my Mac" on the iPhone)
 
-- [ ] In Apple News, select a passage, Share, "Read a passage": it arrives as text, with the article's title and paper as its source, and the link without `?highlight=`
+- [x] In Apple News, select a passage, Share, "Read a passage": it arrives as text, with the article's title and paper as its source, and the link without `?highlight=`
