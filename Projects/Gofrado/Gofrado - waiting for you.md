@@ -3,17 +3,19 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 19 December 2026, 14:02 UTC, by the Claude lead==
+==Last brought up to date: 19 December 2026, 18:30 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 32 on the Studio, until 18:00:** the one UI's first moves are building since 12:05: C-100 (Capture's captured words), C-101 (Library's shelves and lists), C-102 (the page grid); C-103 (Review's try-out and Home's due card), C-104 (the Words pane) and B-180-fix-2 (Anki's answers, from agy's review) follow. C-91-fix-4's check is running again after the outage
-- **The channel's day run, until 23:00:** agy is reviewing C-95-fix-2 (level 3, since 12:02); the iCloud Drive with CloudKit road and the Google Drive road, both at C-99, come next. The freeze's stack landed at 13:51 (#67, #73, #75; pollers refreshed, root's helper installed, tokens given Pull requests, answer 372); T-14-fix-4 follows; `reviewer-2` mended at 13:15
-- **Done this morning:** the app is 0.63.0 (V-41-fix-1); #63, #66, #70 and #71 merged; agy's B-180 review rescued (#74); your nine answers recorded (363 to 371)
+- **Run 32 on the Studio, until 22:00:** the fix round from this afternoon's checks is building: C-103-fix-1 then C-107 (the space opened in both modes, answer 374; a try-out kind), C-104-fix-2, C-101-fix-3 (a removed article came back at the next sync), C-96-fix-3, C-105-fix-1 and C-106-fix-1 (the two sync roads), then O-7-b and O-11-b. agy re-reviews both sync roads once C-106-fix-1 is checked
+- **S-26 moves 6 to 13 designed** (your 18:04 word): six designs, checked and revised, with agy for one level 3 sign-off: `team/plans/2026-12-19/s26-designs/`
+- **Done today:** #76 (T-14-fix-4) merged; the Command Centre counts a line done once its report or check is on main, and shows the MacBook's jobs; the Orca trial set up
 
 ## Yours to do now
 
-- [ ] **After #75 has landed, paste to agy's MacBook chat:** "Please build T-14-fix-4 from team/briefs/T-14-fix-4-an-honest-build-on-a-parent-is-not-paused.md, on team main after #75 has landed (#67, #73 and #75 are merged): Fable's review of T-14-fix-3, Found 1 to 4. Open a draft PR; Fable reviews it. It changes tools/channel-poll.sh and its tests only."
+- [ ] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
+- [x] If not yet done after #76: `chen update`, then `chen pollers`
+- [x] Install the Command Centre's new version: `cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh`
 
 ## Yours when they are ready (the lead tells you)
 
@@ -23,7 +25,7 @@
 
 ## When you like (no rush)
 
-- [ ] **The Orca trial** on the MacBook, by the rules in `team/plans/2026-12-19/multi-agent-tools-survey-claude.md` (installing it is yours)
+- [ ] **The Orca trial** (set up on 19 December): the five tests the lead gave (the guards, Claude's commits, reading a PR, Codex's second opinion, two agents side by side); notes in a vault note for the week's end
 - [ ] **Codex on the MacBook** with your ChatGPT Plus: check the training opt-out in ChatGPT's settings first
 
 ## Later, together
