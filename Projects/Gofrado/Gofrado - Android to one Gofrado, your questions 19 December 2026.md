@@ -11,19 +11,19 @@
 ### 1. Google Drive on Android
 It needs an Android sign-in client in your Google Cloud project, tied to the app's signing key. Suggestion: **Dropbox only on Android for now**; Google Drive later, if you want it
 
-Your answer:
+Your answer: **Dropbox and Google Drive** (answer 398, 21:37). The Google Drive pieces wait for the Android sign-in client in your Google Cloud project
 
 ### 2. The text camera on Android
 The cover, contents pages and kept pages need a camera that reads text. In answer 280 you set a side-by-side try (ML Kit against Tesseract). (a) **Drop the try:** ML Kit's text recognition with its models inside the app, and ML Kit's document scanner (a Google Play part the Pixel fetches once; pages pass through Google's process on the phone); (b) keep the try first (one test build on your Pixel), then decide; (c) a camera screen of our own instead of Google's scanner. Suggestion: **(a)**, your earlier lean
 
-Your answer:
+Your answer: **Keep the try first** (answer 399): one test build on your Pixel, ML Kit against Tesseract, then you decide
 
 ### 3. Does the Pixel talk to your Mac?
 (a) No, for now: Android's words reach your word bank through the space, added from the iPhone or the Mac; (b) pair it with the Mac as the iPhone is. Suggestion: **(a)**
 
-Your answer:
+Your answer: **(a) No, for now** (answer 400)
 
 ### 4. The Pixel's day reaching your Mac
 Until the Mac can read the space, what you tick, end and read on the Pixel reaches the Mac only when an iPhone next opens, and read marks on the Pixel don't clear on the Mac. Fine for now? Suggestion: **yes**; a later piece can let the Pixel tell the Mac itself
 
-Your answer:
+Your answer: **Yes, fine for now** (answer 401)
