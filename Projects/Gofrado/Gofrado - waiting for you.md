@@ -18,7 +18,7 @@
 - [ ] **U-1: Anki on `uranus`, when you have an hour** — [[Gofrado - U-1 Anki on uranus, your steps 19 December 2026]] (agy reviewed it; its nine changes are in). Sections 1–8 can run now that B-180 is on `service` `main`; section 9 (the phone) waits for C-95 on your phone
 - [x] **Seed Gradle 9.9.3 into `oberon`'s Gradle home on `uranus`** so Claude's Android lane can build (A-398-check-claude paused at 21:37: the zip's download is redirected to a host the sandbox doesn't allow). Done 22:21; the trial runs again
 - [ ] **Paste agy's MacBook chat the wave 0 message** (from the lead's chat, 21:35): A-401 (AF-06) and A-400
-- [ ] **When convenient: the Android sign-in client for Google Drive** in your Google Cloud project (answer 398); the lead will write the steps
+- [x] **The Android sign-in client for Google Drive** (answer 398): made 22:36, in the project from 18 December
 - [ ] **When convenient: the text-camera try on your Pixel** (answer 399): one test build, ML Kit against Tesseract
 - [x] **Merge team #77** (merged 21:01). - [x] Then `chen update` and `chen pollers` (done 21:34); the Android lane's second trial, A-398-check-claude, is running again
 - [x] **Answer the 15 questions** in [[Gofrado - S-26 designs and your questions 19 December 2026]] (a bare "yes" takes each suggestion)
