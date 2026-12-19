@@ -58,7 +58,8 @@ Kept by the Claude glasses chat (cloud). Agy writes its own notes, linked below.
 - [x] **Research** (18 December): "Smart glasses for Gofrado development". Read text from a full still, cropped, never from the stream, and never film screens. Photos from the capture button can be 3024 × 4032 or, sometimes, about 2706 × 3608 (likely straightening)
 - [ ] **A4, the button still** (Chen, 19 December, 13:03: "let's build it"): the capture button makes the sample take its own full still, crop it and read it on the phone, with no import. A prototype on a local branch `glasses-still` of Meta's sample. Claude Code plans, Claude (cloud) reads the plan, Claude Code builds, agy reviews, Chen tries: [[2026-12-19-glasses-A4-button-still-brief-claude]]
 - [x] **Claude Code** answered the brief's questions from Meta's docs and planned A4 (13:08): [[2026-12-19-glasses-A4-plan-claude]]. **Claude (cloud)**'s comments: show only the app's own photo, no language correction, honest names, and log which path worked: [[2026-12-19-glasses-A4-plan-review-claude]]
-- [ ] **Chen** links `MWDATInputs` in Xcode. Then Claude Code builds on `glasses-still`, agy reviews, and Chen tries
+- [x] **Chen** linked `MWDATInputs` in Xcode (13:30). **Claude Code** built A4 on the local branch `glasses-still` (`5d054e3`, 13:55): 14 tests pass on the simulator with the mock glasses; Vision offers only `en-US` for accurate reading: [[2026-12-19-glasses-A4-build-claude]]
+- [ ] **Agy** reviews `5d054e3`. Then Chen tries it on the 14 Pro with a real book
 
 ## Open for Chen
 
