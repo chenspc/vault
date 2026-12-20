@@ -20,8 +20,9 @@
 - [x] **Claude's Android lane works** (A-398's fourth trial, 01:02: Gradle ran, 1977 tests, 0 failed, 2 of 2 faults caught)
 - [ ] **Eight questions on C-108 and the bookcases** in [[Gofrado - C-108 and the bookcases, your questions 20 December 2026]] (a bare "yes" takes the suggestion)
 - [ ] **Two small ones from the night's briefs:** O-809 needs one line from your Mac's service log (the key names in Anki's `getDeckConfig` reply); M-203: does the phone's Claude permit carry over between modes?
-- [ ] **A-400 (Android's pictures for the interface gate) passed Claude's check** on `claude@linux` (01:53, the lane's first): its PR is yours to merge; A-401 builds in the Linux rooms after it
+- [x] **A-400 (Android's pictures for the interface gate) passed Claude's check** (merged by you as android #332, 02:51) on `claude@linux` (01:53, the lane's first): its PR is yours to merge; A-401 builds in the Linux rooms after it
 - [ ] **T-15 (several channel workers): Fable passed it with changes** (`reviews/T-15.md`): agy's fix first (the message is in the lead's chat, 02:05), then install with the review's "For Chen" steps
+- [x] **A-401: paste agy's MacBook chat the build message** (sent 02:52) (in the lead's chat, 02:49): agy builds it from `mbp` on `titania@uranus`, as A-399, since the Linux rooms' runner is stopped
 - [ ] **U-1: Anki on `uranus`, when you have an hour** — [[Gofrado - U-1 Anki on uranus, your steps 19 December 2026]] (agy reviewed it; its nine changes are in). Sections 1–8 can run now that B-180 is on `service` `main`; section 9 (the phone) waits for C-95 on your phone
 - [x] **Seed Gradle 9.9.3 into `oberon`'s Gradle home on `uranus`** so Claude's Android lane can build (A-398-check-claude paused at 21:37: the zip's download is redirected to a host the sandbox doesn't allow). Done 22:21; the trial runs again
 - [ ] **Paste agy's MacBook chat the wave 0 message** (from the lead's chat, 21:35): A-401 (AF-06) and A-400
