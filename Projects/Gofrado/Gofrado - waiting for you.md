@@ -40,6 +40,9 @@
 
 - [ ] **A choice for the morning: how agy reviews the app's level 3 pieces.** Every level 3 piece needs agy's review before you merge it. `uranus` has no app clone, so app reviews can only run on agy@studio, and the Studio's agy poller waits whenever a runner room is busy: with six rooms until 23:00 it gets a turn only now and then (04:11 was one). Queued there now: the C-107 and K-404 chains and the sync roads; H-101, O-801 and O-704 follow when their fixes pass. (a) Run five rooms at once instead of six from the morning, so the Studio has gaps. (b) Leave six, and the lead pauses the runner for about 40 minutes twice a day for agy's reviews. (c) Fable reviews the app's level 3 pieces this weekend instead: a different model from the builders, but the same family, so weaker than agy's review (A-401 and T-15 were agy's builds, so Fable was the other family there). **Suggested: (a).** The service reviews (K-401, O-806, H-103) run on agy@linux and need nothing
 
+- [ ] **When you like: the website's repository (W-101 waits for it).** Create a private `gofrado/site` on GitHub (answers 426, 429), widen `uranus`'s token to it, and add `site` to `uranus`'s lane repositories (agy's guard WP-3). The lead gives the exact steps when you say go
+- [ ] **Later, after E-101 builds:** a look at the vocabulary chart to confirm it still shows your two outside-test results read from the state file; only then does step two take them out of the service's code (answer 449)
+
 ## For agy's MacBook chat (paste when you are back)
 
 - [ ] **A-401-fix-1 (04:15).** Paste this:
