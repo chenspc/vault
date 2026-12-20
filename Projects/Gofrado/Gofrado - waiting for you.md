@@ -10,9 +10,9 @@
 In order. Each line runs on your MacBook; nothing else is needed for it.
 
 - [ ] **Android A-401** (Explain and the key test through one spending gate): Claude's check passed (1996 tests) and Fable's level 3 review passed, with a fix to follow. Fable advises merging now, since `main` has no gate at all
-  - [ ] `chen merge android 335`
+  - [x] `chen merge android 335`
 - [ ] **Android lead briefs A-406 to A-411** (agy signed off A-406; its three changes are in): after this the lead queues A-407 to A-411 on claude@linux
-  - [ ] `chen merge android 334`
+  - [x] `chen merge android 334`
 - [ ] **T-15, several channel workers on `uranus`** (Fable passed agy's fix at 03:09). Best when no channel turn is running (the Command Centre's channel line is empty)
   - [ ] `chen merge team 83`
   - [ ] `chen update`
@@ -20,9 +20,9 @@ In order. Each line runs on your MacBook; nothing else is needed for it.
   - [ ] The "For Chen" switch steps at the end of `reviews/T-15.md`; if `install.sh` refuses part-way, wait a minute and run it again
   - [ ] `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold status`; if a lane shows HELD, `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold clear <that lane>`
 - [ ] **The service: J-19 is ready (08:32).** It joins H-103 and K-401's chain (4,045 tests pass, no conflict), and agy's review of the join says Pass
-  - [ ] `chen ff service J-19`, then deploy the service as usual
+  - [x] `chen ff service J-19`, then deploy the service as usual
 - [ ] **The app 0.64.0, the two sync roads: ready (10:45).** J-20 joins C-105 to C-105-fix-3 (iCloud's look and Keep in step) and C-106 to C-106-fix-2 (Google Drive's folder door) on `main`; agy's level 3 review passed, J-20's and V-42's reviews pass (17,486 checks, four builds clean)
-  - [ ] `chen ff app V-42`, then install on the phone and the Mac
+  - [x] `chen ff app V-42`, then install on the phone and the Mac
   - [ ] Must try: the version line in Settings reads 0.64.0
   - [ ] Must try: at the largest text, open the space's Settings and scroll by hand to "From your Mac": the header comes whole below the orange line, with no gap above it
   - [ ] Must try: on a device that has not chosen iCloud, choose iCloud: the look shows its counts, Keep in step and Cancel
