@@ -36,6 +36,10 @@
 - [x] If not yet done after #76: `chen update`, then `chen pollers`
 - [x] Install the Command Centre's new version: `cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh`
 
+## For agy's MacBook chat (paste when you are back)
+
+- [ ] Nothing new since 03:45 (the per-company limits message was sent). The lead adds here through the night
+
 ## Yours when they are ready (the lead tells you)
 
 - [ ] **The sync roads tried together** (iCloud Drive, CloudKit, Google Drive): after agy's reviews and their fixes; one try note
