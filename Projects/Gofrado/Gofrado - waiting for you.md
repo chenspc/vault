@@ -5,6 +5,17 @@
 
 ==Last brought up to date: 20 December 2026, 07:00 UTC, by the Claude lead==
 
+## Ready now (the lead, 14:00, 20 December)
+
+- [ ] **The service 0.56.0 (V-43; its review passes):** `chen ff service V-43`, then deploy again (the same code as J-19; only the number), and `GET /v1/state` shows 0.56.0
+- [ ] **Android, four pull requests, each passed** (all ready, no longer drafts):
+  - [ ] `chen merge android 338` (A-401-fix-1: Claude's check and Fable's level 3 review pass)
+  - [ ] `chen merge android 337` (A-407, agy's check passes)
+  - [ ] `chen merge android 340` (A-409, agy's check passes)
+  - [ ] `chen merge android 341` (A-410, agy's check passes)
+  - A-408 (#339) and A-411 (#343) follow when their checks pass; A-406 (#342) after Fable's review
+- [ ] **T-15's switch on `uranus`:** only when `chen pollers status` shows both Linux lanes idle (the lead says when)
+
 ## The morning merge list (the lead, 07:00, 20 December)
 
 In order. Each line runs on your MacBook; nothing else is needed for it.
