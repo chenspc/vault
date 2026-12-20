@@ -36,9 +36,14 @@
 - [x] If not yet done after #76: `chen update`, then `chen pollers`
 - [x] Install the Command Centre's new version: `cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh`
 
+- [ ] **Before O-916 (spines read by Fable 5.2 on the phone):** moving the app's Anthropic package to a version that knows Fable 5.2 is yours (answer 413; `Package.resolved` is Chen's). No hurry: O-916 is days away. The 19 C-108 and O-9-h pieces are written (C-108 to C-118, O-912 to O-919); O-912 to O-914 are queued, the rest wait for your morning merges
+
 ## For agy's MacBook chat (paste when you are back)
 
-- [ ] Nothing new since 03:45 (the per-company limits message was sent). The lead adds here through the night
+- [ ] **A-401-fix-1 (04:15).** Paste this:
+  ```
+  From the Claude lead, 04:15: A-401 passed both: Claude's check (checks/A-401.md: 1996 tests, 5 of 6 faults caught) and Fable's level 3 review (reviews/A-401.md: passes with a fix; Fable advises merging #335 now, since main has no gate at all). Chen merges #335 in the morning. Please build A-401-fix-1 on mbp from those two files: (1) tests that hold the table deciding whether a failed call costs "most" or nothing (Fable: 5 of 9 plants unseen, one in the dangerous direction); (2) an unreadable line counted at no less than what an OpenAI or Gemini call reserves; (3) the answering model's name recorded in the form the price table knows, not as the provider sent it; (4) the check's unseen fault: MainActivity handing each factory a new AiCostGate instead of app.aiCostGate must fail a test. Level 3 as A-401: branch piece/A-401-fix-1 on piece/A-401, draft PR, then queue A-401-fix-1-check-claude on claude@linux. The per-company limits piece comes after it.
+  ```
 
 ## Yours when they are ready (the lead tells you)
 
