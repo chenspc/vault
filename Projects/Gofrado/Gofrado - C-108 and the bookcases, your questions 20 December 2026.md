@@ -6,7 +6,7 @@
 - `team/plans/2026-12-20/o9h-bookcases-on-the-phone.md` (and `-check.md`: 120 checked, 11 wrong, 16 changes made)
 
 > [!NOTE] Claude
-> **Answered at 01:25: answers 408 to 415, all on the suggestion.** One part of question 1 is open (below).
+> **Answered at 01:25: answers 408 to 415, all on the suggestion.** Question 1's open part answered at 01:28: Dropbox (answer 416).
 >
 > In short: **C-108** lets your Mac read the space as files on disk (Dropbox, then Google Drive, CloudKit later), never signing in; it takes in the reading day, ticks, endings, streaks and try-outs through each kind's merge rule, and retires answer 375's bridge. **O-9-h** puts your bookcases on the phone's space: bookcases, shelves and their books as their own kinds, each with a place that two devices' offline moves never scramble, removed spines for 30 days, and Claude reading a shelf's photo with the cost shown first. Eight questions below; a bare "yes" takes the suggestion.
 
@@ -18,7 +18,7 @@
 Your answer: Yes.
 
 > [!NOTE] Claude
-> Recorded as answer 408. **One part is still open: which road do you keep in step on day to day** (Dropbox, Google Drive or iCloud)? It decides what C-108 builds and retires first.
+> Recorded as answer 408. Which road day to day: **Dropbox, for now** (your answer at 01:28, recorded as 416). C-108 builds and retires the Dropbox road first.
 
 ### 2. The Pixel's day straight to the Mac
 Answer 401 said "for now" it waits for an iPhone. (a) The Pixel's ticks and reading reach the Mac by Dropbox or Google Drive, no iPhone needed; (b) Apple devices only. Suggestion: **(a)**
