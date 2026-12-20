@@ -9,12 +9,12 @@
 
 - [ ] **The service 0.56.0 (V-43; its review passes):** `chen ff service V-43`, then deploy again (the same code as J-19; only the number), and `GET /v1/state` shows 0.56.0
 - [ ] **Android, four pull requests, each passed** (all ready, no longer drafts):
-  - [ ] `chen merge android 338` (A-401-fix-1: Claude's check and Fable's level 3 review pass)
-  - [ ] `chen merge android 337` (A-407, agy's check passes)
-  - [ ] `chen merge android 340` (A-409, agy's check passes)
-  - [ ] `chen merge android 341` (A-410, agy's check passes)
-  - [ ] `chen merge android 343` (A-411, agy's check passes)
-  - [ ] **A-406 with its fix, in this order:** `chen merge android 344` (A-406-fix-1, into A-406's branch; agy's check passes), then `chen merge android 342` (A-406: Claude's check and Fable's review pass)
+  - [x] `chen merge android 338` (A-401-fix-1: Claude's check and Fable's level 3 review pass)
+  - [x] `chen merge android 337` (A-407, agy's check passes)
+  - [x] `chen merge android 340` (A-409, agy's check passes)
+  - [x] `chen merge android 341` (A-410, agy's check passes)
+  - [x] `chen merge android 343` (A-411, agy's check passes)
+  - [x] **A-406 with its fix, in this order:** `chen merge android 344` (A-406-fix-1, into A-406's branch; agy's check passes), then `chen merge android 342` (A-406: Claude's check and Fable's review pass)
   - A-408 (#339) follows when its check, run again at 14:55, passes
 - [ ] **T-15's switch on `uranus`:** only when `chen pollers status` shows both Linux lanes idle (the lead says when)
 
