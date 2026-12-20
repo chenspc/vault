@@ -38,6 +38,8 @@
 
 - [ ] **Before O-916 (spines read by Fable 5.2 on the phone):** moving the app's Anthropic package to a version that knows Fable 5.2 is yours (answer 413; `Package.resolved` is Chen's). No hurry: O-916 is days away. The 19 C-108 and O-9-h pieces are written (C-108 to C-118, O-912 to O-919); O-912 to O-914 are queued, the rest wait for your morning merges
 
+- [ ] **A choice for the morning: how agy reviews the app's level 3 pieces.** Every level 3 piece needs agy's review before you merge it. `uranus` has no app clone, so app reviews can only run on agy@studio, and the Studio's agy poller waits whenever a runner room is busy: with six rooms until 23:00 it gets a turn only now and then (04:11 was one). Queued there now: the C-107 and K-404 chains and the sync roads; H-101, O-801 and O-704 follow when their fixes pass. (a) Run five rooms at once instead of six from the morning, so the Studio has gaps. (b) Leave six, and the lead pauses the runner for about 40 minutes twice a day for agy's reviews. (c) Fable reviews the app's level 3 pieces this weekend instead (A-401 and T-15 were reviewed that way). **Suggested: (a).** The service reviews (K-401, O-806, H-103) run on agy@linux and need nothing
+
 ## For agy's MacBook chat (paste when you are back)
 
 - [ ] **A-401-fix-1 (04:15).** Paste this:
