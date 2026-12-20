@@ -3,7 +3,25 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 19 December 2026, 18:30 UTC, by the Claude lead==
+==Last brought up to date: 20 December 2026, 07:00 UTC, by the Claude lead==
+
+## The morning merge list (the lead, 07:00, 20 December)
+
+In order. Each line runs on your MacBook; nothing else is needed for it.
+
+- [ ] **Android A-401** (Explain and the key test through one spending gate): Claude's check passed (1996 tests) and Fable's level 3 review passed, with a fix to follow. Fable advises merging now, since `main` has no gate at all
+  - [ ] `chen merge android 335`
+- [ ] **Android lead briefs A-406 to A-411** (agy signed off A-406; its three changes are in): after this the lead queues A-407 to A-411 on claude@linux
+  - [ ] `chen merge android 334`
+- [ ] **T-15, several channel workers on `uranus`** (Fable passed agy's fix at 03:09). Best when no channel turn is running (the Command Centre's channel line is empty)
+  - [ ] `chen merge team 83`
+  - [ ] `chen update`
+  - [ ] `chen pollers`
+  - [ ] The "For Chen" switch steps at the end of `reviews/T-15.md`; if `install.sh` refuses part-way, wait a minute and run it again
+  - [ ] `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold status`; if a lane shows HELD, `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold clear <that lane>`
+- [ ] **Later today, the service:** J-19 joins H-103 and K-401's chain (both passed agy's review); it builds this morning in builder-3, then agy reviews the join. The lead tells you when `chen ff service J-19` is ready
+- [ ] **The app: nothing to merge yet.** Every finished app chain is level 3 and waits for agy's review on agy@studio (the sync roads review is running now; C-107, K-404, H-101 and O-801 are queued). See the choice below on giving agy@studio more turns
+- [ ] **O-806 (AnkiConnect's key on inner actions)** passed agy's review; its Must try on `uranus` comes before it joins: with Anki open there, check a card can still be made from Captured words
 
 ## Where the run stands
 
