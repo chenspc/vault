@@ -13,7 +13,8 @@
   - [ ] `chen merge android 337` (A-407, agy's check passes)
   - [ ] `chen merge android 340` (A-409, agy's check passes)
   - [ ] `chen merge android 341` (A-410, agy's check passes)
-  - A-408 (#339) and A-411 (#343) follow when their checks pass; A-406 (#342) after Fable's review
+  - [ ] `chen merge android 343` (A-411, agy's check passes)
+  - A-408 (#339) follows when its check is run again; A-406 (#342) after A-406-fix-1 (two test rows Fable asked for)
 - [ ] **T-15's switch on `uranus`:** only when `chen pollers status` shows both Linux lanes idle (the lead says when)
 
 ## The morning merge list (the lead, 07:00, 20 December)
