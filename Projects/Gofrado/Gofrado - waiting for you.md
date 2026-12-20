@@ -21,7 +21,13 @@ In order. Each line runs on your MacBook; nothing else is needed for it.
   - [ ] `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold status`; if a lane shows HELD, `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold clear <that lane>`
 - [ ] **The service: J-19 is ready (08:32).** It joins H-103 and K-401's chain (4,045 tests pass, no conflict), and agy's review of the join says Pass
   - [ ] `chen ff service J-19`, then deploy the service as usual
-- [ ] **Later today, the app 0.64.0: the two sync roads.** agy's level 3 re-review passed at 06:47 (`reviews/C-105-C-106-sync-roads.md`). J-20 joins them on `main` (no conflict in the lead's trial merge) and V-42 makes it 0.64.0, both in builder-2 this morning. The lead tells you when `chen ff app V-42` is ready. The other app chains (C-107, K-404, H-101, O-801) still wait for agy's reviews on agy@studio: see the choice below
+- [ ] **The app 0.64.0, the two sync roads: ready (10:45).** J-20 joins C-105 to C-105-fix-3 (iCloud's look and Keep in step) and C-106 to C-106-fix-2 (Google Drive's folder door) on `main`; agy's level 3 review passed, J-20's and V-42's reviews pass (17,486 checks, four builds clean)
+  - [ ] `chen ff app V-42`, then install on the phone and the Mac
+  - [ ] Must try: the version line in Settings reads 0.64.0
+  - [ ] Must try: at the largest text, open the space's Settings and scroll by hand to "From your Mac": the header comes whole below the orange line, with no gap above it
+  - [ ] Must try: on a device that has not chosen iCloud, choose iCloud: the look shows its counts, Keep in step and Cancel
+  - [ ] Must try: with Google Drive chosen and signed in, use Gofrado normally for a day: no "could not be reached" line after you unlock the phone
+  - [ ] The other app chains (H-101, O-801) still wait for agy's reviews; K-404's and C-107's passed
 - [ ] **O-806 (AnkiConnect's key on inner actions)** passed agy's review; its Must try on `uranus` comes before it joins: with Anki open there, check a card can still be made from Captured words
 
 ## Where the run stands
