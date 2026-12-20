@@ -19,7 +19,8 @@ In order. Each line runs on your MacBook; nothing else is needed for it.
   - [ ] `chen pollers`
   - [ ] The "For Chen" switch steps at the end of `reviews/T-15.md`; if `install.sh` refuses part-way, wait a minute and run it again
   - [ ] `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold status`; if a lane shows HELD, `GOFRADO_STUDIO_AGY_SSH=talion@menglou chen lane-hold clear <that lane>`
-- [ ] **Later today, the service:** J-19 joins H-103 and K-401's chain (both passed agy's review); it builds this morning in builder-3, then agy reviews the join. The lead tells you when `chen ff service J-19` is ready
+- [ ] **The service: J-19 is ready (08:32).** It joins H-103 and K-401's chain (4,045 tests pass, no conflict), and agy's review of the join says Pass
+  - [ ] `chen ff service J-19`, then deploy the service as usual
 - [ ] **Later today, the app 0.64.0: the two sync roads.** agy's level 3 re-review passed at 06:47 (`reviews/C-105-C-106-sync-roads.md`). J-20 joins them on `main` (no conflict in the lead's trial merge) and V-42 makes it 0.64.0, both in builder-2 this morning. The lead tells you when `chen ff app V-42` is ready. The other app chains (C-107, K-404, H-101, O-801) still wait for agy's reviews on agy@studio: see the choice below
 - [ ] **O-806 (AnkiConnect's key on inner actions)** passed agy's review; its Must try on `uranus` comes before it joins: with Anki open there, check a card can still be made from Captured words
 
