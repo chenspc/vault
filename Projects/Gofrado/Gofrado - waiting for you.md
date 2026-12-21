@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 17:50 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 20:45 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -17,7 +17,13 @@
 
 ## Ready for you now
 
-- [ ] **`chen ff app V-45`: the app 0.66.0** (J-23: the kinds chain O-901 to O-905 with all their fixes, on 0.65.0; V-45's review passed at 17:38, a fast-forward, 19,173 checks pass, four builds clean). Then install on the phone and Mac. **Must try:**
+- [ ] **`chen ff app V-46`: the app 0.67.0, carrying 0.66.0** (V-45: the kinds chain O-901 to O-905 with their fixes; V-46: the space's keeper, C-103 and M-201 with their fixes, agy's level 3 review passed). V-46's review passed at 20:17, a fast-forward, 19,225 checks pass, four builds clean. Then install on the phone, iPad and Mac. **Must try for 0.67.0:**
+  - [ ] Settings' version line reads 0.67.0
+  - [ ] On the phone in "On my Mac", Home's "Cards due today" shows the space's count first (or "No cards yet."), then Anki's under "Anki" while the Mac is reachable; launched with the Mac away, the space's count alone
+  - [ ] "On this iPhone" Home: the same card under the streaks card, with the space's count. The Mac app's Home: Anki's count alone
+  - [ ] Your streak's first day: if the phone had no space before, the space starts today; if it had one, its first day is unchanged. Switch "On my Mac" → "On this iPhone" → back: the same space, thoughts and first day
+  - [ ] **H** (phone, iPad and a real place): with Keep in step on, phone in "On my Mac", answer a card on the iPad; open the phone: within a minute Home's due card counts one fewer. And the other way: answer on the phone, wait 5 s, open the iPad: the answer shows
+  **Must try for 0.66.0 (its version line aside):**
   - [ ] Settings' version line reads 0.66.0
   - [ ] Remove a book. It is in Recently Deleted with 30 days left. Restore it: it is back with its stars.
   - [ ] Remove an article: it is gone from the Articles shelf.
