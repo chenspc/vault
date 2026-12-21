@@ -3,31 +3,31 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 02:15 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 03:45 UTC, by the Claude lead==
 
 ## Where the run stands
 
 - **Run 32 goes on until 23:00 on 21 December** (your word at 23:15): the Studio runner and the channel are open, the channel's caps raised. agy on `uranus` runs three workers (T-15's agy half, 00:20); agy@studio is back since 23:34 (Ethernet off on `menglou`, 00:17)
 - **Merged on 20 December:** service J-19 and V-43 (0.56.0); app V-42 (0.64.0, the two sync roads); android #331, #334, #335, #337, #338, #340, #341, #342, #343, #344, #347; team #83 (T-15)
 - **Building now:** J-22 (the four agy-passed app chains, C-107, K-404, O-801, H-101, joined on `main`; then V-44, 0.65.0); M-201-fix-1 (the sync keeper with its accounts); the kinds chain's fixes before the bookcases (O-901-fix-1 on); the vocabulary estimate's E-103 to E-106; T-16, the Command Centre's six changes (built by agy; Claude's check running)
+- **Merged since 02:15:** android #353 and #346 (A-412, by you); android #354 (A-403 and A-404 with their fixes, by the lead at 03:22 on your answer 490: #348 and #349 had merged into their stacked bases, not `main`, which agy caught); team #88
+- **Decided 02:33 to 03:20:** answers 480 to 490 (the architecture proposal and the five rule changes, in agy's tightened wording; 362's freeze superseded). The clean-up of names and debt is planned in `team` `plans/2026-12-21/cleanup-and-naming.md`; building starts after 23:00
+- **The Studio's disk:** 203 GB of old simulator copies in the workshop account; you deleted 28 at 03:10 (29 GB, held by the 03:00 Time Machine snapshot until macOS thins it). The rest after 23:00
 - **01:36:** the channel's leak guard stopped it for a tailnet host name in `reports/T-16.md`; the lead took it out (`668f6c8`) and you lifted the STOP (02:03)
 
 ## Ready for you now
 
-- [ ] **Android A-403, the articles kind** (Claude's check and Fable's review pass; its test fix passes agy's check): `chen merge android 351` (the fix, into A-403's branch), then `chen merge android 348`
-- [ ] **Android A-404, the decks kinds** (the same): `chen merge android 352`, then `chen merge android 349`
-- [ ] **T-15's Claude half on `uranus`**, if not yet done (claude@linux free when no Claude turn runs): as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2` (`enabled 2 claude worker timer(s)`, `memory controller: yes`); then `chen pollers status`
+- [ ] `chen cc`: the new Command Centre (T-16-fix-1 passed Claude's check at 02:33; it reloads only the Command Centre)
+- [ ] **T-15's Claude half on `uranus`**, if not yet done (claude@linux free when no Claude turn runs): as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
 
 ## Yours when they are ready (the lead tells you)
 
 - [ ] `chen ff app V-44`: the app 0.65.0 (J-22's and V-44's reviews first), with its Must try
-- [ ] `chen cc`: the new Command Centre, after Claude's check of T-16 passes
-- [ ] Android A-412 (per-company limits; Fable passed it) with A-412-fix-1 (Fable's two test rows; agy checking): the two merges in order
 - [ ] Android A-408 (#339): its check by agy, then the merge
 
 ## For agy's MacBook chat
 
-- [ ] Nothing waiting (02:05: agy answered on the leak and the mirror branch)
+- [ ] The lead's 03:25 paste, if not yet sent (BD-01 settled by #354; answer 487's steps; agy's half of the clean-up's stage 2; the Studio's simulator copies)
 
 ## When you like (no rush)
 
