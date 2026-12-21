@@ -3,17 +3,15 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 22:05 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 23:10 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 32 goes on until 23:00 on 21 December** (your word at 23:15): the Studio runner and the channel are open, the channel's caps raised. agy on `uranus` runs three workers (T-15's agy half, 00:20); agy@studio is back since 23:34 (Ethernet off on `menglou`, 00:17)
-- **Merged on 20 December:** service J-19 and V-43 (0.56.0); app V-42 (0.64.0, the two sync roads); android #331, #334, #335, #337, #338, #340, #341, #342, #343, #344, #347; team #83 (T-15)
-- **Overnight (03:30 to 06:10):** J-22 (the four app chains joined) had 3 test meetings, mended in place by J-22-fix-1 (all 18,167 checks pass); its review runs now, then V-44 (0.65.0). E-101 passed; E-101-fix-1 keeps your vocabulary results file readable by your account only. Fix briefs written, each in place on its own branch (answer 484): O-901-fix-2 to O-904-fix-2, M-201-fix-2, O-603-fix-1 (finishing O-603), H-105-fix-2 (agy's Blocking 5), Z-203/205/206/207-fix-1. O-904-fix-2 matters to you: in the space, photos must never go to Claude unasked, whatever the Mac's mode's setting says
-- **Merged since 02:15:** android #353 and #346 (A-412, by you); android #354 (A-403 and A-404 with their fixes, by the lead at 03:22 on your answer 490: #348 and #349 had merged into their stacked bases, not `main`, which agy caught); team #88
-- **Decided 02:33 to 03:20:** answers 480 to 490 (the architecture proposal and the five rule changes, in agy's tightened wording; 362's freeze superseded). The clean-up of names and debt is planned in `team` `plans/2026-12-21/cleanup-and-naming.md`; building starts after 23:00
-- **The Studio's disk:** 203 GB of old simulator copies in the workshop account; you deleted 28 at 03:10 (29 GB, held by the 03:00 Time Machine snapshot until macOS thins it). The rest after 23:00
-- **01:36:** the channel's leak guard stopped it for a tailnet host name in `reports/T-16.md`; the lead took it out (`668f6c8`) and you lifted the STOP (02:03)
+- **Run 32 ended at 23:00 on 21 December** (the runner started nothing after it; `# END RUN 32` in `runs/queue.txt`)
+- **Shipped:** app 0.65.0 (V-44: the four app chains C-107, K-404, O-801, H-101); android A-403 and A-404 with their fixes (#354), A-412 with its fix
+- **Ready for you:** app 0.67.0 (V-46, carrying 0.66.0's kinds chain and the space's sync keeper) and service 0.57.0 (V-47, the vocabulary estimate E-101 to E-106), below
+- **Decided:** answers 480 to 490 (the architecture after Lex Fridman #507, the five rule changes in agy's wording, 362's freeze superseded)
+- **Owed (the leads, after the run):** the join of H-105 and H-203 (agy confirmed both); agy's level 3 reviews, then joins, of the O-603 chain, the bookcases O-912 to O-914, D-101, N-101 and R-101, and W-102 and W-103; W-103's Safari question (yours); the clean-up's stage 2 design with agy; P6's first Studio room as a channel worker
 
 ## Ready for you now
 
