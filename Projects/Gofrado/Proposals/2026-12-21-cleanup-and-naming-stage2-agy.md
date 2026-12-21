@@ -20,23 +20,53 @@ Written by Antigravity (`agy-lead` on `macbook`, **Gemini 4 Carbon (High)** / `g
 
 ## 1. Exact steps for Answer 487 (read-only `gofrado/app` mirror on `linux` for `agy`), one line each, for Chen
 
-Verified against the real files on `linux` (`/usr/bin/{git,flock,chmod,sudo}`, root group `root`, no existing `/etc/gitconfig`, `gofrado-channel-agy@.service:11` `EnvironmentFile=-%h/.config/gofrado-channel/env`, `tools/channel-poll.sh:841-843, 1307-1315`, and `tools/agy_lasting_places.py:72-90`):
+Verified read-only against live `linux` (`/usr/bin/{git,flock,chmod,sudo}`, root group `root`, `XDG_RUNTIME_DIR=/run/user/1001`) and `gofrado/team` `origin/main` (`tools/channel-poll.sh:841-843, 1307-1315`, `tools/agy_lasting_places.py:72-90`):
 
-- **Why this works immediately with zero edits to `tools/` and zero pause on the running `@1..@3` workers:**
-  1. `gofrado-channel-agy@.service:11` already loads `-%h/.config/gofrado-channel/env` (currently absent on `linux`), which is **not** in `agy_lasting_places.py`'s watched-file list (`~/.gitconfig` and `~/.config/systemd/user/` stay untouched, so `lasting-clean-agy.json` never trips `lane-paused-agy`).
-  2. `tools/channel-poll.sh:842` executes `"$PREFLIGHT_CMD"` as a single quoted path (so Step 5 installs `/usr/local/gofrado-agy/preflight-app` calling `sudo -n /usr/local/gofrado-agy/fetch-app` under `/usr/bin/flock` across workers `@1..@3`), while `GIT_CONFIG_COUNT=3` in `~/.config/gofrado-channel/env` rewrites `https://github.com/gofrado/app.git` fetches in the outer poller (`channel-poll.sh:1308-1315`) to `file:///var/db/gofrado-agy/mirrors/app.git` (writing self-contained packfiles with zero `alternates` into `sandbox-<n>/app-origin` for `agy --sandbox`, and stripping `GIT_CONFIG_*` before `agy` runs).
-  3. **Four independent read-only walls:** (i) GitHub token in `/var/db/gofrado-agy/auth/app-git-credentials` (`0600` `root:root`) has **Contents: Read-only** on `gofrado/app` alone; (ii) `titania`'s token still has zero `gofrado/app` access; (iii) `/var/db/gofrado-agy/mirrors` is `0750` `root:titania` (`u+rwX,g+rX,o-rwx`, non-writable by `titania` and completely unreadable by `oberon`); (iv) `pushInsteadOf` rewrites any `app` push URL to `disabled://read-only-app-mirror`.
+### Current state on `linux` today (verified read-only at `03:42 UTC`)
 
-### The 9 one-line steps (run on `linux` as admin user `chen`, except Step 1 on GitHub)
+- **Existing directories and modes:**
+  - `/var` is `0755` `root:root`; `/usr/local` is `0755` `root:root`; `/usr/local/gofrado-claude` and `/usr/local/gofrado-android` are `0755` `root:root`.
+  - **`/var/db`, `/var/db/gofrado-agy`, `/usr/local/gofrado-agy`, `/etc/gitconfig`, and `/home/gofrado/.config/gofrado-channel/env` do not exist on `linux` today.**
+  - Step 2 below guards every parent with `[ -d ... ] ||` so any already-existing directory keeps its owner and mode untouched, and creates `/var/db`, `/var/db/gofrado-agy`, and `/usr/local/gofrado-agy` (when absent) as **`0755` `root:root`** so `titania` can traverse `/usr/local/gofrado-agy` to execute `preflight-app` directly at `channel-poll.sh:842`. Only `auth/` is `0700` `root:root` and `mirrors/` + `mirrors/app.git` are `0750` `root:titania` (`u+rwX,g+rX,o-rwx`, unreadable by `oberon` and non-writable by `titania`).
+- **Live `gofrado-channel-agy@.service` `[Service]` environment lines on `linux` today (verbatim, zero hostnames or tokens):**
+  ```ini
+  Environment=PATH=%h/.local/bin:/usr/lib/jvm/java-21-openjdk-amd64/bin:/usr/local/bin:/usr/bin:/bin
+  Environment=GIT_TERMINAL_PROMPT=0
+  EnvironmentFile=-%h/.config/gofrado-channel/env
+  Environment=CHANNEL_WORKER=%i
+  Environment=CHANNEL_TEAM_DIR=%h/channel/team-%i
+  Environment=CHANNEL_SANDBOX_ROOT=%h/channel/sandbox-%i
+  Environment=CHANNEL_WORK_DIR=%h/channel/sandbox-%i/agy-turn
+  Environment=CHANNEL_STATE_DIR=%h/.cache/gofrado-channel
+  Environment=CHANNEL_AGY_BIN=%h/.local/bin/agy
+  Environment=CHANNEL_PYTHON_BIN=%h/.venvs/duo-service/bin/python
+  Environment=CHANNEL_HOST_LABEL=linux
+  Environment="CHANNEL_PRODUCT_REMOTES=https://github.com/gofrado/service.git https://github.com/gofrado/android.git"
+  Environment=CHANNEL_RUNNER_RUNNING_DIR=%h/runner/shared/running
+  Environment=CHANNEL_CHECK_ACTIVE_AGY=1
+  Environment="CHANNEL_BUSY_CHECK_CMD=/bin/sh %h/channel/bin/tools/channel-busy agy"
+  Environment=CHANNEL_AGY_MODEL=gemini-4-carbon-high
+  Environment=JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+  Environment=ANDROID_HOME=/opt/android-sdk
+  Environment=ANDROID_SDK_ROOT=/opt/android-sdk
+  Environment=GRADLE_USER_HOME=%h/channel/sandbox-%i/gradle-home
+  Environment=GRADLE_RO_DEP_CACHE=%h/channel/gradle-ro
+  Environment=ANDROID_USER_HOME=%h/channel/sandbox-%i/android-user-home
+  Environment=TMPDIR=%h/channel/sandbox-%i/tmp
+  Environment="GRADLE_OPTS=-Djava.io.tmpdir=%h/channel/sandbox-%i/tmp -Dorg.gradle.workers.max=2 -Xmx256m"
+  ```
+  - Notice the unit sets **no** `CHANNEL_PREFLIGHT_CMD`, **no** `CHANNEL_LANE_REPOS`, and **no** `GIT_CONFIG_*` today. Because systemd's `EnvironmentFile=` overrides `Environment=` for any key it names, Step 8 keeps the unit's current `service` + `android` values and adds **only `app`** (`CHANNEL_LANE_REPOS="team service android app"` — **without `glasses-bridge`**, which stays under Answers `315` and `320` — and `CHANNEL_PRODUCT_REMOTES="https://github.com/gofrado/service.git https://github.com/gofrado/android.git https://github.com/gofrado/app.git"`), while `preflight-app` chains `/usr/local/gofrado-agy/preflight-prev` first if one is ever present.
+
+### The 10 one-line steps (run on `linux` as admin user `chen`, except Step 1 on GitHub)
 
 1. **Create a fine-grained read-only PAT on `gofrado-machines` for `gofrado/app` alone:** On GitHub (`gofrado-machines`), mint a fine-grained token scoped strictly to repository `gofrado/app` with **Contents: Read-only** and **Metadata: Read-only** (zero write permissions, zero other repositories).
-2. **Create root-only `auth/` (`0700` `root:root`) and `titania`-readable `mirrors/` (`0750` `root:titania`, closed to `oberon`):**
-   `sudo install -d -o root -g root -m 0700 /var/db/gofrado-agy/auth /usr/local/gofrado-agy && sudo install -d -o root -g titania -m 0750 /var/db/gofrado-agy /var/db/gofrado-agy/mirrors`
+2. **Create missing directories without altering any existing directory's owner or mode (`0755` `root:root` on parents so `titania` reaches `preflight-app`; `0700` `root:root` on `auth/`; `0750` `root:titania` on `mirrors/`):**
+   `for d in /var/db /var/db/gofrado-agy /usr/local/gofrado-agy; do [ -d "$d" ] || sudo install -d -o root -g root -m 0755 "$d"; done && { [ -d /var/db/gofrado-agy/auth ] || sudo install -d -o root -g root -m 0700 /var/db/gofrado-agy/auth; } && { [ -d /var/db/gofrado-agy/mirrors ] || sudo install -d -o root -g titania -m 0750 /var/db/gofrado-agy/mirrors; }`
 3. **Write the read-only `app` credential into `/var/db/gofrado-agy/auth/app-git-credentials` (`0600` `root:root`, without echoing on argv):**
    `sudo install -o root -g root -m 0600 /dev/null /var/db/gofrado-agy/auth/app-git-credentials && sudo sh -c 'IFS= read -r line && printf "%s\n" "$line" > /var/db/gofrado-agy/auth/app-git-credentials'` *(paste `https://x-access-token:<READONLY_APP_TOKEN>@github.com` and press Enter)*
-4. **Clone the bare mirror `/var/db/gofrado-agy/mirrors/app.git` as root with `fetch.fsckObjects=true` and lock modes to `root:titania` (`u+rwX,g+rX,o-rwx`):**
+4. **Clone the bare mirror `/var/db/gofrado-agy/mirrors/app.git` as root with `fetch.fsckObjects=true` and lock modes to `root:titania` (`u+rwX,g+rX,o-rwx`, closed to `oberon` and non-writable by `titania`):**
    `sudo /usr/bin/env -i HOME=/var/db/gofrado-agy/auth GIT_CONFIG_NOSYSTEM=1 GIT_TERMINAL_PROMPT=0 PATH=/usr/bin:/bin /usr/bin/git -c credential.helper='store --file=/var/db/gofrado-agy/auth/app-git-credentials' -c fetch.fsckObjects=true clone --mirror https://github.com/gofrado/app.git /var/db/gofrado-agy/mirrors/app.git && sudo /usr/bin/git --git-dir=/var/db/gofrado-agy/mirrors/app.git config fetch.fsckObjects true && sudo chown -R root:titania /var/db/gofrado-agy/mirrors/app.git && sudo /usr/bin/chmod -R u+rwX,g+rX,o-rwx /var/db/gofrado-agy/mirrors/app.git`
-5. **Install `/usr/local/gofrado-agy/fetch-app` (`0755` `root:root`, `env -i` scrubbed, `flock`-serialized across `@1..@3`, secret-checked) and single-path `/usr/local/gofrado-agy/preflight-app`:**
+5. **Install `/usr/local/gofrado-agy/fetch-app` (`0755` `root:root`, `env -i` scrubbed, `flock`-serialized across `@1..@3`, secret-checked) and `/usr/local/gofrado-agy/preflight-app` (chaining any existing `/usr/local/gofrado-agy/preflight-prev` before refreshing `app.git`):**
    `sudo tee /usr/local/gofrado-agy/fetch-app >/dev/null <<'EOF' && sudo tee /usr/local/gofrado-agy/preflight-app >/dev/null <<'EOF2' && sudo chown root:root /usr/local/gofrado-agy/fetch-app /usr/local/gofrado-agy/preflight-app && sudo /usr/bin/chmod 0755 /usr/local/gofrado-agy/fetch-app /usr/local/gofrado-agy/preflight-app`
    ```sh
    #!/bin/sh
@@ -56,6 +86,10 @@ Verified against the real files on `linux` (`/usr/bin/{git,flock,chmod,sudo}`, r
    /usr/bin/chmod -R u+rwX,g+rX,o-rwx "$MIRROR"
    EOF
    #!/bin/sh
+   set -eu
+   if [ -x /usr/local/gofrado-agy/preflight-prev ]; then
+       /usr/local/gofrado-agy/preflight-prev
+   fi
    exec /usr/bin/sudo -n /usr/local/gofrado-agy/fetch-app
    EOF2
    ```
@@ -63,10 +97,12 @@ Verified against the real files on `linux` (`/usr/bin/{git,flock,chmod,sudo}`, r
    `printf 'Defaults!/usr/local/gofrado-agy/fetch-app env_reset, secure_path="/usr/bin:/bin"\ntitania ALL=(root) NOPASSWD: /usr/local/gofrado-agy/fetch-app\n' | sudo tee /etc/sudoers.d/gofrado-agy-app >/dev/null && sudo /usr/bin/chmod 0440 /etc/sudoers.d/gofrado-agy-app && sudo visudo -cf /etc/sudoers.d/gofrado-agy-app`
 7. **Whitelist `/var/db/gofrado-agy/mirrors/app.git` in `/etc/gitconfig` `safe.directory` (so cross-UID `titania` reads `root`-owned objects while `0750` `root:titania` keeps `oberon` out):**
    `sudo /usr/bin/git config --system --add safe.directory /var/db/gofrado-agy/mirrors/app.git`
-8. **Populate `/home/gofrado/.config/gofrado-channel/env` (`0600` `titania:titania`, already referenced by `gofrado-channel-agy@.service:11`) with `CHANNEL_PREFLIGHT_CMD`, `CHANNEL_LANE_REPOS`, and poller-only `GIT_CONFIG_*` URL rewrites:**
-   `sudo install -d -o titania -g titania -m 0700 /home/gofrado/.config/gofrado-channel && printf '%s\n' 'CHANNEL_PREFLIGHT_CMD=/usr/local/gofrado-agy/preflight-app' 'CHANNEL_LANE_REPOS="team service android app glasses-bridge"' 'GIT_CONFIG_COUNT=3' 'GIT_CONFIG_KEY_0=url.file:///var/db/gofrado-agy/mirrors/app.git.insteadOf' 'GIT_CONFIG_VALUE_0=https://github.com/gofrado/app.git' 'GIT_CONFIG_KEY_1=url.disabled://read-only-app-mirror.pushInsteadOf' 'GIT_CONFIG_VALUE_1=https://github.com/gofrado/app.git' 'GIT_CONFIG_KEY_2=url.disabled://read-only-app-mirror.pushInsteadOf' 'GIT_CONFIG_VALUE_2=file:///var/db/gofrado-agy/mirrors/app.git' | sudo tee /home/gofrado/.config/gofrado-channel/env >/dev/null && sudo chown titania:titania /home/gofrado/.config/gofrado-channel/env && sudo /usr/bin/chmod 0600 /home/gofrado/.config/gofrado-channel/env`
-9. **Verify all four walls in one read-only probe (`preflight-app` ok, `titania` reads `app` `main`, `titania` blocked from `auth/` and `app` push, `oberon` blocked from `app.git`):**
-   `sudo -H -u titania /usr/local/gofrado-agy/preflight-app && ! sudo -H -u titania test -r /var/db/gofrado-agy/auth && ! sudo -H -u oberon test -r /var/db/gofrado-agy/mirrors/app.git && sudo -H -u titania sh -c '. /home/gofrado/.config/gofrado-channel/env && export GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0 GIT_CONFIG_KEY_1 GIT_CONFIG_VALUE_1 GIT_CONFIG_KEY_2 GIT_CONFIG_VALUE_2 && git ls-remote https://github.com/gofrado/app.git refs/heads/main && ! git push https://github.com/gofrado/app.git HEAD:refs/heads/piece/probe 2>/dev/null' && echo "PASS: Answer 487 read-only app mirror live"`
+8. **Write `/home/gofrado/.config/gofrado-channel/env` (`0600` `titania:titania`, unwatched by `agy_lasting_places.py`), preserving the unit's current `team`/`service`/`android` repos and product remotes while adding only `app` (no `glasses-bridge`) plus the poller-only `GIT_CONFIG_*` URL rewrite:**
+   `[ -d /home/gofrado/.config/gofrado-channel ] || sudo install -d -o titania -g titania -m 0700 /home/gofrado/.config/gofrado-channel && printf '%s\n' 'CHANNEL_PREFLIGHT_CMD=/usr/local/gofrado-agy/preflight-app' 'CHANNEL_LANE_REPOS="team service android app"' 'CHANNEL_PRODUCT_REMOTES="https://github.com/gofrado/service.git https://github.com/gofrado/android.git https://github.com/gofrado/app.git"' 'GIT_CONFIG_COUNT=3' 'GIT_CONFIG_KEY_0=url.file:///var/db/gofrado-agy/mirrors/app.git.insteadOf' 'GIT_CONFIG_VALUE_0=https://github.com/gofrado/app.git' 'GIT_CONFIG_KEY_1=url.disabled://read-only-app-mirror.pushInsteadOf' 'GIT_CONFIG_VALUE_1=https://github.com/gofrado/app.git' 'GIT_CONFIG_KEY_2=url.disabled://read-only-app-mirror.pushInsteadOf' 'GIT_CONFIG_VALUE_2=file:///var/db/gofrado-agy/mirrors/app.git' | sudo tee /home/gofrado/.config/gofrado-channel/env >/dev/null && sudo chown titania:titania /home/gofrado/.config/gofrado-channel/env && sudo /usr/bin/chmod 0600 /home/gofrado/.config/gofrado-channel/env`
+9. **Verify all four walls (`preflight-app` ok as `titania`, `auth/` closed to `titania`, `app.git` closed to `oberon`, `titania` reads `app` `main` and cannot push `app`):**
+   `sudo -H -u titania /usr/local/gofrado-agy/preflight-app && ! sudo -H -u titania test -r /var/db/gofrado-agy/auth && ! sudo -H -u oberon test -r /var/db/gofrado-agy/mirrors/app.git && sudo -H -u titania sh -c '. /home/gofrado/.config/gofrado-channel/env && export GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0 GIT_CONFIG_KEY_1 GIT_CONFIG_VALUE_1 GIT_CONFIG_KEY_2 GIT_CONFIG_VALUE_2 && git ls-remote https://github.com/gofrado/app.git refs/heads/main && ! git push https://github.com/gofrado/app.git HEAD:refs/heads/piece/probe 2>/dev/null' && echo "PASS: Answer 487 walls verified"`
+10. **Run one live `gofrado-channel-agy@1` worker tick as `titania` and print `systemctl --user status gofrado-channel-agy@1` confirming zero `"preflight failed"`:**
+    `sudo -H -u titania XDG_RUNTIME_DIR="/run/user/$(id -u titania)" systemctl --user start gofrado-channel-agy@1.service && sudo -H -u titania XDG_RUNTIME_DIR="/run/user/$(id -u titania)" systemctl --user status gofrado-channel-agy@1.service --no-pager -n 20 && ! sudo -H -u titania XDG_RUNTIME_DIR="/run/user/$(id -u titania)" journalctl --user -u gofrado-channel-agy@1.service -n 20 --no-pager | grep -q "preflight failed" && echo "PASS: agy@linux worker @1 ran cleanly with no preflight failure"`
 
 *(Note for `claude-lead` until Stage 3 `T-20` lands after `23:00`: queue `app` `review` and `signoff` pieces on `lane: "agy@linux"`, and keep `app` `check`/`build`/`fix` pieces explicitly on `lane: "agy@studio"` so Linux never claims a piece needing `xcodebuild`.)*
 
