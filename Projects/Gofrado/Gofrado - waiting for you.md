@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 21:10 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 21:35 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -17,6 +17,12 @@
 
 ## Ready for you now
 
+- [ ] **`chen ff service V-47`: the service 0.57.0** (E-101 to E-106, the vocabulary estimate; V-47's review passed at 21:17, a fast-forward, the full suite passes). Then deploy on the Mac; `GET /v1/state` shows 0.57.0. **Must try:**
+  - [ ] Add an outside test from the app; `ls -l` on the state folder's `vocab-anchors.json` reads `-rw-------`; the chart shows the new point beside your two
+  - [ ] The Words panel shows the estimate and its range; a book with a linked PDF already opened shows once on the record card
+  - [ ] `GET /v1/vocabulary` twice, a minute apart: the second reply's `range_basis` is "bootstrap", `range_age_s` about 60; `narrow` reads as one line
+  - [ ] A test from a public-domain book you have read, by title from Project Gutenberg (`GET /v1/vocabulary/book-test?title=…`): ten items, each with the book's own sentence; then a retake of the ordinary test shows no non-word from the last sitting
+  - [ ] With `GOFRADO_MODERN_LISTS_DIR` set to the v1.2 folder: `GET /v1/vocabulary` gives `lists` with `modern-en`, its first band's share not far below BNC/COCA's
 - [ ] **`chen ff app V-46`: the app 0.67.0, carrying 0.66.0** (V-45: the kinds chain O-901 to O-905 with their fixes; V-46: the space's keeper, C-103 and M-201 with their fixes, agy's level 3 review passed). V-46's review passed at 20:17, a fast-forward, 19,225 checks pass, four builds clean. Then install on the phone, iPad and Mac. **Must try for 0.67.0:**
   - [ ] Settings' version line reads 0.67.0
   - [ ] On the phone in "On my Mac", Home's "Cards due today" shows the space's count first (or "No cards yet."), then Anki's under "Anki" while the Mac is reachable; launched with the Mac away, the space's count alone
