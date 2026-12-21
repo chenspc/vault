@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 14:35 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 17:50 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -17,6 +17,25 @@
 
 ## Ready for you now
 
+- [ ] **`chen ff app V-45`: the app 0.66.0** (J-23: the kinds chain O-901 to O-905 with all their fixes, on 0.65.0; V-45's review passed at 17:38, a fast-forward, 19,173 checks pass, four builds clean). Then install on the phone and Mac. **Must try:**
+  - [ ] Settings' version line reads 0.66.0
+  - [ ] Remove a book. It is in Recently Deleted with 30 days left. Restore it: it is back with its stars.
+  - [ ] Remove an article: it is gone from the Articles shelf.
+  - [ ] Remove a book, then "Delete now" it in Recently Deleted: it moves to Hidden books.
+  - [ ] Add a book of the same title by hand: it shows on the shelf, and Hidden books no longer lists it.
+  - [ ] With the largest text size, open Library, then Hidden books: every word whole, and "Show again" under each book.
+  - [ ] On the phone's space: open a book, change its stars and its state, correct its author, and see no Mac button on the page.
+  - [ ] Mark an e-book from 0% to 12% on the bar and Save. On Home, Reading counts today, its line is "… · 0% to 12%", and no pages are added. Open the bar again: "You left this book at 12%".
+  - [ ] On an iPad (or the Duo opened wide), and on the Mac with the window widened: a book's e-book bar sits in the middle at a reading width, not edge to edge
+  - [ ] Open a book on the space, then Chapters. Photograph a contents page, and correct the proposal: change a title, delete a row, Undo.
+  - [ ] Take two contents photographs and tap Claude: the question says the photos go from this iPhone straight to Claude, with your own key, at most the cost shown (about $0.18 for two), no copy saved. Send: the list is replaced, and the call is in Settings → What Claude cost this month ("Contents pages read together"), under the figure shown
+  - [ ] On the space, with "Let Claude read again without asking" on in your Mac's mode: Chapters, then Photos with two pages. The question comes first, and nothing is sent until you tap "Send the photos".
+  - [ ] Type a page number under "Which chapter is a page in?" and tap Find: the chapter, its pages and how many are left.
+  - [ ] A book's Chapters on the space: the two footers say the list is saved on this iPhone and a photo's text stays here.
+  - [ ] Characters on a book's page: add a made-up character with a sentence; open them, add another name, Save; add a character by that name with a new sentence: the editor opens on them, the sentence under "Met again".
+  - [ ] Open a person and type a passage under "Met them again?" (now at the top), then Save: "met again once", and the passage is under "Met again". On the iPad too, tapping Save without putting the keyboard away.
+  - [ ] Ask Claude to write a character's note (your key), read it, Save: the note is under their name, and the footer says Claude wrote it.
+  - [ ] Set two chapters: the cast is grouped by chapter, the one with no place last. On the iPad, the cast is as narrow as the book's page.
 - [x] `chen ff app V-44`: app 0.65.0 on `main` (done by 14:20). Must try: Settings reads 0.65.0; the meanings try-out counts the first card and the new one, not the one taken back
 - [ ] `chen cc`: the new Command Centre (T-16-fix-1 passed Claude's check at 02:33; it reloads only the Command Centre)
 - [ ] **T-15's Claude half on `uranus`**, if not yet done (claude@linux free when no Claude turn runs): as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
