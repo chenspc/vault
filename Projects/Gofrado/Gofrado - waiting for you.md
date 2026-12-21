@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 21:35 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 22:05 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -65,6 +65,8 @@ Nothing of the run is touched by these once 23:00 has passed; each line on its o
 - [ ] **Answer 487, agy's read-only app copy on `uranus`:** the steps under "Yours when they are ready"
 - [ ] **T-15's Claude half on `uranus`**, if not done: as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
 - [ ] Then, with the lead: the clean-up's stage 2 design (names and debt; agy's half is in `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md`), and P6's first Studio room as a channel worker
+
+**Ready to join after the run:** H-105 (with fix-1 and fix-2) and H-203 (with fix-1), both confirmed by agy's level 3 reviews (21:16 and 21:53); their join onto `main` meets production files (Dropbox sign-in, the log, the picture map), so it gets a careful brief tomorrow, not a rushed one tonight.
 
 **Owed after the run (the leads queue them):** agy's level 3 reviews of the O-603 chain, the bookcases (O-912 to O-914 with their fixes), D-101, N-101 and R-101, and W-102 and W-103; then their joins on `main`.
 
