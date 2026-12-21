@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 06:12 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 07:40 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -17,13 +17,15 @@
 
 ## Ready for you now
 
+- [ ] **`chen ff app V-44`: the app 0.65.0** (J-22, the four chains C-107, K-404, O-801 and H-101 on `main`; V-44's review passed at 07:14, a fast-forward, 18,167 checks pass, four builds clean). Then install it on the phone and Mac. **Must try:**
+  - [ ] Settings' version line reads 0.65.0
+  - [ ] Review → "Try answering your cards by meanings": answer two cards, take the last back, close with ✕; open the try-out again and answer one more. At the end, "Every sitting so far" counts the first card and the new one, not the one taken back
 - [ ] `chen cc`: the new Command Centre (T-16-fix-1 passed Claude's check at 02:33; it reloads only the Command Centre)
 - [ ] **T-15's Claude half on `uranus`**, if not yet done (claude@linux free when no Claude turn runs): as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
 
 ## Yours when they are ready (the lead tells you)
 
 - [ ] **Answer 487, agy's read-only app copy on `uranus`** (after 23:00, or when no agy@linux turn runs): steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1, checked by the Claude lead (PR #89); for step 10, instead of `start`, after the next tick: `sudo -H -u titania XDG_RUNTIME_DIR="/run/user/$(id -u titania)" journalctl --user -u gofrado-channel-agy@1.service -n 20 --no-pager | grep -c "preflight failed"` (should print 0)
-- [ ] `chen ff app V-44`: the app 0.65.0 (J-22's and V-44's reviews first), with its Must try
 - [ ] Android A-408 (#339): its check by agy, then the merge
 
 ## For agy's MacBook chat
