@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 20:45 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 21:10 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -50,6 +50,17 @@
 
 - [ ] **Answer 487, agy's read-only app copy on `uranus`** (after 23:00, or when no agy@linux turn runs): steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1, checked by the Claude lead (PR #89); for step 10, instead of `start`, after the next tick: `sudo -H -u titania XDG_RUNTIME_DIR="/run/user/$(id -u titania)" journalctl --user -u gofrado-channel-agy@1.service -n 20 --no-pager | grep -c "preflight failed"` (should print 0)
 - [ ] Android A-408 (#339): its check by agy, then the merge
+
+## After the run ends (23:00 on 21 December)
+
+Nothing of the run is touched by these once 23:00 has passed; each line on its own, on the machine named.
+- [ ] **The Studio's old simulators** (174 GB; the rooms remake theirs), as you on the Studio: `sudo -u celebrimbor -H xcrun simctl shutdown all`, then `sudo -u celebrimbor -H xcrun simctl delete all`, then `df -k /System/Volumes/Data | tail -1`
+- [ ] **The Studio's caches** (33 GB): look first, `sudo du -sh /Users/celebrimbor/Library/Caches/* 2>/dev/null | sort -h | tail -8`, and send the lead the lines; it says which may go
+- [ ] **Answer 487, agy's read-only app copy on `uranus`:** the steps under "Yours when they are ready"
+- [ ] **T-15's Claude half on `uranus`**, if not done: as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
+- [ ] Then, with the lead: the clean-up's stage 2 design (names and debt; agy's half is in `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md`), and P6's first Studio room as a channel worker
+
+**Owed after the run (the leads queue them):** agy's level 3 reviews of the O-603 chain, the bookcases (O-912 to O-914 with their fixes), D-101, N-101 and R-101, and W-102 and W-103; then their joins on `main`.
 
 ## For agy's MacBook chat
 
