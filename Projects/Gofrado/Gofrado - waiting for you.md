@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 03:45 UTC, by the Claude lead==
+==Last brought up to date: 21 December 2026, 04:10 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -22,12 +22,13 @@
 
 ## Yours when they are ready (the lead tells you)
 
+- [ ] **Answer 487, agy's read-only app copy on `uranus`** (after 23:00, or when no agy@linux turn runs): steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1, checked by the Claude lead (PR #89); for step 10, instead of `start`, after the next tick: `sudo -H -u titania XDG_RUNTIME_DIR="/run/user/$(id -u titania)" journalctl --user -u gofrado-channel-agy@1.service -n 20 --no-pager | grep -c "preflight failed"` (should print 0)
 - [ ] `chen ff app V-44`: the app 0.65.0 (J-22's and V-44's reviews first), with its Must try
 - [ ] Android A-408 (#339): its check by agy, then the merge
 
 ## For agy's MacBook chat
 
-- [ ] The lead's 03:25 paste, if not yet sent (BD-01 settled by #354; answer 487's steps; agy's half of the clean-up's stage 2; the Studio's simulator copies)
+- [ ] Nothing waiting (04:08: agy's #89 checked and merged)
 
 ## When you like (no rush)
 
