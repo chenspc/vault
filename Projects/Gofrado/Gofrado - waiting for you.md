@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 22 December 2026, 13:35 UTC, by the Claude lead==
+==Last brought up to date: 22 December 2026, 15:53 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -17,7 +17,9 @@
 
 ## Ready for you now
 
-- [ ] **Run 33: `chen pollers status`**, the Claude lines: T-17 (`site` in the channel and in `chen`) has been unclaimed on claude@linux since 06:05
+- [x] **Run 33: `gofrado/site`**: the ruleset, both Linux tokens, and the Linux steps 1 to 5 (15:52, PASS); agy@linux's lane hold from agy's own update cleared (answers 497 to 499 at 15:27 to 15:47)
+- [x] **Run 33: U-1 Anki on `uranus`**, sections 1 to 8 and the checks (15:40); left: the reboot check, and section 9 after C-95 ships (J-31)
+- [x] **Run 33: `chen pollers status`** (13:50: the Linux Claude sign-in was out of date until 13:51; T-17 claimed 14:01, built, on PR #92), the Claude lines: T-17 (`site` in the channel and in `chen`) has been unclaimed on claude@linux since 06:05
 - [x] **Run 33: the Dropbox footer for J-25** (answer 496 at 13:34: the lead's words): yes to the lead's words ("Keep in step saves your space in your Dropbox. Gofrado also reads what your Mac leaves there: its word list, the day's plan, notifications and visuals. The sign-in stays in this iPhone's keychain only."), or your own
 - [ ] **Run 33: the runner's start limit to 200**, restarted only when every room is idle (Ctrl-C stops sessions under way)
 - [x] **`chen ff service V-47`: the service 0.57.0** (E-101 to E-106, the vocabulary estimate; V-47's review passed at 21:17, a fast-forward, the full suite passes). Then deploy on the Mac; `GET /v1/state` shows 0.57.0. **Must try:**
@@ -52,8 +54,8 @@
   - [ ] Ask Claude to write a character's note (your key), read it, Save: the note is under their name, and the footer says Claude wrote it.
   - [ ] Set two chapters: the cast is grouped by chapter, the one with no place last. On the iPad, the cast is as narrow as the book's page.
 - [x] `chen ff app V-44`: app 0.65.0 on `main` (done by 14:20). Must try: Settings reads 0.65.0; the meanings try-out counts the first card and the new one, not the one taken back
-- [ ] `chen cc`: the new Command Centre (T-16-fix-1 passed Claude's check at 02:33; it reloads only the Command Centre)
-- [ ] **T-15's Claude half on `uranus`**, if not yet done (claude@linux free when no Claude turn runs): as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
+- [x] `chen cc` (done by Chen, 15:54 on 22 December): the new Command Centre (T-16-fix-1 passed Claude's check at 02:33; it reloads only the Command Centre)
+- [x] **T-15's Claude half on `uranus`** (done: Claude on Linux claimed and built T-17 at 14:01, its two workers' timers active), if not yet done (claude@linux free when no Claude turn runs): as `oberon`, `systemctl --user is-active gofrado-channel-claude.service` (`inactive`), then `sh ~/channel/bin/tools/channel-systemd/install.sh workers claude 2`
 
 ## Yours when they are ready (the lead tells you)
 
