@@ -3,22 +3,53 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 22 December 2026, 16:25 UTC, by the Claude lead==
+==Last brought up to date: 22 December 2026, 21:31 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 33 runs until 23:00 on 22 December** (started 05:43)
-- **Joined and passed, for tomorrow's 07:00 release train:** J-26 (the O-603 reading card), J-27 (the bookcases, readings as the fifth migration), J-28 (one Claude permit and the waiting-words move), J-29 (D-101 to R-101 on J-27)
-- **Building or being checked:** J-30 (the reading line O-701 to O-705 with the one-Dropbox sign-in) and J-30-fix-1 (the footer says "notes"), J-31 (C-95, "Anki on another computer"), M-202-fix-4 (the one Settings), C-111 (the Mac takes the reading day), T-18 (agy@studio's busy check)
-- **Then:** J-25 (H-105 and H-203) on J-30, O-706 on J-30, and one combining join for the train
-- **Decided today:** answers 495 to 500 (site in the tools; the footer, then "notes"; U-1's port left to the pairing code; T-18 built with agy's changes)
-- **Done by you today:** the website's repository and its Linux steps; U-1 sections 1 to 8 and its checks; the Linux sign-in; `chen cc`; T-17 merged (#92); agy@linux's lane hold cleared
+- **Run 33 runs until 23:00 on 22 December** (started 05:43); no new pieces after 22:00
+- **For tomorrow's 07:00 release train:** J-32, the one join carrying today's work (J-25 to J-31 and their fixes; O-706 is left out), **passed its review** at 20:59 (21,777 checks, four builds clean, 47 pictures, 5 of 6 faults caught; the one missed is J-25's own gap, now Z-218)
+- **Building or being checked:** M-202-fix-7 (one export path), O-706-fix-1 (a refused word set aside), Z-214 (Swift reads only ASCII time digits): their checks; Z-215 to Z-217 (three small checks-only debts)
+- **The channel:** T-25 (P6-a) merged by you at 21:03; A-417, the first level 3 build in the channel, queued on agy@linux; the rules in force, draft 4, in agy's re-check; C-111-fix-3 passed by agy
+- **Decided today:** answers 495 to 507 (site in the tools; the footer, then "notes"; U-1's port left as it is; T-18 with agy's changes; the team branch road for both families; P6's caps, cutover and walls; three Claude workers on Linux; level 3 in the channel)
+- **Done by you today:** T-24's three Claude timers on Linux (checked 21:48); the website's repository and its Linux steps; U-1 sections 1 to 8 and its checks; `chen cc`; merges of team #92, #95, #96, #97 and android #356 to #359; `chen update` and `chen pollers`
 
 ## Yours soon (the lead tells you when)
 
-- [ ] **T-18's merge and one reinstall:** `chen merge team <N>` once agy's check passes, then agy@studio's launchd job reinstalled when no agy turn runs (the line comes with it)
-- [ ] **Tomorrow, the 07:00 release train:** `chen ff app <V>` for the one release carrying today's joins, then its **Must try** on the phone, the iPad and the Mac
+- [x] **`chen merge team 98`** (T-25), then `chen update` and `chen pollers`: ready now
+- [ ] **agy@studio's job reinstalled (T-18), as `talion`:** the install's pre-flight fails only on agy's sign-in (21:44 to 21:47 tried over SSH); agy-lead is asked where agy keeps its sign-in and whether it lapsed (`letters/2026-12-22-talion-agy-sign-in-claude.md`). Then: install from a Terminal in `talion`'s own desktop session, or answer 332's choice. Not `agy login`
+- [ ] **`chen merge team 93`** (the rules in force) once agy passes draft 4
+- [ ] **Tomorrow, 07:00:** `chen ff app J-32`, then its Must try below on the phone, the iPad and the Mac
+- [ ] **Tomorrow, after the app:** `chen ff service C-111` (C-109 to C-111, the Mac takes the reading day; passed by agy at level 3, 20:42; it fast-forwards service `main`, 22 commits)
 - [ ] **U-1 section 9 (the phone):** after that release puts C-95's setting on your phone: [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]], about five minutes
+
+## Must try in J-32 (tomorrow's release, 0.67.x)
+
+### On install (first open after 0.67.0)
+- [ ] With a space with a few records and iCloud in step: install. Books, shelves and rule shelves all there; iCloud stays in step without sending everything again (J-27, J-29)
+- [ ] With "Never ask" in "On my Mac" and words waiting for the Mac: open the new build. The space's Claude switch reads off, the words are in Captured words once; open again, nothing moves twice and no second prompt (J-28)
+
+### Home, the bell, Notes
+- [ ] Mac in reach and away: "Today's reading" card. Choose other articles, read one, write its line; the count says one more counts the day for News (J-26)
+- [ ] Dropbox signed in under Keep in step, Mac away: Home shows "As your Mac left it …" (J-25)
+- [ ] Mac away: the bell's inbox shows the Mac's notifications from its copy in Dropbox (J-25)
+- [ ] Mac away: Notes lists the Mac's visuals; a downloaded one opens; an online-only one says "Not downloaded on your Mac" (J-25)
+
+### Library and the space's Settings
+- [ ] Make a bookcase, rename it, give it a colour; close and reopen the app: it is still there (J-27)
+- [ ] "Find the day's articles" stands between Open Library and Dropbox; under Dropbox come "Your Mac's word list" and the band, then Google Drive and Keep in step (J-26, J-30)
+- [ ] Sign in to Dropbox once: the word list reads through that sign-in, with no second sign-in (J-30)
+- [ ] Sign out: Keep in step through Dropbox stops, and the word list no longer reads from Dropbox (J-30)
+- [ ] The Dropbox footer, on the iPhone and on the iPad ("this iPad's"), says "notes" (J-30, answer 499)
+- [ ] Export the space: it finishes, and `space.json` ends with `entry_mentions` (J-29)
+- [ ] Switch "On my Mac" to "On this iPhone": the copies are asked for at once (J-25)
+
+### Anki on another computer (J-31): this is U-1 section 9
+- [ ] Follow [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]] section 9: the pairing code seen only in your own terminal as `puck`, never in a chat or a note; Settings → Anki on another computer, then Save: "Set: a review asks the other computer."
+- [ ] Mac off: Review → Decks → Review by meanings. It syncs, cards come, answers land; after its sync the Mac's Anki shows them
+- [ ] Mac on: that sitting's answers do not go to the Mac's Anki directly
+- [ ] The row "Try answering your cards by meanings" still opens the space's try-out
+- [ ] Try later: Save shows "Set" straight away and the page does not jump to its top (the one flaky list)
 
 ## Must try from the last releases (when you use the app)
 
@@ -37,7 +68,7 @@ The releases are on your devices; these are the tries their reviews asked for. U
   - [ ] Your streak's first day: if the phone had no space before, the space starts today; if it had one, its first day is unchanged. Switch "On my Mac" → "On this iPhone" → back: the same space, thoughts and first day
   - [ ] **H** (phone, iPad and a real place): with Keep in step on, phone in "On my Mac", answer a card on the iPad; open the phone: within a minute Home's due card counts one fewer. And the other way: answer on the phone, wait 5 s, open the iPad: the answer shows
   **Must try for 0.66.0 (its version line aside):**
-  - [ ] Settings' version line reads 0.66.0
+  - [x] Settings' version line reads 0.66.0
   - [ ] Remove a book. It is in Recently Deleted with 30 days left. Restore it: it is back with its stars.
   - [ ] Remove an article: it is gone from the Articles shelf.
   - [ ] Remove a book, then "Delete now" it in Recently Deleted: it moves to Hidden books.
