@@ -3,25 +3,26 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 21 December 2026, 23:10 UTC, by the Claude lead==
+==Last brought up to date: 22 December 2026, 00:55 UTC, by the Claude lead==
 
 ## Where the run stands
 
 - **Run 32 ended at 23:00 on 21 December** (the runner started nothing after it; `# END RUN 32` in `runs/queue.txt`)
 - **Shipped:** app 0.65.0 (V-44: the four app chains C-107, K-404, O-801, H-101); android A-403 and A-404 with their fixes (#354), A-412 with its fix
 - **Ready for you:** app 0.67.0 (V-46, carrying 0.66.0's kinds chain and the space's sync keeper) and service 0.57.0 (V-47, the vocabulary estimate E-101 to E-106), below
-- **Decided:** answers 480 to 490 (the architecture after Lex Fridman #507, the five rule changes in agy's wording, 362's freeze superseded)
-- **Owed (the leads, after the run):** the join of H-105 and H-203 (agy confirmed both); agy's level 3 reviews, then joins, of the O-603 chain, the bookcases O-912 to O-914, D-101, N-101 and R-101, and W-102 and W-103; W-103's Safari question (yours); the clean-up's stage 2 design with agy; P6's first Studio room as a channel worker
+- **Done by you (00:45 on 22 December):** app 0.67.0 and service 0.57.0 updated
+- **Decided:** answers 491 to 494 at 00:47 (W-103's links: tap only; the names table; the Unix users stay; run 33 tomorrow morning). Answers 480 to 490 (the architecture after Lex Fridman #507, the five rule changes in agy's wording, 362's freeze superseded)
+- **Owed (the leads, after the run):** the join of H-105 and H-203 (agy confirmed both); agy's level 3 reviews, then joins, of the O-603 chain, the bookcases O-912 to O-914, D-101, N-101 and R-101, and W-102 and W-103; the clean-up's stage 2 design with agy; P6's first Studio room as a channel worker
 
 ## Ready for you now
 
-- [ ] **`chen ff service V-47`: the service 0.57.0** (E-101 to E-106, the vocabulary estimate; V-47's review passed at 21:17, a fast-forward, the full suite passes). Then deploy on the Mac; `GET /v1/state` shows 0.57.0. **Must try:**
+- [x] **`chen ff service V-47`: the service 0.57.0** (E-101 to E-106, the vocabulary estimate; V-47's review passed at 21:17, a fast-forward, the full suite passes). Then deploy on the Mac; `GET /v1/state` shows 0.57.0. **Must try:**
   - [ ] Add an outside test from the app; `ls -l` on the state folder's `vocab-anchors.json` reads `-rw-------`; the chart shows the new point beside your two
   - [ ] The Words panel shows the estimate and its range; a book with a linked PDF already opened shows once on the record card
   - [ ] `GET /v1/vocabulary` twice, a minute apart: the second reply's `range_basis` is "bootstrap", `range_age_s` about 60; `narrow` reads as one line
   - [ ] A test from a public-domain book you have read, by title from Project Gutenberg (`GET /v1/vocabulary/book-test?title=…`): ten items, each with the book's own sentence; then a retake of the ordinary test shows no non-word from the last sitting
   - [ ] With `GOFRADO_MODERN_LISTS_DIR` set to the v1.2 folder: `GET /v1/vocabulary` gives `lists` with `modern-en`, its first band's share not far below BNC/COCA's
-- [ ] **`chen ff app V-46`: the app 0.67.0, carrying 0.66.0** (V-45: the kinds chain O-901 to O-905 with their fixes; V-46: the space's keeper, C-103 and M-201 with their fixes, agy's level 3 review passed). V-46's review passed at 20:17, a fast-forward, 19,225 checks pass, four builds clean. Then install on the phone, iPad and Mac. **Must try for 0.67.0:**
+- [x] **`chen ff app V-46`: the app 0.67.0, carrying 0.66.0** (V-45: the kinds chain O-901 to O-905 with their fixes; V-46: the space's keeper, C-103 and M-201 with their fixes, agy's level 3 review passed). V-46's review passed at 20:17, a fast-forward, 19,225 checks pass, four builds clean. Then install on the phone, iPad and Mac. **Must try for 0.67.0:**
   - [ ] Settings' version line reads 0.67.0
   - [ ] On the phone in "On my Mac", Home's "Cards due today" shows the space's count first (or "No cards yet."), then Anki's under "Anki" while the Mac is reachable; launched with the Mac away, the space's count alone
   - [ ] "On this iPhone" Home: the same card under the streaks card, with the space's count. The Mac app's Home: Anki's count alone
