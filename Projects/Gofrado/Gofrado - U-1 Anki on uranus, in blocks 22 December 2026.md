@@ -63,40 +63,40 @@ echo "$XDG_RUNTIME_DIR"; stat -c '%a' ~/.Xauthority; xauth -f ~/.Xauthority list
 
 ## 4. Anki `[puck]`
 
-- [ ] Find the Linux launcher's link on apps.ankiweb.net (26.11, named `anki-launcher-<VERSION>-linux.tar.zst`), then run, with the link in place of `<TARBALL_URL>`:
+- [x] Find the Linux launcher's link on apps.ankiweb.net (26.11, named `anki-launcher-<VERSION>-linux.tar.zst`), then run, with the link in place of `<TARBALL_URL>`:
 ```
 mkdir -p ~/Downloads ~/anki-launcher && curl -fLo ~/Downloads/anki.tar.zst '<TARBALL_URL>' && sha256sum ~/Downloads/anki.tar.zst && tar --zstd -xf ~/Downloads/anki.tar.zst -C ~/anki-launcher --strip-components=1 && echo "unpacked"
 ```
   Compare the printed sum with the release page's, if it gives one
-- [ ] The first run, by hand. It stays running; leave this shell alone:
+- [x] The first run, by hand. It stays running; leave this shell alone:
 ```
 DISPLAY=:17 XAUTHORITY=~/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London ~/anki-launcher/anki
 ```
 
 ## 5. Your sign-in, once, through the viewer
 
-- [ ] **`[puck]`, a second `puck` shell** (`cd / && sudo -iu puck`). The first line asks a one-time password; the second waits until you disconnect:
+- [x] **`[puck]`, a second `puck` shell** (`cd / && sudo -iu puck`). The first line asks a one-time password; the second waits until you disconnect:
 ```
 x11vnc -storepasswd
 x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once -shared
 ```
   If the window drops (a Cmd key in Screen Sharing can close it) and you need to reconnect, Ctrl-C the viewer and run it with `-forever -shared` in place of `-once -shared`; stop it with Ctrl-C once Anki is shut. Inside the window, type by hand and use the mouse: no Cmd keys
-- [ ] **`[Mac]`**, a Terminal tab that stays open (the tunnel), then a second tab:
+- [x] **`[Mac]`**, a Terminal tab that stays open (the tunnel), then a second tab:
 ```
 ssh -L 5917:127.0.0.1:5917 <URANUS>
 ```
 ```
 open vnc://127.0.0.1:5917
 ```
-- [ ] In Anki's window, in this order:
-  - [ ] Finish the first-run dialog
-  - [ ] **Tools → Add-ons → Get Add-ons**, code `2055492159` (AnkiConnect). **Do not restart** when it asks. Check: listed under Add-ons
-  - [ ] **Sync**, sign in to AnkiWeb (the password only there). If asked: **Download from AnkiWeb, never Upload**. Check: your decks, as on the Mac
-  - [ ] **Preferences → Syncing**: sync on profile open/close on, sync media on
-  - [ ] **Help → About**: 26.11 (if not, tell the lead: O-808 waits for it)
-  - [ ] **File → Exit**, and wait for the first `puck` shell to return to its prompt (the close sync)
-- [ ] Close Screen Sharing and end the Mac's `ssh -L` tab
-- [ ] **`[puck]`**:
+- [x] In Anki's window, in this order:
+  - [x] Finish the first-run dialog
+  - [x] **Tools → Add-ons → Get Add-ons**, code `2055492159` (AnkiConnect). **Do not restart** when it asks. Check: listed under Add-ons
+  - [x] **Sync**, sign in to AnkiWeb (the password only there). If asked: **Download from AnkiWeb, never Upload**. Check: your decks, as on the Mac
+  - [x] **Preferences → Syncing**: sync on profile open/close on, sync media on
+  - [x] **Help → About**: 26.11 (if not, tell the lead: O-808 waits for it)
+  - [x] **File → Exit**, and wait for the first `puck` shell to return to its prompt (the close sync)
+- [x] Close Screen Sharing and end the Mac's `ssh -L` tab
+- [x] **`[puck]`**:
 ```
 rm -f ~/.vnc/passwd; pgrep -u puck -f 'x11vnc|anki' || echo "nothing running"
 ```
@@ -104,7 +104,7 @@ rm -f ~/.vnc/passwd; pgrep -u puck -f 'x11vnc|anki' || echo "nothing running"
 
 ## 6. The env file and the key `[puck]`
 
-- [ ] Run (the secrets go straight into the file and are never printed):
+- [x] Run (the secrets go straight into the file and are never printed):
 ```
 mkdir -p -m 700 ~/.config/gofrado-service && install -m 600 /dev/null ~/.config/gofrado-service/env
 echo GOFRADO_SERVICE_MODE=anki >> ~/.config/gofrado-service/env
@@ -114,7 +114,7 @@ echo "GOFRADO_HOST=127.0.0.1" >> ~/.config/gofrado-service/env
 echo GOFRADO_PORT=8787 >> ~/.config/gofrado-service/env
 python3 -c "import json,os,pathlib as P;h=P.Path.home();k=[l.split('=',1)[1] for l in (h/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_ANKI_KEY=')][0];p=h/'.local/share/Anki2/addons21/2055492159/meta.json';assert p.is_file(),'install 2055492159 in section 5 first';m=json.loads(p.read_text());c=m.get('config') or {};c.update(apiKey=k,apiLogPath=None,webBindAddress='127.0.0.1',webBindPort=8765,webCorsOriginList=[]);m['config']=c;p.write_text(json.dumps(m));os.chmod(p,0o600)"
 ```
-- [ ] Check:
+- [x] Check:
 ```
 cut -d= -f1 ~/.config/gofrado-service/env; stat -c '%a' ~/.local/share/Anki2/addons21/2055492159/meta.json
 ```
@@ -122,32 +122,34 @@ cut -d= -f1 ~/.config/gofrado-service/env; stat -c '%a' ~/.local/share/Anki2/add
 
 ## 7. Anki and the service as user services
 
-- [ ] **`[puck]`**, the Anki unit, `uv` and Python 3.13:
+- [x] **`[puck]`**, the Anki unit, `uv` and Python 3.13:
 ```
 printf '%s\n' '[Unit]' 'Description=Anki on :17' 'BindsTo=anki-display.service' 'After=anki-display.service' '[Service]' 'Environment=DISPLAY=:17 XAUTHORITY=%h/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London' 'ExecStart=%h/anki-launcher/anki' 'Restart=always' 'RestartSec=10' 'KillSignal=SIGTERM' 'TimeoutStopSec=30' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki.service
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service
 ```
-- [ ] **`[Mac]`**, the service's code (from your clone's `main`, which holds B-180):
+- [x] **`[Mac]`**, the service's code (from your clone's `main`, which holds B-180):
 ```
 git -C <SERVICE_CLONE> fetch -q origin && git -C <SERVICE_CLONE> archive --format=tar.gz -o ~/service.tgz origin/main && scp ~/service.tgz <URANUS>:~/service.tgz && rm -f ~/service.tgz
 ```
-- [ ] **`[chen]`**:
+- [x] **`[chen]`**:
 ```
 sudo install -o puck -g puck -m 600 ~/service.tgz /home/puck/service.tgz && rm -f ~/service.tgz
 ```
-- [ ] **`[puck]`**, install it and start both services:
+- [x] **`[puck]`**, install it and start both services:
 ```
 mkdir -p ~/src/service && tar xzf ~/service.tgz -C ~/src/service && rm -f ~/service.tgz
 ~/.local/bin/uv pip install --python ~/.venvs/duo-service/bin/python ~/src/service
 printf '%s\n' '[Unit]' 'Description=Gofrado service, Anki only' 'Wants=anki.service' 'After=anki.service' '[Service]' 'Environment=TZ=Europe/London PYTHONUNBUFFERED=1' 'ExecStart=%h/.venvs/duo-service/bin/python -m duo_service' 'WorkingDirectory=%h' 'Restart=on-failure' 'RestartSec=3' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/gofrado-anki-service.service
 systemctl --user daemon-reload && systemctl --user enable --now anki gofrado-anki-service
 ```
-- [ ] Check:
+- [x] Check:
 ```
 ~/.venvs/duo-service/bin/python -c 'import duo_service;print(duo_service.__version__)'; systemctl --user is-active anki gofrado-anki-service; journalctl --user -u gofrado-anki-service -n 20 --no-pager | grep -i "service mode"
 ```
   Expect: `0.57.0`; `active` twice; "service mode: Anki only (the sitting's routes alone)"
+
+**Sections 4 to 7 done by Chen, 22 December 2026, 15:15 UTC: Anki 26.11, the service 0.57.0, both units active, "service mode: Anki only".**
 
 ## 8. The address
 

@@ -315,12 +315,12 @@ puck@uranus:~$ stat -c '%a' ~/.local/share/Anki2/addons21/2055492159/meta.json
 - [x] `curl -LsSf https://astral.sh/uv/install.sh | sh`: `uv`, as for `oberon` (T-9)
 - [x] `~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service`: Python 3.13 (the system's is 3.10)
 - [x] **Decided (a), after `chen ff service B-180-fix-3` has put B-180 on `main`:** `puck` has no GitHub access. (a) a `git archive` copy over `scp`, staged through home folders, never `/tmp`, in the three steps below; (b) a read-only deploy key for `puck`. **Suggest (a)**
-- [ ] On the Mac: `git -C <SERVICE_CLONE> archive --format=tar.gz -o ~/service.tgz main && scp ~/service.tgz <URANUS>:~/service.tgz && rm -f ~/service.tgz`
-- [ ] **[sudo]** `sudo install -o puck -g puck -m 600 ~/service.tgz /home/puck/service.tgz && rm -f ~/service.tgz`
-- [ ] `mkdir -p ~/src/service && tar xzf ~/service.tgz -C ~/src/service && rm -f ~/service.tgz`
-- [ ] `~/.local/bin/uv pip install --python ~/.venvs/duo-service/bin/python ~/src/service`. Check: `~/.venvs/duo-service/bin/python -c 'import duo_service;print(duo_service.__version__)'`
-- [ ] `printf '%s\n' '[Unit]' 'Description=Gofrado service, Anki only' 'Wants=anki.service' 'After=anki.service' '[Service]' 'Environment=TZ=Europe/London PYTHONUNBUFFERED=1' 'ExecStart=%h/.venvs/duo-service/bin/python -m duo_service' 'WorkingDirectory=%h' 'Restart=on-failure' 'RestartSec=3' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/gofrado-anki-service.service`: it reads the env file itself; no secret in the unit
-- [ ] `systemctl --user daemon-reload && systemctl --user enable --now anki gofrado-anki-service`. Check: `systemctl --user is-active anki gofrado-anki-service` gives `active` twice; `journalctl --user -u gofrado-anki-service -n 20` shows "service mode: Anki only (the sitting's routes alone)"
+- [x] On the Mac: `git -C <SERVICE_CLONE> archive --format=tar.gz -o ~/service.tgz main && scp ~/service.tgz <URANUS>:~/service.tgz && rm -f ~/service.tgz`
+- [x] **[sudo]** `sudo install -o puck -g puck -m 600 ~/service.tgz /home/puck/service.tgz && rm -f ~/service.tgz`
+- [x] `mkdir -p ~/src/service && tar xzf ~/service.tgz -C ~/src/service && rm -f ~/service.tgz`
+- [x] `~/.local/bin/uv pip install --python ~/.venvs/duo-service/bin/python ~/src/service`. Check: `~/.venvs/duo-service/bin/python -c 'import duo_service;print(duo_service.__version__)'`
+- [x] `printf '%s\n' '[Unit]' 'Description=Gofrado service, Anki only' 'Wants=anki.service' 'After=anki.service' '[Service]' 'Environment=TZ=Europe/London PYTHONUNBUFFERED=1' 'ExecStart=%h/.venvs/duo-service/bin/python -m duo_service' 'WorkingDirectory=%h' 'Restart=on-failure' 'RestartSec=3' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/gofrado-anki-service.service`: it reads the env file itself; no secret in the unit
+- [x] `systemctl --user daemon-reload && systemctl --user enable --now anki gofrado-anki-service`. Check: `systemctl --user is-active anki gofrado-anki-service` gives `active` twice; `journalctl --user -u gofrado-anki-service -n 20` shows "service mode: Anki only (the sitting's routes alone)"
 
 ```
 puck@uranus:~$ printf '%s\n' '[Unit]' 'Description=Anki on :17' 'BindsTo=anki-display.service' 'After=anki-display.service' '[Service]' 'Environment=DISPLAY=:17 XAUTHORITY=%h/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London' 'ExecStart=%h/anki-launcher/anki' 'Restart=always' 'RestartSec=10' 'KillSignal=SIGTERM' 'TimeoutStopSec=30' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki.service
@@ -346,6 +346,8 @@ Creating virtual environment at: .venvs/duo-service
 Activate with: source .venvs/duo-service/bin/activate
 puck@uranus:~$
 ```
+**Sections 4 to 7 done by Chen, 22 December 2026, 15:15 UTC: Anki 26.11, the service 0.57.0, both units active, "service mode: Anki only".**
+
 ## 8. The address (`tailscale serve`)
 
 - [ ] **Tailscale's ACL** (admin console), before anything is served: `uranus` port 443 from your phone and iPad only
