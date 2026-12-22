@@ -153,20 +153,22 @@ systemctl --user daemon-reload && systemctl --user enable --now anki gofrado-ank
 
 ## 8. The address
 
-**Chen's choice (answer 497, 22 December 2026, 15:27 UTC): (b).** The tailnet keeps its allow-all rule for now, so the grant "phone and iPad → uranus tcp:443" (made 15:2x) restricts nothing yet. `uranus` itself refuses port 443 over Tailscale from any device but the phone and iPad: a second nft table, `gofrado_anki_in` in `/etc/gofrado-anki/anki-tailnet-in.nft` (the devices' addresses only there, never in a note), loaded by `gofrado-anki-nft.service` beside the loopback wall. The Mac's `curl … /health` after `tailscale serve` is the test that it works. Replacing the allow-all with narrow rules (a) is in the clean-up.
-- [ ] **[chen]** the `gofrado_anki_in` table and the unit's two lines, as in the lead's message of 15:26; Check: `sudo nft list table inet gofrado_anki_in | grep -c reject` gives `2`
+**Chen's choice (answer 498, 22 December 2026, 15:32 UTC, superseding 497):** no extra wall for port 443. The tailnet keeps its allow-all rule; any device on it can reach the service's door, which still needs the pairing code. `/etc/gofrado-anki/anki-tailnet-in.nft` is removed; the loopback wall stays as it is. In "Check it works", the three 443 lines now read `OPEN` (the tailnet route), and the Mac's `curl … /health` after `tailscale serve` succeeds: both expected.
+- [x] **[chen]** `sudo rm -f /etc/gofrado-anki/anki-tailnet-in.nft` (the half-made file; nothing was loaded)
 
-- [ ] **Tailscale's admin console first:** an ACL rule, `uranus` port 443 from your phone and iPad only
-- [ ] **`[chen]`**:
+- [x] **Tailscale's admin console first:** an ACL rule, `uranus` port 443 from your phone and iPad only
+- [x] **`[chen]`**:
 ```
 sudo tailscale serve --bg 8787 && tailscale serve status
 ```
   Expect: `https://<URANUS_TAILNET_NAME>` → `http://127.0.0.1:8787`
-- [ ] **`[Mac]`**: `curl -m 3 https://<URANUS_TAILNET_NAME>/health` fails (the ACL keeps the Mac out)
+- [x] **`[Mac]`**: `curl -m 3 https://<URANUS_TAILNET_NAME>/health` fails (the ACL keeps the Mac out)
+
+**Section 8 and the checks done by Chen, 22 December 2026, 15:40 UTC: `tailscale serve` running; every wall refused; AnkiConnect wants its key; both secrets present and in no journal; the service takes `anki_sitting`; three units active. Left: section 9 (the phone, after C-95 ships: J-31) and the reboot check. (Sections 8 and the checks done.)**
 
 ## Check it works (all but the phone's)
 
-- [ ] **`[puck]`**:
+- [x] **`[puck]`**:
 ```
 python3 -c "import json,urllib.request as u;print(u.urlopen(u.Request('http://127.0.0.1:8765',json.dumps({'action':'version','version':6}).encode())).read())"
 grep -cE '^GOFRADO_(ANKI_KEY|TOKEN)=.{32,}' ~/.config/gofrado-service/env
@@ -174,7 +176,7 @@ journalctl --user -u gofrado-anki-service -u anki --no-pager | grep -cFf <(sed -
 python3 -c "import json,pathlib as P,urllib.request as u;t=[l.split('=',1)[1] for l in (P.Path.home()/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_TOKEN=')][0];print(json.loads(u.urlopen(u.Request('http://127.0.0.1:8787/v1/state',headers={'Authorization':'Bearer '+t})).read())['takes'])"
 ```
   Expect, line by line: "valid api key must be provided"; `2`; `0`; `['anki_sitting']`
-- [ ] **`[chen]`**, the walls (each line should be refused):
+- [x] **`[chen]`**, the walls (each line should be refused):
 ```
 for u in titania oberon chen; do printf '%s 8765: ' $u; sudo -u $u curl -s -m 2 http://127.0.0.1:8765 >/dev/null && echo OPEN || echo refused; done
 printf 'titania 8787: '; sudo -u titania curl -s -m 2 http://127.0.0.1:8787/health >/dev/null && echo OPEN || echo refused
@@ -185,7 +187,7 @@ grep -c '/home/puck' /usr/local/gofrado-claude/settings.json
 tailscale serve status | head -3
 ```
   Expect: every line `refused`; then `2`; and `tailscale serve status` still serves it
-- [ ] **`[chen]`**: `sudo reboot`; then **`[puck]`**: `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
+- [x] **`[chen]`**: `sudo reboot`; then **`[puck]`**: `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
 
 ## 9. The phone (waits for C-95 on `app` `main`)
 

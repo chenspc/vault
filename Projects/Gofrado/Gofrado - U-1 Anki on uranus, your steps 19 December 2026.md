@@ -350,11 +350,11 @@ puck@uranus:~$
 
 ## 8. The address (`tailscale serve`)
 
-**Chen's choice (answer 497, 22 December 2026, 15:27 UTC): (b).** The tailnet keeps its allow-all rule for now, so the grant "phone and iPad → uranus tcp:443" (made 15:2x) restricts nothing yet. `uranus` itself refuses port 443 over Tailscale from any device but the phone and iPad: a second nft table, `gofrado_anki_in` in `/etc/gofrado-anki/anki-tailnet-in.nft` (the devices' addresses only there, never in a note), loaded by `gofrado-anki-nft.service` beside the loopback wall. The Mac's `curl … /health` after `tailscale serve` is the test that it works. Replacing the allow-all with narrow rules (a) is in the clean-up.
-- [ ] **[chen]** the `gofrado_anki_in` table and the unit's two lines, as in the lead's message of 15:26; Check: `sudo nft list table inet gofrado_anki_in | grep -c reject` gives `2`
+**Chen's choice (answer 498, 22 December 2026, 15:32 UTC, superseding 497):** no extra wall for port 443. The tailnet keeps its allow-all rule; any device on it can reach the service's door, which still needs the pairing code. `/etc/gofrado-anki/anki-tailnet-in.nft` is removed; the loopback wall stays as it is. In "Check it works", the three 443 lines now read `OPEN` (the tailnet route), and the Mac's `curl … /health` after `tailscale serve` succeeds: both expected.
+- [x] **[chen]** `sudo rm -f /etc/gofrado-anki/anki-tailnet-in.nft` (the half-made file; nothing was loaded)
 
-- [ ] **Tailscale's ACL** (admin console), before anything is served: `uranus` port 443 from your phone and iPad only
-- [ ] **[sudo]** `sudo tailscale serve --bg 8787`: `https` on `uranus`'s tailnet name, to the service on loopback, as on your Mac (the service's README, "Publish it to the tailnet"). Check: `tailscale serve status` shows `https://<URANUS_TAILNET_NAME>` → `http://127.0.0.1:8787`; from the Mac, `curl -m 3 https://<URANUS_TAILNET_NAME>/health` fails (the ACL)
+- [x] **Tailscale's ACL** (admin console), before anything is served: `uranus` port 443 from your phone and iPad only
+- [x] **[sudo]** `sudo tailscale serve --bg 8787`: `https` on `uranus`'s tailnet name, to the service on loopback, as on your Mac (the service's README, "Publish it to the tailnet"). Check: `tailscale serve status` shows `https://<URANUS_TAILNET_NAME>` → `http://127.0.0.1:8787`; from the Mac, `curl -m 3 https://<URANUS_TAILNET_NAME>/health` fails (the ACL)
 
 ## 9. The phone (C-95, as `puck`)
 
@@ -365,18 +365,20 @@ This section and the phone sitting in "Check it works" wait for C-95 (`C-95-fix-
 - [ ] On the Mac: `pbcopy < /dev/null`: clears Universal Clipboard
 - [ ] In the Mac's Terminal: **Cmd+K**: clears its scrollback
 
+**Section 8 and the checks done by Chen, 22 December 2026, 15:40 UTC: `tailscale serve` running; every wall refused; AnkiConnect wants its key; both secrets present and in no journal; the service takes `anki_sitting`; three units active. Left: section 9 (the phone, after C-95 ships: J-31) and the reboot check. (Sections 8 and the checks done.)**
+
 ## Check it works
 
-- [ ] As `puck`: `python3 -c "import json,urllib.request as u;print(u.urlopen(u.Request('http://127.0.0.1:8765',json.dumps({'action':'version','version':6}).encode())).read())"` gives "valid api key must be provided"
-- [ ] **[sudo]** `sudo -u titania curl -m 2 http://127.0.0.1:8765` and the same as `oberon` and `chen`: "Connection refused"
-- [ ] **[sudo]** `sudo -u titania curl -m 2 http://127.0.0.1:8787/health`: "Connection refused" (the wall), while `tailscale serve status` still serves it
-- [ ] **[sudo]** `sudo -u titania curl -k -m 2 https://<URANUS_TAILNET_NAME>/health` and the same as `oberon` and `chen`: "Connection refused" (the wall on 443)
-- [ ] **[sudo]** `sudo -u titania env DISPLAY=:17 xdpyinfo`: refused ("unable to open display")
-- [ ] As `puck`: `grep -cE '^GOFRADO_(ANKI_KEY|TOKEN)=.{32,}' ~/.config/gofrado-service/env` gives `2`: both secrets are there, so the next check cannot pass empty
-- [ ] As `puck`: `journalctl --user -u gofrado-anki-service -u anki --no-pager | grep -cFf <(sed -n 's/^GOFRADO_\(ANKI_KEY\|TOKEN\)=//p' ~/.config/gofrado-service/env)` gives `0`: neither secret in either journal
-- [ ] As `puck`: `python3 -c "import json,pathlib as P,urllib.request as u;t=[l.split('=',1)[1] for l in (P.Path.home()/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_TOKEN=')][0];print(json.loads(u.urlopen(u.Request('http://127.0.0.1:8787/v1/state',headers={'Authorization':'Bearer '+t})).read())['takes'])"` gives `['anki_sitting']` (the code stays inside Python)
-- [ ] **[sudo]** `sudo -u oberon ls /home/puck` and `sudo -u titania ls /home/puck`: refused
-- [ ] As `chen`: `grep -c '/home/puck' /usr/local/gofrado-claude/settings.json` gives `2`
+- [x] As `puck`: `python3 -c "import json,urllib.request as u;print(u.urlopen(u.Request('http://127.0.0.1:8765',json.dumps({'action':'version','version':6}).encode())).read())"` gives "valid api key must be provided"
+- [x] **[sudo]** `sudo -u titania curl -m 2 http://127.0.0.1:8765` and the same as `oberon` and `chen`: "Connection refused"
+- [x] **[sudo]** `sudo -u titania curl -m 2 http://127.0.0.1:8787/health`: "Connection refused" (the wall), while `tailscale serve status` still serves it
+- [x] **[sudo]** `sudo -u titania curl -k -m 2 https://<URANUS_TAILNET_NAME>/health` and the same as `oberon` and `chen`: "Connection refused" (the wall on 443)
+- [x] **[sudo]** `sudo -u titania env DISPLAY=:17 xdpyinfo`: refused ("unable to open display")
+- [x] As `puck`: `grep -cE '^GOFRADO_(ANKI_KEY|TOKEN)=.{32,}' ~/.config/gofrado-service/env` gives `2`: both secrets are there, so the next check cannot pass empty
+- [x] As `puck`: `journalctl --user -u gofrado-anki-service -u anki --no-pager | grep -cFf <(sed -n 's/^GOFRADO_\(ANKI_KEY\|TOKEN\)=//p' ~/.config/gofrado-service/env)` gives `0`: neither secret in either journal
+- [x] As `puck`: `python3 -c "import json,pathlib as P,urllib.request as u;t=[l.split('=',1)[1] for l in (P.Path.home()/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_TOKEN=')][0];print(json.loads(u.urlopen(u.Request('http://127.0.0.1:8787/v1/state',headers={'Authorization':'Bearer '+t})).read())['takes'])"` gives `['anki_sitting']` (the code stays inside Python)
+- [x] **[sudo]** `sudo -u oberon ls /home/puck` and `sudo -u titania ls /home/puck`: refused
+- [x] As `chen`: `grep -c '/home/puck' /usr/local/gofrado-claude/settings.json` gives `2`
 - [ ] Phone, Mac off: a sitting; Begin syncs, answers land, and your Mac's Anki shows them after its sync (B-180's Must try)
 - [ ] `sudo reboot`, then `systemctl --user is-active anki-display anki gofrado-anki-service` as `puck`: `active` three times
 
