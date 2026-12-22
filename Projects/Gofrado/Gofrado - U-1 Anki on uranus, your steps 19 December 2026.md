@@ -266,10 +266,10 @@ The papers assume **26.11**, the current Linux release (`O-8-exact-figures.md:16
 
 ## 5. Your sign-in, once (the design's viewer)
 
-- [ ] In a second `puck` shell: `x11vnc -storepasswd`: a one-time viewer password
-- [ ] `x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once`: the viewer, loopback only, gone at disconnect
-- [ ] On the Mac: `ssh -L 5917:127.0.0.1:5917 <URANUS>`: the tunnel
-- [ ] On the Mac: `open vnc://127.0.0.1:5917`: Anki's window
+- [x] In a second `puck` shell: `x11vnc -storepasswd`: a one-time viewer password
+- [x] `x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once -shared`: the viewer, loopback only, gone at disconnect (`-shared`: macOS Screen Sharing opens a second connection, which the viewer otherwise refuses; the lead, 22 December)
+- [x] On the Mac: `ssh -L 5917:127.0.0.1:5917 <URANUS>`: the tunnel
+- [x] On the Mac: `open vnc://127.0.0.1:5917`: Anki's window
 - [ ] In Anki: finish the first-run dialog. Then **Tools → Add-ons → Get Add-ons**, code `2055492159` (AnkiConnect). Do not restart Anki when the add-on dialog asks: **File → Exit** below shuts it, so section 6 writes `apiKey` before AnkiConnect ever listens. Check: it is listed under Add-ons
 - [ ] In Anki: **Sync**, sign in to AnkiWeb (the password only there, answer 348). If asked, choose **Download from AnkiWeb, never Upload**. Check: your decks, as on the Mac
 - [ ] In Anki: **Preferences → Syncing**: sync on profile open/close on, sync media on

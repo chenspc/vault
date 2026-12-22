@@ -78,7 +78,7 @@ DISPLAY=:17 XAUTHORITY=~/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENG
 - [ ] **`[puck]`, a second `puck` shell** (`cd / && sudo -iu puck`). The first line asks a one-time password; the second waits until you disconnect:
 ```
 x11vnc -storepasswd
-x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once
+x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once -shared
 ```
 - [ ] **`[Mac]`**, a Terminal tab that stays open (the tunnel), then a second tab:
 ```
