@@ -153,6 +153,9 @@ systemctl --user daemon-reload && systemctl --user enable --now anki gofrado-ank
 
 ## 8. The address
 
+**Chen's choice (answer 497, 22 December 2026, 15:27 UTC): (b).** The tailnet keeps its allow-all rule for now, so the grant "phone and iPad → uranus tcp:443" (made 15:2x) restricts nothing yet. `uranus` itself refuses port 443 over Tailscale from any device but the phone and iPad: a second nft table, `gofrado_anki_in` in `/etc/gofrado-anki/anki-tailnet-in.nft` (the devices' addresses only there, never in a note), loaded by `gofrado-anki-nft.service` beside the loopback wall. The Mac's `curl … /health` after `tailscale serve` is the test that it works. Replacing the allow-all with narrow rules (a) is in the clean-up.
+- [ ] **[chen]** the `gofrado_anki_in` table and the unit's two lines, as in the lead's message of 15:26; Check: `sudo nft list table inet gofrado_anki_in | grep -c reject` gives `2`
+
 - [ ] **Tailscale's admin console first:** an ACL rule, `uranus` port 443 from your phone and iPad only
 - [ ] **`[chen]`**:
 ```

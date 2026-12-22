@@ -350,6 +350,9 @@ puck@uranus:~$
 
 ## 8. The address (`tailscale serve`)
 
+**Chen's choice (answer 497, 22 December 2026, 15:27 UTC): (b).** The tailnet keeps its allow-all rule for now, so the grant "phone and iPad → uranus tcp:443" (made 15:2x) restricts nothing yet. `uranus` itself refuses port 443 over Tailscale from any device but the phone and iPad: a second nft table, `gofrado_anki_in` in `/etc/gofrado-anki/anki-tailnet-in.nft` (the devices' addresses only there, never in a note), loaded by `gofrado-anki-nft.service` beside the loopback wall. The Mac's `curl … /health` after `tailscale serve` is the test that it works. Replacing the allow-all with narrow rules (a) is in the clean-up.
+- [ ] **[chen]** the `gofrado_anki_in` table and the unit's two lines, as in the lead's message of 15:26; Check: `sudo nft list table inet gofrado_anki_in | grep -c reject` gives `2`
+
 - [ ] **Tailscale's ACL** (admin console), before anything is served: `uranus` port 443 from your phone and iPad only
 - [ ] **[sudo]** `sudo tailscale serve --bg 8787`: `https` on `uranus`'s tailnet name, to the service on loopback, as on your Mac (the service's README, "Publish it to the tailnet"). Check: `tailscale serve status` shows `https://<URANUS_TAILNET_NAME>` → `http://127.0.0.1:8787`; from the Mac, `curl -m 3 https://<URANUS_TAILNET_NAME>/health` fails (the ACL)
 
