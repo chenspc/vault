@@ -3,10 +3,11 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 22 December 2026, 00:55 UTC, by the Claude lead==
+==Last brought up to date: 22 December 2026, 10:35 UTC, by the Claude lead==
 
 ## Where the run stands
 
+- **Run 33 runs until 23:00 on 22 December** (started 05:43). Passed so far: J-26 (the O-603 reading card with its six fixes, joined on 0.67.0; 19,506 checks pass), M-201 to M-203 and M-301 with their fixes (agy's level 3 review of the three under way), C-108, C-109 with its fix. Fixing in place: O-705, O-914 (checks only). J-26 goes in the 07:00 release train, nothing for you before then
 - **Run 32 ended at 23:00 on 21 December** (the runner started nothing after it; `# END RUN 32` in `runs/queue.txt`)
 - **Shipped:** app 0.65.0 (V-44: the four app chains C-107, K-404, O-801, H-101); android A-403 and A-404 with their fixes (#354), A-412 with its fix
 - **Ready for you:** app 0.67.0 (V-46, carrying 0.66.0's kinds chain and the space's sync keeper) and service 0.57.0 (V-47, the vocabulary estimate E-101 to E-106), below
@@ -16,6 +17,9 @@
 
 ## Ready for you now
 
+- [ ] **Run 33: `chen pollers status`**, the Claude lines: T-17 (`site` in the channel and in `chen`) has been unclaimed on claude@linux since 06:05
+- [ ] **Run 33: the Dropbox footer for J-25**: yes to the lead's words ("Keep in step saves your space in your Dropbox. Gofrado also reads what your Mac leaves there: its word list, the day's plan, notifications and visuals. The sign-in stays in this iPhone's keychain only."), or your own
+- [ ] **Run 33: the runner's start limit to 200**, restarted only when every room is idle (Ctrl-C stops sessions under way)
 - [x] **`chen ff service V-47`: the service 0.57.0** (E-101 to E-106, the vocabulary estimate; V-47's review passed at 21:17, a fast-forward, the full suite passes). Then deploy on the Mac; `GET /v1/state` shows 0.57.0. **Must try:**
   - [ ] Add an outside test from the app; `ls -l` on the state folder's `vocab-anchors.json` reads `-rw-------`; the chart shows the new point beside your two
   - [ ] The Words panel shows the estimate and its range; a book with a linked PDF already opened shows once on the record card
