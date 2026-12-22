@@ -80,6 +80,7 @@ DISPLAY=:17 XAUTHORITY=~/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENG
 x11vnc -storepasswd
 x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once -shared
 ```
+  If the window drops (a Cmd key in Screen Sharing can close it) and you need to reconnect, Ctrl-C the viewer and run it with `-forever -shared` in place of `-once -shared`; stop it with Ctrl-C once Anki is shut. Inside the window, type by hand and use the mouse: no Cmd keys
 - [ ] **`[Mac]`**, a Terminal tab that stays open (the tunnel), then a second tab:
 ```
 ssh -L 5917:127.0.0.1:5917 <URANUS>
