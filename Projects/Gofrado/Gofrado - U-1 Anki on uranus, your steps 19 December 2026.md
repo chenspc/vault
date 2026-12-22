@@ -258,11 +258,11 @@ active
 
 The papers assume **26.11**, the current Linux release (`O-8-exact-figures.md:16`). No `sudo pip`: the launcher installs Anki under `~/.local/share/AnkiProgramFiles`.
 
-- [ ] `mkdir -p ~/Downloads && curl -fLo ~/Downloads/anki.tar.zst <TARBALL_URL_FROM_APPS_ANKIWEB_NET>`: the Linux launcher, to a fixed name (recent archives are named `anki-launcher-<VERSION>-linux.tar.zst`)
-- [ ] `sha256sum ~/Downloads/anki.tar.zst`. Check: it matches the release page's value, if the page gives one
-- [ ] `mkdir -p ~/anki-launcher && tar --zstd -xf ~/Downloads/anki.tar.zst -C ~/anki-launcher --strip-components=1`: unpacked in `puck`'s home
-- [ ] **Decided (b), in `puck`'s home:** (a) the official `sudo ./install.sh` (into `/usr/local`); (b) `~/anki-launcher/anki` in `puck`'s home only. **Suggest (b)**, as the design says
-- [ ] `DISPLAY=:17 XAUTHORITY=~/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London ~/anki-launcher/anki`: the first run, by hand, so the launcher asks any question here, never in a unit. Leave it running
+- [x] `mkdir -p ~/Downloads && curl -fLo ~/Downloads/anki.tar.zst <TARBALL_URL_FROM_APPS_ANKIWEB_NET>`: the Linux launcher, to a fixed name (recent archives are named `anki-launcher-<VERSION>-linux.tar.zst`)
+- [x] `sha256sum ~/Downloads/anki.tar.zst`. Check: it matches the release page's value, if the page gives one
+- [x] `mkdir -p ~/anki-launcher && tar --zstd -xf ~/Downloads/anki.tar.zst -C ~/anki-launcher --strip-components=1`: unpacked in `puck`'s home
+- [x] **Decided (b), in `puck`'s home:** (a) the official `sudo ./install.sh` (into `/usr/local`); (b) `~/anki-launcher/anki` in `puck`'s home only. **Suggest (b)**, as the design says
+- [x] `DISPLAY=:17 XAUTHORITY=~/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London ~/anki-launcher/anki`: the first run, by hand, so the launcher asks any question here, never in a unit. Leave it running
 
 ## 5. Your sign-in, once (the design's viewer)
 
@@ -270,29 +270,51 @@ The papers assume **26.11**, the current Linux release (`O-8-exact-figures.md:16
 - [x] `x11vnc -display :17 -auth ~/.Xauthority -localhost -rfbport 5917 -rfbauth ~/.vnc/passwd -once -shared`: the viewer, loopback only, gone at disconnect (`-shared`: macOS Screen Sharing opens a second connection, which the viewer otherwise refuses; the lead, 22 December)
 - [x] On the Mac: `ssh -L 5917:127.0.0.1:5917 <URANUS>`: the tunnel
 - [x] On the Mac: `open vnc://127.0.0.1:5917`: Anki's window
-- [ ] In Anki: finish the first-run dialog. Then **Tools → Add-ons → Get Add-ons**, code `2055492159` (AnkiConnect). Do not restart Anki when the add-on dialog asks: **File → Exit** below shuts it, so section 6 writes `apiKey` before AnkiConnect ever listens. Check: it is listed under Add-ons
-- [ ] In Anki: **Sync**, sign in to AnkiWeb (the password only there, answer 348). If asked, choose **Download from AnkiWeb, never Upload**. Check: your decks, as on the Mac
-- [ ] In Anki: **Preferences → Syncing**: sync on profile open/close on, sync media on
-- [ ] **Help → About**: 26.11, or tell the lead (O-808 waits for it)
-- [ ] In Anki: **File → Exit**. Wait for the first `puck` shell to return to its prompt (the close sync), then close the Mac's Screen Sharing window and exit the Mac's `ssh -L` tunnel. Check: `pgrep -u puck -f 'x11vnc|anki'` prints nothing
-- [ ] `rm -f ~/.vnc/passwd`
+- [x] In Anki: finish the first-run dialog. Then **Tools → Add-ons → Get Add-ons**, code `2055492159` (AnkiConnect). Do not restart Anki when the add-on dialog asks: **File → Exit** below shuts it, so section 6 writes `apiKey` before AnkiConnect ever listens. Check: it is listed under Add-ons
+- [x] In Anki: **Sync**, sign in to AnkiWeb (the password only there, answer 348). If asked, choose **Download from AnkiWeb, never Upload**. Check: your decks, as on the Mac
+- [x] In Anki: **Preferences → Syncing**: sync on profile open/close on, sync media on
+- [x] **Help → About**: 26.11, or tell the lead (O-808 waits for it)
+```
+Version 26.11 (3bd44804)
+Python 3.13.18 Qt 6.11.2 Chromium 140
+```
+- [x] In Anki: **File → Exit**. Wait for the first `puck` shell to return to its prompt (the close sync), then close the Mac's Screen Sharing window and exit the Mac's `ssh -L` tunnel. Check: `pgrep -u puck -f 'x11vnc|anki'` prints nothing
+- [x] `rm -f ~/.vnc/passwd`
 
 ## 6. The env file and the key (as `puck`)
 
-- [ ] `mkdir -p -m 700 ~/.config/gofrado-service && install -m 600 /dev/null ~/.config/gofrado-service/env`: the env file, `0600`
-- [ ] `echo GOFRADO_SERVICE_MODE=anki >> ~/.config/gofrado-service/env`
-- [ ] `python3 -c "import secrets;print('GOFRADO_TOKEN='+secrets.token_urlsafe(32))" >> ~/.config/gofrado-service/env`: this machine's own pairing code, never shown
-- [ ] `python3 -c "import secrets;print('GOFRADO_ANKI_KEY='+secrets.token_hex(32))" >> ~/.config/gofrado-service/env`: AnkiConnect's key, never shown
-- [ ] `echo "GOFRADO_HOST=127.0.0.1" >> ~/.config/gofrado-service/env`: loopback only; `tailscale serve` (section 8) gives the phone `https`, as on the Mac
-- [ ] `echo GOFRADO_PORT=8787 >> ~/.config/gofrado-service/env`: the port the wall and `tailscale serve` name. Check: `cut -d= -f1 ~/.config/gofrado-service/env` lists the five names, no values
-- [ ] `python3 -c "import json,os,pathlib as P;h=P.Path.home();k=[l.split('=',1)[1] for l in (h/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_ANKI_KEY=')][0];p=h/'.local/share/Anki2/addons21/2055492159/meta.json';assert p.is_file(),'install 2055492159 in section 5 first';m=json.loads(p.read_text());c=m.get('config') or {};c.update(apiKey=k,apiLogPath=None,webBindAddress='127.0.0.1',webBindPort=8765,webCorsOriginList=[]);m['config']=c;p.write_text(json.dumps(m));os.chmod(p,0o600)"`: key, no request log, loopback, port 8765 into AnkiConnect's settings, silently (Anki shut); it stops if the add-on is missing. Check: `stat -c '%a' ~/.local/share/Anki2/addons21/2055492159/meta.json` gives `600`
+- [x] `mkdir -p -m 700 ~/.config/gofrado-service && install -m 600 /dev/null ~/.config/gofrado-service/env`: the env file, `0600`
+- [x] `echo GOFRADO_SERVICE_MODE=anki >> ~/.config/gofrado-service/env`
+- [x] `python3 -c "import secrets;print('GOFRADO_TOKEN='+secrets.token_urlsafe(32))" >> ~/.config/gofrado-service/env`: this machine's own pairing code, never shown
+- [x] `python3 -c "import secrets;print('GOFRADO_ANKI_KEY='+secrets.token_hex(32))" >> ~/.config/gofrado-service/env`: AnkiConnect's key, never shown
+- [x] `echo "GOFRADO_HOST=127.0.0.1" >> ~/.config/gofrado-service/env`: loopback only; `tailscale serve` (section 8) gives the phone `https`, as on the Mac
+- [x] `echo GOFRADO_PORT=8787 >> ~/.config/gofrado-service/env`: the port the wall and `tailscale serve` name. Check: `cut -d= -f1 ~/.config/gofrado-service/env` lists the five names, no values
+- [x] `python3 -c "import json,os,pathlib as P;h=P.Path.home();k=[l.split('=',1)[1] for l in (h/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_ANKI_KEY=')][0];p=h/'.local/share/Anki2/addons21/2055492159/meta.json';assert p.is_file(),'install 2055492159 in section 5 first';m=json.loads(p.read_text());c=m.get('config') or {};c.update(apiKey=k,apiLogPath=None,webBindAddress='127.0.0.1',webBindPort=8765,webCorsOriginList=[]);m['config']=c;p.write_text(json.dumps(m));os.chmod(p,0o600)"`: key, no request log, loopback, port 8765 into AnkiConnect's settings, silently (Anki shut); it stops if the add-on is missing. Check: `stat -c '%a' ~/.local/share/Anki2/addons21/2055492159/meta.json` gives `600`
+
+```
+puck@uranus:~$ mkdir -p -m 700 ~/.config/gofrado-service && install -m 600 /dev/null ~/.config/gofrado-service/env
+puck@uranus:~$ echo GOFRADO_SERVICE_MODE=anki >> ~/.config/gofrado-service/env
+puck@uranus:~$ python3 -c "import secrets;print('GOFRADO_TOKEN='+secrets.token_urlsafe(32))" >> ~/.config/gofrado-service/env
+puck@uranus:~$ python3 -c "import secrets;print('GOFRADO_ANKI_KEY='+secrets.token_hex(32))" >> ~/.config/gofrado-service/env
+puck@uranus:~$ echo "GOFRADO_HOST=127.0.0.1" >> ~/.config/gofrado-service/env
+puck@uranus:~$ echo GOFRADO_PORT=8787 >> ~/.config/gofrado-service/env
+puck@uranus:~$ cut -d= -f1 ~/.config/gofrado-service/env
+GOFRADO_SERVICE_MODE
+GOFRADO_TOKEN
+GOFRADO_ANKI_KEY
+GOFRADO_HOST
+GOFRADO_PORT
+puck@uranus:~$ python3 -c "import json,os,pathlib as P;h=P.Path.home();k=[l.split('=',1)[1] for l in (h/'.config/gofrado-service/env').read_text().splitlines() if l.startswith('GOFRADO_ANKI_KEY=')][0];p=h/'.local/share/Anki2/addons21/2055492159/meta.json';assert p.is_file(),'install 2055492159 in section 5 first';m=json.loads(p.read_text());c=m.get('config') or {};c.update(apiKey=k,apiLogPath=None,webBindAddress='127.0.0.1',webBindPort=8765,webCorsOriginList=[]);m['config']=c;p.write_text(json.dumps(m));os.chmod(p,0o600)"
+puck@uranus:~$ stat -c '%a' ~/.local/share/Anki2/addons21/2055492159/meta.json
+600
+```
 
 ## 7. Anki and the service as user services (as `puck`)
 
-- [ ] `printf '%s\n' '[Unit]' 'Description=Anki on :17' 'BindsTo=anki-display.service' 'After=anki-display.service' '[Service]' 'Environment=DISPLAY=:17 XAUTHORITY=%h/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London' 'ExecStart=%h/anki-launcher/anki' 'Restart=always' 'RestartSec=10' 'KillSignal=SIGTERM' 'TimeoutStopSec=30' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki.service`
-- [ ] `curl -LsSf https://astral.sh/uv/install.sh | sh`: `uv`, as for `oberon` (T-9)
-- [ ] `~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service`: Python 3.13 (the system's is 3.10)
-- [ ] **Decided (a), after `chen ff service B-180-fix-3` has put B-180 on `main`:** `puck` has no GitHub access. (a) a `git archive` copy over `scp`, staged through home folders, never `/tmp`, in the three steps below; (b) a read-only deploy key for `puck`. **Suggest (a)**
+- [x] `printf '%s\n' '[Unit]' 'Description=Anki on :17' 'BindsTo=anki-display.service' 'After=anki-display.service' '[Service]' 'Environment=DISPLAY=:17 XAUTHORITY=%h/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London' 'ExecStart=%h/anki-launcher/anki' 'Restart=always' 'RestartSec=10' 'KillSignal=SIGTERM' 'TimeoutStopSec=30' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki.service`
+- [x] `curl -LsSf https://astral.sh/uv/install.sh | sh`: `uv`, as for `oberon` (T-9)
+- [x] `~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service`: Python 3.13 (the system's is 3.10)
+- [x] **Decided (a), after `chen ff service B-180-fix-3` has put B-180 on `main`:** `puck` has no GitHub access. (a) a `git archive` copy over `scp`, staged through home folders, never `/tmp`, in the three steps below; (b) a read-only deploy key for `puck`. **Suggest (a)**
 - [ ] On the Mac: `git -C <SERVICE_CLONE> archive --format=tar.gz -o ~/service.tgz main && scp ~/service.tgz <URANUS>:~/service.tgz && rm -f ~/service.tgz`
 - [ ] **[sudo]** `sudo install -o puck -g puck -m 600 ~/service.tgz /home/puck/service.tgz && rm -f ~/service.tgz`
 - [ ] `mkdir -p ~/src/service && tar xzf ~/service.tgz -C ~/src/service && rm -f ~/service.tgz`
@@ -300,6 +322,30 @@ The papers assume **26.11**, the current Linux release (`O-8-exact-figures.md:16
 - [ ] `printf '%s\n' '[Unit]' 'Description=Gofrado service, Anki only' 'Wants=anki.service' 'After=anki.service' '[Service]' 'Environment=TZ=Europe/London PYTHONUNBUFFERED=1' 'ExecStart=%h/.venvs/duo-service/bin/python -m duo_service' 'WorkingDirectory=%h' 'Restart=on-failure' 'RestartSec=3' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/gofrado-anki-service.service`: it reads the env file itself; no secret in the unit
 - [ ] `systemctl --user daemon-reload && systemctl --user enable --now anki gofrado-anki-service`. Check: `systemctl --user is-active anki gofrado-anki-service` gives `active` twice; `journalctl --user -u gofrado-anki-service -n 20` shows "service mode: Anki only (the sitting's routes alone)"
 
+```
+puck@uranus:~$ printf '%s\n' '[Unit]' 'Description=Anki on :17' 'BindsTo=anki-display.service' 'After=anki-display.service' '[Service]' 'Environment=DISPLAY=:17 XAUTHORITY=%h/.Xauthority QT_QPA_PLATFORM=xcb ANKI_WAYLAND=0 QTWEBENGINE_CHROMIUM_FLAGS=--disable-gpu TZ=Europe/London' 'ExecStart=%h/anki-launcher/anki' 'Restart=always' 'RestartSec=10' 'KillSignal=SIGTERM' 'TimeoutStopSec=30' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki.service
+puck@uranus:~$ curl -LsSf https://astral.sh/uv/install.sh | sh
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/puck/.local/bin
+  uv
+  uvx
+everything's installed!
+
+To add $HOME/.local/bin to your PATH, either restart your shell or run:
+
+    source $HOME/.local/bin/env (sh, bash, zsh)
+    source $HOME/.local/bin/env.fish (fish)
+puck@uranus:~$ ~/.local/bin/uv python install 3.13 && ~/.local/bin/uv venv --python 3.13 ~/.venvs/duo-service
+cpython-3.13.18-linux-x86_64-gnu (download) ------------------------------ 30.02 MiB/30.18 MiB                                                      Installed Python 3.13.18 in 3.68s
+ + cpython-3.13.18-linux-x86_64-gnu (python3.13)
+warning: `/home/puck/.local/bin` is not on your PATH
+  hint: To use installed Python executables, run
+        `export PATH="/home/puck/.local/bin:$PATH"` or
+Using CPython 3.13.18
+Creating virtual environment at: .venvs/duo-service
+Activate with: source .venvs/duo-service/bin/activate
+puck@uranus:~$
+```
 ## 8. The address (`tailscale serve`)
 
 - [ ] **Tailscale's ACL** (admin console), before anything is served: `uranus` port 443 from your phone and iPad only
