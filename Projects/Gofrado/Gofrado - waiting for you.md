@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkTmKD). Only what is yours to do or answer, a line each. Everything before 19 December, ticked or not, is unchanged in [[Gofrado - waiting for you as it stood until 19 December 2026 archive]]; the Command Centre's "For you" tab shows the same (answer 313).
 
-==Last brought up to date: 22 December 2026, 10:35 UTC, by the Claude lead==
+==Last brought up to date: 22 December 2026, 13:35 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -18,7 +18,7 @@
 ## Ready for you now
 
 - [ ] **Run 33: `chen pollers status`**, the Claude lines: T-17 (`site` in the channel and in `chen`) has been unclaimed on claude@linux since 06:05
-- [ ] **Run 33: the Dropbox footer for J-25**: yes to the lead's words ("Keep in step saves your space in your Dropbox. Gofrado also reads what your Mac leaves there: its word list, the day's plan, notifications and visuals. The sign-in stays in this iPhone's keychain only."), or your own
+- [x] **Run 33: the Dropbox footer for J-25** (answer 496 at 13:34: the lead's words): yes to the lead's words ("Keep in step saves your space in your Dropbox. Gofrado also reads what your Mac leaves there: its word list, the day's plan, notifications and visuals. The sign-in stays in this iPhone's keychain only."), or your own
 - [ ] **Run 33: the runner's start limit to 200**, restarted only when every room is idle (Ctrl-C stops sessions under way)
 - [x] **`chen ff service V-47`: the service 0.57.0** (E-101 to E-106, the vocabulary estimate; V-47's review passed at 21:17, a fast-forward, the full suite passes). Then deploy on the Mac; `GET /v1/state` shows 0.57.0. **Must try:**
   - [ ] Add an outside test from the app; `ls -l` on the state folder's `vocab-anchors.json` reads `-rw-------`; the chart shows the new point beside your two
