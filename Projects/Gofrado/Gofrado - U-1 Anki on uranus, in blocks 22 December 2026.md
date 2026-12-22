@@ -12,7 +12,7 @@ Written by the Claude lead (https://claude.ai/code/session_01AyWSDc4QfSvzBERdQkT
 
 ## 1. The user and the packages `[chen]`
 
-- [ ] Run:
+- [x] Run:
 ```
 sudo useradd -m -s /bin/bash -U puck
 sudo passwd -l puck
@@ -21,7 +21,7 @@ printf '[User]\nSystemAccount=true\n' | sudo tee /var/lib/AccountsService/users/
 sudo loginctl enable-linger puck
 sudo apt install -y xvfb x11vnc xauth x11-utils zstd libxcb-xinerama0 libxcb-cursor0 libnss3 libxcb-icccm4 libxcb-keysyms1 libasound2 xdg-utils libxkbcommon-x11-0 libxcb-image0 libxcb-render-util0 libxcb-randr0 libxcb-shape0 libxcb-xfixes0 libxcb-xkb1 libegl1 libgl1 libopengl0 libgbm1 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libatk-bridge2.0-0 libcups2 curl
 ```
-- [ ] Check:
+- [x] Check:
 ```
 getent group puck; id -nG puck; sudo passwd -S puck | cut -d' ' -f2; stat -c '%a %U:%G' /home/puck; loginctl show-user puck -p Linger
 ```
@@ -29,7 +29,7 @@ getent group puck; id -nG puck; sudo passwd -S puck | cut -d' ' -f2; stat -c '%a
 
 ## 2. The wall, before anything listens `[chen]`
 
-- [ ] Run:
+- [x] Run:
 ```
 sudo mkdir -p /etc/gofrado-anki && printf '%s\n' 'add table inet gofrado_anki' 'flush table inet gofrado_anki' 'table inet gofrado_anki {' ' chain output {' '  type filter hook output priority filter; policy accept;' "  oifname \"lo\" tcp dport 8765 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 8787 meta skuid != { $(id -u puck), 0 } reject with tcp reset" "  oifname \"lo\" tcp dport 443 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 5917 meta skuid != { $(id -u puck), $(id -u chen), 0 } reject with tcp reset" ' }' '}' | sudo tee /etc/gofrado-anki/anki-loopback.nft >/dev/null
 sudo nft -c -f /etc/gofrado-anki/anki-loopback.nft && echo "nft file ok"
@@ -37,7 +37,7 @@ printf '%s\n' '[Unit]' 'Description=Gofrado: only puck reaches Anki and its serv
 sudo systemctl daemon-reload && sudo systemctl enable --now gofrado-anki-nft
 ```
   (Never `flush ruleset`.) If "nft file ok" does not print, stop before the last two lines
-- [ ] Check:
+- [x] Check:
 ```
 sudo nft list table inet gofrado_anki | grep -c 'reject with tcp reset'; sudo nft list tables
 ```
@@ -45,19 +45,21 @@ sudo nft list table inet gofrado_anki | grep -c 'reject with tcp reset'; sudo nf
 
 ## 3. The virtual display `[puck]`
 
-- [ ] Open the `puck` shell: `cd / && sudo -iu puck`
-- [ ] Run:
+- [x] Open the `puck` shell: `cd / && sudo -iu puck`
+- [x] Run:
 ```
 printf '%s\n' '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' >> ~/.profile && . ~/.profile
 printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -
 mkdir -p ~/.config/systemd/user && printf '%s\n' '[Unit]' 'Description=Xvfb :17 for Anki' '[Service]' 'ExecStart=/usr/bin/Xvfb :17 -screen 0 1280x800x24 -nolisten tcp -auth %h/.Xauthority' 'Restart=always' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki-display.service
 systemctl --user daemon-reload && systemctl --user enable --now anki-display
 ```
-- [ ] Check:
+- [x] Check:
 ```
 echo "$XDG_RUNTIME_DIR"; stat -c '%a' ~/.Xauthority; xauth -f ~/.Xauthority list | awk '{print $2, length($3)}'; systemctl --user is-active anki-display
 ```
   Expect: `/run/user/<puck's number>`; `600`; `MIT-MAGIC-COOKIE-1 32` (never the cookie); `active`
+
+**Sections 1 and 2 done by Chen, 22 December 2026, by 14:15 UTC. Section 3 first ran as `chen`; undone in `chen`'s account and run again as `puck` at 14:17, all five checks as expected.**
 
 ## 4. Anki `[puck]`
 

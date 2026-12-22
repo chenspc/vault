@@ -7,27 +7,252 @@ From the design, agy's sign-off, answers 348, 354, 355, 311, and B-180 (`piece/B
 
 ## 1. The user
 
-- [ ] **[sudo]** `sudo useradd -m -s /bin/bash -U puck` makes `puck` with its own group. Check: `getent group puck` lists no other members, and `id -nG puck` gives `puck` alone (not `sudo` or `plugdev`)
-- [ ] **[sudo]** `sudo passwd -l puck` means no password login. Check: `sudo passwd -S puck` shows `L`
-- [ ] **[sudo]** `sudo chmod 0700 /home/puck` keeps the home private. Check: `stat -c '%a %U:%G' /home/puck` gives `700 puck:puck`
-- [ ] **[sudo]** `printf '[User]\nSystemAccount=true\n' | sudo tee /var/lib/AccountsService/users/puck`: off the login screen, as `oberon`
-- [ ] **[sudo]** `sudo loginctl enable-linger puck`: services start at boot. Check: `loginctl show-user puck -p Linger` gives `Linger=yes`
-- [ ] **[sudo]** `sudo apt install xvfb x11vnc xauth x11-utils zstd libxcb-xinerama0 libxcb-cursor0 libnss3 libxcb-icccm4 libxcb-keysyms1 libasound2 xdg-utils libxkbcommon-x11-0 libxcb-image0 libxcb-render-util0 libxcb-randr0 libxcb-shape0 libxcb-xfixes0 libxcb-xkb1 libegl1 libgl1 libopengl0 libgbm1 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libatk-bridge2.0-0 libcups2 curl`: the display, Anki's and Qt's libraries, and `curl`
+- [x] **[sudo]** `sudo useradd -m -s /bin/bash -U puck` makes `puck` with its own group. Check: `getent group puck` lists no other members, and `id -nG puck` gives `puck` alone (not `sudo` or `plugdev`)
+- [x] **[sudo]** `sudo passwd -l puck` means no password login. Check: `sudo passwd -S puck` shows `L`
+- [x] **[sudo]** `sudo chmod 0700 /home/puck` keeps the home private. Check: `stat -c '%a %U:%G' /home/puck` gives `700 puck:puck`
+- [x] **[sudo]** `printf '[User]\nSystemAccount=true\n' | sudo tee /var/lib/AccountsService/users/puck`: off the login screen, as `oberon`
+- [x] **[sudo]** `sudo loginctl enable-linger puck`: services start at boot. Check: `loginctl show-user puck -p Linger` gives `Linger=yes`
+- [x] **[sudo]** `sudo apt install xvfb x11vnc xauth x11-utils zstd libxcb-xinerama0 libxcb-cursor0 libnss3 libxcb-icccm4 libxcb-keysyms1 libasound2 xdg-utils libxkbcommon-x11-0 libxcb-image0 libxcb-render-util0 libxcb-randr0 libxcb-shape0 libxcb-xfixes0 libxcb-xkb1 libegl1 libgl1 libopengl0 libgbm1 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libatk-bridge2.0-0 libcups2 curl`: the display, Anki's and Qt's libraries, and `curl`
+
+```
+chen@uranus % sudo useradd -m -s /bin/bash -U puck                                               /
+chen@uranus % getent group puck                                                                  /
+puck:x:1005:
+chen@uranus % id -nG puck                                                                        /
+puck
+chen@uranus % sudo passwd -l puck                                                                /
+passwd: password expiry information changed.
+chen@uranus % sudo passwd -S puck                                                                /
+puck L 12/22/2026 0 99999 7 -1
+chen@uranus % sudo chmod 0700 /home/puck                                                         /
+chen@uranus % stat -c '%a %U:%G' /home/puck                                                      /
+700 puck:puck
+chen@uranus % printf '[User]\nSystemAccount=true\n' | sudo tee /var/lib/AccountsService/users/puck
+[User]
+SystemAccount=true
+chen@uranus % sudo loginctl enable-linger puck                                                   /
+chen@uranus % loginctl show-user puck -p Linger                                                  /
+Linger=yes
+chen@uranus % sudo apt install xvfb x11vnc xauth x11-utils zstd libxcb-xinerama0 libxcb-cursor0 libnss3 libxcb-icccm4 libxcb-keysyms1 libasound2 xdg-utils libxkbcommon-x11-0 libxcb-image0 libxcb-render-util0 libxcb-randr0 libxcb-shape0 libxcb-xfixes0 libxcb-xkb1 libegl1 libgl1 libopengl0 libgbm1 libxcomposite1 libxdamage1 libxrandr2 libxtst6 libatk-bridge2.0-0 libcups2 curl
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+libatk-bridge2.0-0 is already the newest version (2.38.0-3).
+libatk-bridge2.0-0 set to manually installed.
+libegl1 is already the newest version (1.4.0-1).
+libegl1 set to manually installed.
+libgl1 is already the newest version (1.4.0-1).
+libgl1 set to manually installed.
+libopengl0 is already the newest version (1.4.0-1).
+libopengl0 set to manually installed.
+libxcb-icccm4 is already the newest version (0.4.1-1.1build2).
+libxcb-icccm4 set to manually installed.
+libxcb-image0 is already the newest version (0.4.0-2).
+libxcb-image0 set to manually installed.
+libxcb-keysyms1 is already the newest version (0.4.0-1build3).
+libxcb-keysyms1 set to manually installed.
+libxcb-randr0 is already the newest version (1.14-3ubuntu3).
+libxcb-randr0 set to manually installed.
+libxcb-render-util0 is already the newest version (0.3.9-1build3).
+libxcb-render-util0 set to manually installed.
+libxcb-shape0 is already the newest version (1.14-3ubuntu3).
+libxcb-shape0 set to manually installed.
+libxcb-xfixes0 is already the newest version (1.14-3ubuntu3).
+libxcb-xfixes0 set to manually installed.
+libxcb-xinerama0 is already the newest version (1.14-3ubuntu3).
+libxcb-xinerama0 set to manually installed.
+libxcb-xkb1 is already the newest version (1.14-3ubuntu3).
+libxcb-xkb1 set to manually installed.
+libxcomposite1 is already the newest version (1:0.4.5-1build2).
+libxcomposite1 set to manually installed.
+libxdamage1 is already the newest version (1:1.1.5-2build2).
+libxdamage1 set to manually installed.
+libxkbcommon-x11-0 is already the newest version (1.4.0-1).
+libxkbcommon-x11-0 set to manually installed.
+libxrandr2 is already the newest version (2:1.5.2-1build1).
+libxrandr2 set to manually installed.
+x11-utils is already the newest version (7.7+5build2).
+x11-utils set to manually installed.
+xauth is already the newest version (1:1.1-1build2).
+xauth set to manually installed.
+zstd is already the newest version (1.4.8+dfsg-3build1).
+zstd set to manually installed.
+curl is already the newest version (7.81.0-1ubuntu1.32).
+libasound2 is already the newest version (1.2.6.1-1ubuntu1.4).
+libcups2 is already the newest version (2.4.1op1-1ubuntu4.24).
+libcups2 set to manually installed.
+libgbm1 is already the newest version (23.2.1-1ubuntu3.1~22.04.4).
+libgbm1 set to manually installed.
+libnss3 is already the newest version (2:3.98-0ubuntu0.22.04.5).
+libnss3 set to manually installed.
+libxtst6 is already the newest version (2:1.2.3-1ubuntu0.22.04.1).
+libxtst6 set to manually installed.
+xdg-utils is already the newest version (1.1.3-4.1ubuntu3~22.04.1).
+xdg-utils set to manually installed.
+xvfb is already the newest version (2:21.1.4-2ubuntu1.7~22.04.16).
+The following additional packages will be installed:
+  tk tk8.6
+The following NEW packages will be installed
+  libxcb-cursor0 tk tk8.6 x11vnc
+0 to upgrade, 4 to newly install, 0 to remove and 3 not to upgrade.
+Need to get 1,046 kB of archives.
+After this operation, 2,267 kB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 http://gb.archive.ubuntu.com/ubuntu jammy/main amd64 tk8.6 amd64 8.6.12-1build1 [12.8 kB]
+Get:2 http://gb.archive.ubuntu.com/ubuntu jammy/main amd64 tk amd64 8.6.11+1build2 [3,058 B]
+Get:3 http://gb.archive.ubuntu.com/ubuntu jammy/universe amd64 x11vnc amd64 0.9.16-8 [1,019 kB]
+Get:4 http://gb.archive.ubuntu.com/ubuntu jammy/universe amd64 libxcb-cursor0 amd64 0.1.1-4ubuntu1 [10.5 kB]
+Fetched 1,046 kB in 0s (3,554 kB/s)
+Selecting previously unselected package tk8.6.
+(Reading database ... 276424 files and directories currently installed.)
+Preparing to unpack .../tk8.6_8.6.12-1build1_amd64.deb ...
+Unpacking tk8.6 (8.6.12-1build1) ...
+Selecting previously unselected package tk.
+Preparing to unpack .../tk_8.6.11+1build2_amd64.deb ...
+Unpacking tk (8.6.11+1build2) ...
+Selecting previously unselected package x11vnc.
+Preparing to unpack .../x11vnc_0.9.16-8_amd64.deb ...
+Unpacking x11vnc (0.9.16-8) ...
+Selecting previously unselected package libxcb-cursor0:amd64.
+Preparing to unpack .../libxcb-cursor0_0.1.1-4ubuntu1_amd64.deb ...
+Unpacking libxcb-cursor0:amd64 (0.1.1-4ubuntu1) ...
+Setting up tk8.6 (8.6.12-1build1) ...
+Setting up libxcb-cursor0:amd64 (0.1.1-4ubuntu1) ...
+Setting up tk (8.6.11+1build2) ...
+Setting up x11vnc (0.9.16-8) ...
+Processing triggers for desktop-file-utils (0.26-1ubuntu3) ...
+Processing triggers for gnome-menus (3.36.0-1ubuntu3) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.19) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for mailcap (3.70+nmu1ubuntu1.22.04.1) ...
+```
 
 ## 2. The wall, first
 
 Before anything listens. agy's rule: never `flush ruleset`.
 
-- [ ] **[sudo]** `sudo mkdir -p /etc/gofrado-anki && printf '%s\n' 'add table inet gofrado_anki' 'flush table inet gofrado_anki' 'table inet gofrado_anki {' ' chain output {' '  type filter hook output priority filter; policy accept;' "  oifname \"lo\" tcp dport 8765 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 8787 meta skuid != { $(id -u puck), 0 } reject with tcp reset" "  oifname \"lo\" tcp dport 443 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 5917 meta skuid != { $(id -u puck), $(id -u chen), 0 } reject with tcp reset" ' }' '}' | sudo tee /etc/gofrado-anki/anki-loopback.nft`: only `puck` opens Anki's port (8765) on loopback; the service's port (8787) also lets root through, for `tailscaled`'s `https` (the lead's decision 4, agreed by agy); `tailscale serve`'s port (443) only `puck`, so no one on `uranus` reaches the service through `tailscaled`; the viewer's port (5917) only `puck`, you and root. Check: `sudo nft -c -f /etc/gofrado-anki/anki-loopback.nft` prints nothing
-- [ ] **[sudo]** `printf '%s\n' '[Unit]' 'Description=Gofrado: only puck reaches Anki and its service on loopback' 'Before=network-pre.target' 'Wants=network-pre.target' '[Service]' 'Type=oneshot' 'RemainAfterExit=yes' 'ExecStart=/usr/sbin/nft -f /etc/gofrado-anki/anki-loopback.nft' 'ExecStop=/usr/sbin/nft delete table inet gofrado_anki' '[Install]' 'WantedBy=multi-user.target' | sudo tee /etc/systemd/system/gofrado-anki-nft.service`, as `gofrado-adb-wall.service`
-- [ ] **[sudo]** `sudo systemctl daemon-reload && sudo systemctl enable --now gofrado-anki-nft`. Check: `sudo nft list table inet gofrado_anki` shows the four rules; `sudo nft list tables` still shows `ufw`'s and Tailscale's
+- [x] **[sudo]** `sudo mkdir -p /etc/gofrado-anki && printf '%s\n' 'add table inet gofrado_anki' 'flush table inet gofrado_anki' 'table inet gofrado_anki {' ' chain output {' '  type filter hook output priority filter; policy accept;' "  oifname \"lo\" tcp dport 8765 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 8787 meta skuid != { $(id -u puck), 0 } reject with tcp reset" "  oifname \"lo\" tcp dport 443 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 5917 meta skuid != { $(id -u puck), $(id -u chen), 0 } reject with tcp reset" ' }' '}' | sudo tee /etc/gofrado-anki/anki-loopback.nft`: only `puck` opens Anki's port (8765) on loopback; the service's port (8787) also lets root through, for `tailscaled`'s `https` (the lead's decision 4, agreed by agy); `tailscale serve`'s port (443) only `puck`, so no one on `uranus` reaches the service through `tailscaled`; the viewer's port (5917) only `puck`, you and root. Check: `sudo nft -c -f /etc/gofrado-anki/anki-loopback.nft` prints nothing
+- [x] **[sudo]** `printf '%s\n' '[Unit]' 'Description=Gofrado: only puck reaches Anki and its service on loopback' 'Before=network-pre.target' 'Wants=network-pre.target' '[Service]' 'Type=oneshot' 'RemainAfterExit=yes' 'ExecStart=/usr/sbin/nft -f /etc/gofrado-anki/anki-loopback.nft' 'ExecStop=/usr/sbin/nft delete table inet gofrado_anki' '[Install]' 'WantedBy=multi-user.target' | sudo tee /etc/systemd/system/gofrado-anki-nft.service`, as `gofrado-adb-wall.service`
+- [x] **[sudo]** `sudo systemctl daemon-reload && sudo systemctl enable --now gofrado-anki-nft`. Check: `sudo nft list table inet gofrado_anki` shows the four rules; `sudo nft list tables` still shows `ufw`'s and Tailscale's
+
+```
+chen@uranus % sudo mkdir -p /etc/gofrado-anki && printf '%s\n' 'add table inet gofrado_anki' 'flush table inet gofrado_anki' 'table inet gofrado_anki {' ' chain output {' '  type filter hook output priority filter; policy accept;' "  oifname \"lo\" tcp dport 8765 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 8787 meta skuid != { $(id -u puck), 0 } reject with tcp reset" "  oifname \"lo\" tcp dport 443 meta skuid != $(id -u puck) reject with tcp reset" "  oifname \"lo\" tcp dport 5917 meta skuid != { $(id -u puck), $(id -u chen), 0 } reject with tcp reset" ' }' '}' | sudo tee /etc/gofrado-anki/anki-loopback.nft
+add table inet gofrado_anki
+flush table inet gofrado_anki
+table inet gofrado_anki {
+ chain output {
+  type filter hook output priority filter; policy accept;
+  oifname "lo" tcp dport 8765 meta skuid != 1004 reject with tcp reset
+  oifname "lo" tcp dport 8787 meta skuid != { 1004, 0 } reject with tcp reset
+  oifname "lo" tcp dport 443 meta skuid != 1004 reject with tcp reset
+  oifname "lo" tcp dport 5917 meta skuid != { 1004, 1000, 0 } reject with tcp reset
+ }
+}
+chen@uranus % printf '%s\n' '[Unit]' 'Description=Gofrado: only puck reaches Anki and its service on loopback' 'Before=network-pre.target' 'Wants=network-pre.target' '[Service]' 'Type=oneshot' 'RemainAfterExit=yes' 'ExecStart=/usr/sbin/nft -f /etc/gofrado-anki/anki-loopback.nft' 'ExecStop=/usr/sbin/nft delete table inet gofrado_anki' '[Install]' 'WantedBy=multi-user.target' | sudo tee /etc/systemd/system/gofrado-anki-nft.service
+[Unit]
+Description=Gofrado: only puck reaches Anki and its service on loopback
+Before=network-pre.target
+Wants=network-pre.target
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/nft -f /etc/gofrado-anki/anki-loopback.nft
+ExecStop=/usr/sbin/nft delete table inet gofrado_anki
+[Install]
+WantedBy=multi-user.target
+chen@uranus % sudo systemctl daemon-reload && sudo systemctl enable --now gofrado-anki-nft       /
+Created symlink /etc/systemd/system/multi-user.target.wants/gofrado-anki-nft.service → /etc/systemd/system/gofrado-anki-nft.service.
+chen@uranus % sudo nft list table inet gofrado_anki                                              /
+table inet gofrado_anki {
+	chain output {
+		type filter hook output priority filter; policy accept;
+		oifname "lo" tcp dport 8765 meta skuid != 1004 reject with tcp reset
+		oifname "lo" tcp dport 8787 meta skuid != { 0, 1004 } reject with tcp reset
+		oifname "lo" tcp dport 443 meta skuid != 1004 reject with tcp reset
+		oifname "lo" tcp dport 5917 meta skuid != { 0, 1000, 1004 } reject with tcp reset
+	}
+}
+chen@uranus % sudo nft list tables                                                               /
+table ip filter
+table ip nat
+table ip6 filter
+table ip6 nat
+table ip mangle
+table ip6 mangle
+table inet gofrado_adb
+table inet gofrado_anki
+```
 
 ## 3. The virtual display (as `puck`)
 
-- [ ] `printf '%s\n' '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' >> ~/.profile && . ~/.profile`: once, so `systemctl --user` works in every `puck` shell, after a reboot and in the undo. Check: `echo $XDG_RUNTIME_DIR` gives `/run/user/` and `puck`'s number
-- [ ] `printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -` makes the display's cookie, off every command line. Check: `stat -c '%a' ~/.Xauthority` gives `600`, and `xauth -f ~/.Xauthority list | awk '{print $2, length($3)}'` gives `MIT-MAGIC-COOKIE-1 32` (never the cookie itself)
-- [ ] `mkdir -p ~/.config/systemd/user && printf '%s\n' '[Unit]' 'Description=Xvfb :17 for Anki' '[Service]' 'ExecStart=/usr/bin/Xvfb :17 -screen 0 1280x800x24 -nolisten tcp -auth %h/.Xauthority' 'Restart=always' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki-display.service` writes the display's unit
-- [ ] `systemctl --user daemon-reload && systemctl --user enable --now anki-display` starts it. Check: `systemctl --user is-active anki-display` gives `active`
+- [x] `printf '%s\n' '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' >> ~/.profile && . ~/.profile`: once, so `systemctl --user` works in every `puck` shell, after a reboot and in the undo. Check: `echo $XDG_RUNTIME_DIR` gives `/run/user/` and `puck`'s number
+- [x] `printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -` makes the display's cookie, off every command line. Check: `stat -c '%a' ~/.Xauthority` gives `600`, and `xauth -f ~/.Xauthority list | awk '{print $2, length($3)}'` gives `MIT-MAGIC-COOKIE-1 32` (never the cookie itself)
+- [x] `mkdir -p ~/.config/systemd/user && printf '%s\n' '[Unit]' 'Description=Xvfb :17 for Anki' '[Service]' 'ExecStart=/usr/bin/Xvfb :17 -screen 0 1280x800x24 -nolisten tcp -auth %h/.Xauthority' 'Restart=always' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki-display.service` writes the display's unit
+- [x] `systemctl --user daemon-reload && systemctl --user enable --now anki-display` starts it. Check: `systemctl --user is-active anki-display` gives `active`
+
+```
+chen@uranus % printf '%s\n' '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' >> ~/.profile && . ~/.profile
+chen@uranus % echo $XDG_RUNTIME_DIR                                                              /
+/run/user/1000
+chen@uranus % source .zshrc                                                                      /
+source: no such file or directory: .zshrc
+chen@uranus [127] % source .profile                                                              /
+source: no such file or directory: .profile
+chen@uranus [127] % source ~/.zshrc                                                              /
+chen@uranus % echo $XDG_RUNTIME_DIR                                                              /
+/run/user/1000
+chen@uranus % printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -` makes the display's cookie, off every command line. Check: `stat -c '%a' ~/.Xauthority` gives `600`, and `xauth -f ~/.Xauthority list | awk '{print $2, length($3)}
+pipe pipe quote>
+chen@uranus [130] % printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -` makes the display's cookie, off every command line. Check: `stat -c '%a' ~/.Xauthority` gives `600`, and `xauth -f ~/.Xauthority list | awk '{print $2, length($3)}'
+zsh: unmatched '
+zsh: parse error in command substitution
+chen@uranus % printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -                    /
+Using authority file /home/chen/.Xauthority
+Writing authority file /home/chen/.Xauthority
+chen@uranus % stat -c '%a' ~/.Xauthority                                                         /
+600
+chen@uranus % xauth -f ~/.Xauthority list | awk '{print $2, length($3)}'                         /
+MIT-MAGIC-COOKIE-1 32
+MIT-MAGIC-COOKIE-1 32
+MIT-MAGIC-COOKIE-1 32
+MIT-MAGIC-COOKIE-1 32
+chen@uranus % mkdir -p ~/.config/systemd/user && printf '%s\n' '[Unit]' 'Description=Xvfb :17 for Anki' '[Service]' 'ExecStart=/usr/bin/Xvfb :17 -screen 0 1280x800x24 -nolisten tcp -auth %h/.Xauthority' 'Restart=always' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki-display.service
+chen@uranus % systemctl --user daemon-reload && systemctl --user enable --now anki-display       /
+Created symlink /home/chen/.config/systemd/user/default.target.wants/anki-display.service → /home/chen/.config/systemd/user/anki-display.service.
+chen@uranus % systemctl --user is-active anki-display                                            /
+active
+chen@uranus %
+```
+
+**Sections 1 and 2 done by Chen, 22 December 2026, by 14:15 UTC. Section 3 first ran as `chen`; undone in `chen`'s account and run again as `puck` at 14:17, all five checks as expected.**
+
+```
+chen@uranus % systemctl --user disable --now anki-display && rm -f ~/.config/systemd/user/anki-display.service && systemctl --user daemon-reload
+xauth -f ~/.Xauthority remove :17
+grep -cxF '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' ~/.profile
+grep -vxF '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' ~/.profile > ~/.profile.new && mv ~/.profile.new ~/.profile
+systemctl --user is-active anki-display; ls /tmp/.X11-unix/ | grep -c X17; xauth -f ~/.Xauthority list | grep -c ':17'
+Removed /home/chen/.config/systemd/user/default.target.wants/anki-display.service.
+1
+inactive
+0
+0
+chen@uranus [1] % cd / && sudo -iu puck                                                          /
+puck@uranus:~$ printf '%s\n' '[ -n "${XDG_RUNTIME_DIR:-}" ] || export XDG_RUNTIME_DIR="/run/user/$(id -u)"' >> ~/.profile && . ~/.profile
+printf 'add :17 . %s\n' "$(mcookie)" | xauth -f ~/.Xauthority -
+mkdir -p ~/.config/systemd/user && printf '%s\n' '[Unit]' 'Description=Xvfb :17 for Anki' '[Service]' 'ExecStart=/usr/bin/Xvfb :17 -screen 0 1280x800x24 -nolisten tcp -auth %h/.Xauthority' 'Restart=always' '[Install]' 'WantedBy=default.target' > ~/.config/systemd/user/anki-display.service
+systemctl --user daemon-reload && systemctl --user enable --now anki-display
+xauth:  file /home/puck/.Xauthority does not exist
+Using authority file /home/puck/.Xauthority
+Writing authority file /home/puck/.Xauthority
+Created symlink /home/puck/.config/systemd/user/default.target.wants/anki-display.service → /home/puck/.config/systemd/user/anki-display.service.
+puck@uranus:~$ whoami; echo "$XDG_RUNTIME_DIR"; stat -c '%a' ~/.Xauthority; xauth -f ~/.Xauthority list | awk '{print $2, length($3)}'; systemctl --user is-active anki-display
+puck
+/run/user/1004
+600
+MIT-MAGIC-COOKIE-1 32
+active
+```
 
 ## 4. Anki (as `puck`)
 
