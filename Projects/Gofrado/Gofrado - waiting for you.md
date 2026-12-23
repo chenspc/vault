@@ -3,26 +3,33 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 16:59 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 17:10 UTC, by the Claude lead==
 
 ## Where the run stands
 
 - **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line, one queue for every worker (P6), **is merged** (your yes, 14:16; answer 553). Two installs follow, one now and one later (just below)
-- **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is built and safe for your data by agy's review (14:32)**. The small fix (by night, the words on the gold buttons were hard to read) is built, and its last two checks are running. What to try: [[Gofrado - 0.68.0 what to try 23 December 2026]] It will say 0.68.0
+- **On your phone: J-34. 0.68.0 is ready to install** (just below): look B, one Settings page, "Write a meaning"
 
-## Now: the shared queue (2 min of yours)
+## Now: install 0.68.0 on your iPhone (10 min)
 
-- [x] The first install, the Linux machines' pollers: done, they work by the new rules since about 15:30
-- [ ] **Reinstall agy's worker on the Studio** (3 min, `sudo`). It waits for Xcode before every turn, reading ones too; the reinstall ends that (answer 500). Over SSH as `talion` the sign-in cannot be read, so it is done **on the Studio, in your own account**:
+- [ ] On the MacBook:
     ```sh
-    cd /
-    U=$(id -u talion)
-    as_talion() { sudo /bin/launchctl asuser "$U" /usr/bin/sudo -H -u talion /usr/bin/env -i HOME=/Users/talion USER=talion LOGNAME=talion PATH=/Users/talion/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin "$@"; }
-    as_talion HTTPS_PROXY=http://127.0.0.1:18443 HTTP_PROXY=http://127.0.0.1:18443 NO_PROXY=127.0.0.1,localhost,::1 /Users/talion/.local/bin/agy login --status >/dev/null 2>&1 && echo "SIGNED IN" || echo "NOT SIGNED IN"
-    as_talion /bin/sh -c 'cd "$HOME/channel/bin" && sh tools/channel-launchd-agy-studio/install.sh install'
+    cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
     ```
-- [ ] **`chen cc`** on the MacBook (1 min): the Command Centre that can install by itself, off until you turn it on (answer 546; agy passed it at 16:41)
-- [ ] **Your yes to T-43** (asked in the chat, 16:36): the Studio's push tool lets a room send its `vectors/`. agy passed it at 15:52. After it come the Studio's own steps, with `sudo`
+    The last line begins with `0bc45c84`. Then build to your iPhone from Xcode as usual
+- [ ] What to try, ten lines: [[Gofrado - 0.68.0 what to try 23 December 2026]]
+
+## Now: the shared queue
+
+- [x] The Linux machines' pollers work by the new rules (since about 15:30); agy's worker on the Studio is reinstalled (16:58)
+- [ ] **The new poller cannot be read by the Mac's own `sh`** (one apostrophe in a comment), so both of the Studio's stand idle; nothing was harmed. Mended (T-45); agy checks it. **One line on the MacBook proves it there:**
+    ```sh
+    /bin/sh -n ~/Library/CloudStorage/Dropbox/_claude/exploration/t45-check/channel-poll.sh && echo READS || echo FAILS; /usr/bin/find /tmp/ -maxdepth 0 -print -quit
+    ```
+    It should say `READS` and then `/tmp/`
+- [ ] **Your yes to two merges into `team` `main`** (asked in the chat, 17:10): T-43 (a room may send its `vectors/`; agy passed it) and T-45 (the above, once agy passes it). Then `chen update && chen pollers`
+- [ ] **`chen cc`** on the MacBook (1 min): the Command Centre that can install by itself, off until you turn it on (answer 546)
+- **Later:** the Studio's own steps, with `sudo`
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
