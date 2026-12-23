@@ -3,12 +3,12 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 11:18 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 12:42 UTC, by the Claude lead==
 
 ## Where the run stands
 
 - **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: built, and in its last round of fixes after agy's check. **It will need one yes from you before it is merged**; I ask when it has passed
-- **Your next install:** J-34 is ready now. **J-37 (look B, one Settings page, "Write a meaning") is joined** and has one last piece to go; it will say 0.68.0
+- **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is joined** and has one last piece to go; it will say 0.68.0
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
@@ -41,15 +41,8 @@
 
 Claude builds them now and agy checks (your yes, 03:40).
 
-- [ ] **One paste for the plans' limits** (2 min; MacBook; when you are next at the MacBook: the pressure page shows "not read" for the plans until then). It changes nothing. It prints the names of the fields, percentages and reset times, and hides every other text, your account's name included. Send me all of it:
-
-```sh
-cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/command-centre
-agy --version; agy usage --json </dev/null | python3 usage-shape.py agy
-claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json --verbose </dev/null | python3 usage-shape.py claude
-```
-
-- [ ] **`chen cc`, once more only** (when the pages have passed; the lead says when). macOS keeps the installed folder closed to the lead, so a small design (T-38) lets the Command Centre install by itself what agy has passed. It comes to you for a yes before it is built
+- [x] **The paste for the plans' limits** (12:21): it costs nothing to ask, and it showed that the page would have read none of Claude's bars. Mended
+- [ ] **`chen cc`, once more only** (when the pages have passed; the lead says when). macOS keeps the installed folder closed to the lead, so the Command Centre will install by itself what agy has passed (T-38; **your yes, 12:21**, answer 546). It is being built, and stays off until you switch it on
 
 ## New: one look on iPhone and Android
 
@@ -79,25 +72,19 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 ## Coming to you (nothing to do yet; the lead says when)
 
 - [x] **`chen merge` and `chen ff`:** the lead's from now on, once both families have checked (answers 519 and 520). Nothing for you to type
-- [ ] **Deploy the service: ready now** (5 min; MacBook; before the app is installed). `main` of `service` moved to C-111's last fix at 02:32, passed by both families. On the MacBook:
+- [ ] **Deploy the service, 0.58.0** (5 min; MacBook). `main` of `service` moved to J-36 at 12:42, passed by both families:
 
 ```sh
-cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && ./deploy/install.sh
+cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && git log --oneline -1 && ./deploy/install.sh
 ```
 
-- [ ] **Install the app: ready** (10 min; MacBook and iPhone; after the service above). `main` moved to **J-34** at 08:47, passed by both families; it holds J-32, so one install does both. It still says 0.67.0 (6700):
-
-```sh
-cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
-```
-
-  The last line begins with `08c6a5f`. Then build to your iPhone from Xcode as usual. What to try: [[Gofrado - J-32 what to try 23 December 2026]], its first part is J-34's
-  **Or wait for the next one:** look B, the one Settings page and "Write a meaning" are being joined for later today (J-37). If you want to install only once today, that is the one
+  The log line begins with `aa9430e`. Then, on the phone: Settings, "From your Mac", brings your own streaks and their days
+- [x] **The app J-34 is installed** (12:41)
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)
 
-- [ ] **The website's repository, for the lead:** GitHub, your organisation's Settings, GitHub Apps, Claude, Configure: add `gofrado/site` to the repositories it may use. The site is built and with agy for its check; without this I cannot open or merge its pull request, as you allowed
+- [x] **The website's repository** is open to the lead (12:21). agy has passed the pages
 - [ ] **The support address** for the site (an alias, not your own): the site stays unpublished until it has one
 - [ ] **Answer 487, agy's read-only app copy on `uranus`:** steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It lets agy on Linux read app pieces, which takes load off the Studio
 - [ ] **U-1's phone step** (section 9 of [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]]), after J-32 is on your phone; and **its reboot check**, when no turn runs there: `sudo reboot` on `uranus`, then as `puck` `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
