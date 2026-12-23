@@ -3,11 +3,11 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 00:41 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 00:53 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 34 is open until 23:00 on 23 December.** Its main line is P6 (one queue for every worker): three of its four remaining parts are being built or are built (T-28, T-29, T-30); none is merged
+- **Run 34 is open until 23:00 on 23 December.** Its main line is P6 (one queue for every worker): its parts: (T-28 and T-29 built, in agy's check; T-30 building; T-31, a small third part of the Studio's side, queued); none is merged
 - **The next release, J-32, passed its review and is held for question 1**
 
 ## Six questions, to clear the next two days
@@ -15,18 +15,18 @@
 A bare "yes" takes the suggestion; "yes to all" takes all six.
 
 **1. J-32: hold it, or release it at 07:00?** The Mac writes its reading times without an offset, and J-32's phone copies them as they are, so a piece first opened on the Mac never counts as read on the phone.
-- (a) Hold J-32 until the fix is in it: the phone gives the Mac's times the Mac's offset as they arrive ("way B", signed by agy before it is built). You install once, and no phone holds a record that needs mending. The J-32 tries and U-1's phone step wait with it
-- (b) Release at 07:00 knowing this; the fix follows, with a one-time mend of the records your phone made meanwhile
+- (a) Hold J-32 until the Mac's service has the fix, then `chen ff service C-111` first and `chen ff app J-32` after it
+- (b) Release at 07:00 without the fix: your phone may then keep records that need a one-time mend
 
 > [!NOTE] Claude
-> My suggestion: (a). The workshop loses nothing: app pieces already build on J-32's branch (answer 510). Either way, please do not run `chen ff service C-111` until I say C-111-fix-4 has passed.
+> My suggestion: (a). **Changed at 00:53, for the better:** I had planned the fix in the app. Reading the code, the Mac's service can simply send its times with the offset, which J-32 already reads rightly. So J-32 does not change, and nothing needs mending as long as the service goes first. The fix (C-111-fix-5) is queued; its check and agy's level 3 re-check follow. The workshop loses nothing by waiting (answer 510). Please do not run `chen ff service C-111` until I say it has passed.
 
 Your answer:
 
 **2. Has any of your phones or iPads run a build newer than 0.67.0?** Only such a build can hold those reading records.
 
 > [!NOTE] Claude
-> I expect "no": 0.67.0 is the last release. If "no", the fix needs no mend for question 1 (a).
+> I expect "no": 0.67.0 is the last release. If "no", there is nothing to mend.
 
 Your answer:
 
@@ -40,7 +40,7 @@ Your answer:
 Your answer:
 
 **4. What do the workers build once P6's parts are checked?** P6 then waits for your merges and installs.
-- (a) Only what you have already approved: on the Studio, the open app chains (M-202, O-706, question 1's fix), then the next pieces of your 20 December designs; on Linux, Android's Wave 2 and the website (W-101)
+- (a) Only what you have already approved: on the Studio, the open app chains (M-202, O-706), then the next pieces of your 20 December designs; on Linux, Android's Wave 2 and the website (W-101)
 - (b) Something else first (say what)
 
 > [!NOTE] Claude
@@ -66,6 +66,9 @@ Your answer:
 
 ## If you have ten minutes
 
+- [ ] **A-417 (Android, agy's build) is paused in your name: may I start it again?** It stopped at 00:25 on a one-second network fault before building anything, and agy-lead asks for it too. This chat's own guard stopped me from lifting the pause without your word
+- [ ] **`chen merge team 100`**, or your word that I may: agy-lead's three letters (its replies on run 34, the hand-over and the Studio's sign-in); no code. The same guard stopped me
+
 - [ ] **Is agy still signed in on the Studio?** As your admin user on the Studio, paste the whole block. It changes nothing and prints one line, `SIGNED_IN` or `LAPSED`; send me that word. `SIGNED_IN` means T-18 can be installed with no new sign-in; `LAPSED` means answer 332's choice comes back to you
 
 ```sh
@@ -78,8 +81,8 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 
 ## Coming to you (nothing to do yet; the lead says when)
 
-- [ ] **Merges, gathered into one sitting a day:** T-27 (`chen pollers` waits for a running turn), P6's T-28 to T-30, Z-219, and #93 (the rules in force: one small update left, then agy's look)
-- [ ] **`chen ff service C-111`**, once C-111-fix-4 has passed agy's level 3 re-check
+- [ ] **Merges, gathered into one sitting a day:** T-27 (`chen pollers` waits for a running turn), P6's T-28 to T-31, Z-219, and #93 (the rules in force: one small update left, then agy's look)
+- [ ] **`chen ff service C-111`**, once C-111-fix-5 has passed agy's level 3 re-check; before J-32
 - [ ] **`chen ff app J-32`** and its tries, by your answer to question 1
 - [ ] Until T-27 is merged: `chen pollers` only when `chen pollers status` shows no agy turn running
 
