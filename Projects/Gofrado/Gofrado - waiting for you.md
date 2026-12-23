@@ -22,11 +22,12 @@
 ## New: system pressure (your ask of 01:51)
 
 - [ ] **[Gofrado system pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc):** a first look with tonight's real figures. Say what you would change before it is built into the Command Centre (T-34 to T-37)
-- [ ] **Free the Studio's disk** (3 min; MacBook; before 23 Dec 09:00: it was at 64 GB at 01:33 and falling about 5.5 GB an hour). The block is in the lead's chat
-- [ ] **May the Studio's rooms delete their own old simulator copies?** They may free nothing today. A yes queues Z-226, and this stops coming back to you
+- [x] Free the Studio's disk of old simulator copies: done at 02:06, nothing to delete
+- [ ] **Find what fills the Studio's disk** (3 min; MacBook; before 23 Dec 09:00: 61 GB at 02:06 and falling about 5.5 GB an hour). The second block is in the lead's chat; it only reads. Send me what it prints
+- [ ] **The Studio's rooms and their simulator copies:** nothing to answer now. The lead asks again if they turn out to be the cause
 - [ ] **May the Command Centre write its pressure figures to a branch of `team`?** Percentages, hours and gigabytes only, so that the lead chat can see them. It has written nothing to GitHub until now
-- [ ] **Claude's free limit reset** (1 min; phone; late on 24 Dec, before 25 Dec 07:59: it is lost): claude.ai, Settings, Usage, "Reset for free". Not before then: it clears whatever the week has used by that moment
-- [ ] **Are the two monthly credits claimed?** (5 min; any browser; this week.) Claude's $200 for the API: claude.ai, Settings, Billing, "API credits". Google's $100: the Google Developer Program's Benefits page. Tell me yes or no for each
+- [ ] **Claude's free limit reset** (1 min; phone; before bed on 24 Dec: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
+- [x] **Both monthly credits are claimed** (your word, 02:07)
 
 ## If you have ten minutes
 
