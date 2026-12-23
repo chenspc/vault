@@ -72,13 +72,7 @@ Claude builds them now and agy checks (your yes, 03:40).
 ## Coming to you (nothing to do yet; the lead says when)
 
 - [x] **`chen merge` and `chen ff`:** the lead's from now on, once both families have checked (answers 519 and 520). Nothing for you to type
-- [ ] **Deploy the service, 0.58.0** (5 min; MacBook). `main` of `service` moved to J-36 at 12:42, passed by both families:
-
-```sh
-cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && git log --oneline -1 && ./deploy/install.sh
-```
-
-  The log line begins with `aa9430e`. Then, on the phone: Settings, "From your Mac", brings your own streaks and their days
+- [x] **The service 0.58.0 is deployed** (12:53), and your streaks come across
 - [x] **The app J-34 is installed** (12:41)
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
