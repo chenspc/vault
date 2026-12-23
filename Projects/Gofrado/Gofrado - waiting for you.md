@@ -3,12 +3,12 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 02:00 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 11:18 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: T-27 to T-29 are built and in agy's check, T-30 is building, T-31 is queued. None is merged
-- **The next release, J-32, passed its review and waits for the service's fix** (C-111-fix-5): the service first, then the app. I tell you when
+- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: built, and in its last round of fixes after agy's check. **It will need one yes from you before it is merged**; I ask when it has passed
+- **Your next install:** J-34 is ready now. **J-37 (look B, one Settings page, "Write a meaning") is joined** and has one last piece to go; it will say 0.68.0
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
@@ -41,7 +41,7 @@
 
 Claude builds them now and agy checks (your yes, 03:40).
 
-- [ ] **One paste for the plans' limits** (2 min; MacBook; before 23 Dec 12:00: the pressure page's readings wait for it). It changes nothing. It prints the names of the fields, percentages and reset times, and hides every other text, your account's name included. Send me all of it:
+- [ ] **One paste for the plans' limits** (2 min; MacBook; when you are next at the MacBook: the pressure page shows "not read" for the plans until then). It changes nothing. It prints the names of the fields, percentages and reset times, and hides every other text, your account's name included. Send me all of it:
 
 ```sh
 cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/command-centre
@@ -53,7 +53,7 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **The iPhone in look B is built** (07:30; `team`, `pictures/U-30-before-and-after.jpg`); its finish follows. **Android in look B is built** (06:00; `team`, `pictures/look/android-in-look-b-built.jpg`), and waits for agy's check. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **The iPhone in look B is built** (07:30; `team`, `pictures/U-30-before-and-after.jpg`); its finish follows. **Android in look B passed agy's check and is in `android` `main`** (11:15; pictures: `team`, `pictures/look/android-in-look-b-built.jpg`). **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear
 
 ## New: the project map
 
