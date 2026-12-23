@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 20:30 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 20:32 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -30,7 +30,7 @@
 - [x] The mended poller is on all four machines (18:14), and agy's worker on the Studio works again
 - [x] Your yes to T-47 (18:57, answer 555): merged
 - [x] **The Studio's disk** (20:29): three snapshots cleared, from 70 GB free to 148 GB
-- [ ] **Not yet: 0.69.0 for your iPhone.** It is built (the bookcases, your own highlighters) and is in its two checks. The steps come here when both pass
+- [ ] **0.69.0 for your iPhone** (5 min to install, 8 to try): [[Gofrado - 0.69.0 what to try 23 December 2026]]. Your own highlighters, and the bookcases in Gofrado's drawing
 - [ ] **On 24 December, once I say:** [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]] (5 min, `sudo`)
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
