@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 23 December 2026, 23:34 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 23:38 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **Nothing below stops the workers tonight, but for the Studio's disk.**
 
@@ -28,8 +28,8 @@ df -h /System/Volumes/Data | tail -1
     - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
     - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
 - [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
-- [ ] **[Tags, and linked notes: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (3 min; section 6, at the bottom; your ask of 23:31). "As drawn", or what you would change, and one question:
-    - [ ] Where do you link notes: in Gofrado, with a copy for Obsidian that has the tags and links in it (suggested), or in Obsidian alone, with Gofrado only for the tags?
+- [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (6 min; sections 6 and 7, at the bottom; your asks of 23:31 and 23:35). "As drawn", or what you would change, and one yes or no:
+    - [ ] May a thought or a highlight be sent to the AI you chose when you add an AI tag? It is shown to you first, until you say otherwise for that tag (suggested: yes)
 - [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
     - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
     - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
