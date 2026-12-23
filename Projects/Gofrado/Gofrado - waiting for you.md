@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 17:10 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 17:26 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -12,23 +12,23 @@
 
 ## Now: install 0.68.0 on your iPhone (10 min)
 
-- [ ] On the MacBook:
+- [x] The MacBook's copy is at `0bc45c84` (17:11):
     ```sh
     cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
     ```
-    The last line begins with `0bc45c84`. Then build to your iPhone from Xcode as usual
+- [ ] Build to your iPhone from Xcode as usual, if you have not yet
 - [ ] What to try, ten lines: [[Gofrado - 0.68.0 what to try 23 December 2026]]
 
 ## Now: the shared queue
 
 - [x] The Linux machines' pollers work by the new rules (since about 15:30); agy's worker on the Studio is reinstalled (16:58)
-- [ ] **The new poller cannot be read by the Mac's own `sh`** (one apostrophe in a comment), so both of the Studio's stand idle; nothing was harmed. Mended (T-45); agy checks it. **One line on the MacBook proves it there:**
+- [x] **The new poller could not be read by the Mac's own `sh`:** mended (T-45), and your MacBook reads it (`READS`, 17:11)
+- [x] **Your yes to T-43 and T-45** (17:11, answer 554). T-43 is merged; T-45 follows when agy passes it. **Then, not before:** `chen update && chen pollers`; I tell you
+- [ ] **The Command Centre's page is empty since the 17:11 install:** our fault (it opens away from its data). This brings it back, 1 minute, on the MacBook:
     ```sh
-    /bin/sh -n ~/Library/CloudStorage/Dropbox/_claude/exploration/t45-check/channel-poll.sh && echo READS || echo FAILS; /usr/bin/find /tmp/ -maxdepth 0 -print -quit
+    cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh --plain
     ```
-    It should say `READS` and then `/tmp/`
-- [ ] **Your yes to two merges into `team` `main`** (asked in the chat, 17:10): T-43 (a room may send its `vectors/`; agy passed it) and T-45 (the above, once agy passes it). Then `chen update && chen pollers`
-- [ ] **`chen cc`** on the MacBook (1 min): the Command Centre that can install by itself, off until you turn it on (answer 546)
+    The version that installs by itself is being mended (T-38-fix-3); until I say, no `chen cc`
 - **Later:** the Studio's own steps, with `sudo`
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
