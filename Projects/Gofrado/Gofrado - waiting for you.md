@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 16:36 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 16:59 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -13,10 +13,15 @@
 ## Now: the shared queue (2 min of yours)
 
 - [x] The first install, the Linux machines' pollers: done, they work by the new rules since about 15:30
-- [ ] **agy's poller on the Studio has claimed nothing since 14:32.** On the MacBook, in your own account; it only reads. Send me what it prints:
+- [ ] **Reinstall agy's worker on the Studio** (3 min, `sudo`). It waits for Xcode before every turn, reading ones too; the reinstall ends that (answer 500). Over SSH as `talion` the sign-in cannot be read, so it is done **on the Studio, in your own account**:
     ```sh
-    chen pollers status
+    cd /
+    U=$(id -u talion)
+    as_talion() { sudo /bin/launchctl asuser "$U" /usr/bin/sudo -H -u talion /usr/bin/env -i HOME=/Users/talion USER=talion LOGNAME=talion PATH=/Users/talion/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin "$@"; }
+    as_talion HTTPS_PROXY=http://127.0.0.1:18443 HTTP_PROXY=http://127.0.0.1:18443 NO_PROXY=127.0.0.1,localhost,::1 /Users/talion/.local/bin/agy login --status >/dev/null 2>&1 && echo "SIGNED IN" || echo "NOT SIGNED IN"
+    as_talion /bin/sh -c 'cd "$HOME/channel/bin" && sh tools/channel-launchd-agy-studio/install.sh install'
     ```
+- [ ] **`chen cc`** on the MacBook (1 min): the Command Centre that can install by itself, off until you turn it on (answer 546; agy passed it at 16:41)
 - [ ] **Your yes to T-43** (asked in the chat, 16:36): the Studio's push tool lets a room send its `vectors/`. agy passed it at 15:52. After it come the Studio's own steps, with `sudo`
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
