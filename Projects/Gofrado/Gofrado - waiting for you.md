@@ -3,12 +3,12 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 12:42 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 14:12 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: built, and in its last round of fixes after agy's check. **It will need one yes from you before it is merged**; I ask when it has passed
-- **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is joined** and has one last piece to go; it will say 0.68.0
+- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: built, and passed by agy at 13:52; a small check of its join with `main` is running. **It needs one yes from you before it is merged:** asked in the chat at 14:12
+- **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is built**, and its last two checks are running; it will say 0.68.0
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
@@ -56,7 +56,7 @@ Claude builds them now and agy checks (your yes, 03:40).
 
 - [ ] **[Gofrado system pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc):** a first look with tonight's real figures. Say what you would change before it is built into the Command Centre (T-34 to T-37)
 - [x] Free the Studio's disk of old simulator copies: done at 02:06, nothing to delete
-- [x] **What fills the Studio's disk:** found at 02:21. Six old simulator copies deleted; Time Machine's snapshots hold their space for up to a day. Nothing more for you
+- [x] **What fills the Studio's disk:** Time Machine's local snapshots. Your clearing of three of them at 13:56 took it from 13 GB free to 116 GB. A lasting cure is to be designed
 - [x] **The Studio's rooms may delete their own old simulator copies** (your yes, 02:08): Z-226 is queued
 - [x] **The Command Centre may write its pressure figures to `team`** (your yes, 02:08)
 - [ ] **Claude's free limit reset** (1 min; phone; before 24 Dec 23:00: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
