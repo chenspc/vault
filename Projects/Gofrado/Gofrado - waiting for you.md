@@ -23,6 +23,7 @@
     - [ ] Capture: the passage panel goes away as soon as a thought has begun. At once, or after a few words?
     - [ ] Captured: one page with Thoughts, Words and phrases, Names, and Highlights
     - [x] **The space above the keyboard:** yes, the title and the captions go away while you type (03:46, answer 533)
+    - [ ] **Capture as one page that changes shape** (row 5): the text stays above; the half below is the keyboard, then the source, then the word. Do you like it? And one box for a thought and a passage, in place of two?
 - [x] **"The rules in force" is merged** (`team` pull request #93; your yes, 03:33; answer 529)
 - [ ] **What the AI costs a reader** (`reports/Z-229.md`): about $0.06 a month for a few words a week, $3 for a book a fortnight with cards, $38 for very heavy use; about a quarter of that on cheaper models, if they prove good enough. The prices are two to four weeks old. Four questions:
     - [ ] May small trials make real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
