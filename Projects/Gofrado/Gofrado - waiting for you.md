@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 19:43 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 20:30 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -29,10 +29,7 @@
 - [x] `chen cc` with the mended page: run (your word, 19:03). If the page is ever empty: `sh install.sh --plain` in its folder, and tell me
 - [x] The mended poller is on all four machines (18:14), and agy's worker on the Studio works again
 - [x] Your yes to T-47 (18:57, answer 555): merged
-- [ ] **Tonight, about 21:30: free the Studio's disk again** (1 min, `sudo`, on the Studio). It had 81 GB free at 19:24 and would be full at about 03:00:
-    - [ ] `df -h /System/Volumes/Data | tail -1`
-    - [ ] `sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4`
-    - [ ] `df -h /System/Volumes/Data | tail -1`, and send me the lines
+- [x] **The Studio's disk** (20:29): three snapshots cleared, from 70 GB free to 148 GB
 - [ ] **Not yet: 0.69.0 for your iPhone.** It is built (the bookcases, your own highlighters) and is in its two checks. The steps come here when both pass
 - [ ] **On 24 December, once I say:** [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]] (5 min, `sudo`)
 
