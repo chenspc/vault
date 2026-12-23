@@ -24,8 +24,8 @@
 - [ ] **[Gofrado system pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc):** a first look with tonight's real figures. Say what you would change before it is built into the Command Centre (T-34 to T-37)
 - [x] Free the Studio's disk of old simulator copies: done at 02:06, nothing to delete
 - [ ] **Find what fills the Studio's disk** (3 min; MacBook; before 23 Dec 09:00: 61 GB at 02:06 and falling about 5.5 GB an hour). The second block is in the lead's chat; it only reads. Send me what it prints
-- [ ] **The Studio's rooms and their simulator copies:** nothing to answer now. The lead asks again if they turn out to be the cause
-- [ ] **May the Command Centre write its pressure figures to a branch of `team`?** Percentages, hours and gigabytes only, so that the lead chat can see them. It has written nothing to GitHub until now
+- [x] **The Studio's rooms may delete their own old simulator copies** (your yes, 02:08): Z-226 is queued
+- [x] **The Command Centre may write its pressure figures to `team`** (your yes, 02:08)
 - [ ] **Claude's free limit reset** (1 min; phone; before bed on 24 Dec: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
 - [x] **Both monthly credits are claimed** (your word, 02:07)
 
