@@ -3,12 +3,12 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 14:30 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 14:36 UTC, by the Claude lead==
 
 ## Where the run stands
 
 - **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line, one queue for every worker (P6), **is merged** (your yes, 14:16; answer 553). Two installs follow, one now and one later (just below)
-- **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is built**, and its last two checks are running; it will say 0.68.0
+- **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is built and safe for your data by agy's review (14:32)**. One small fix first: by night, the words on the gold buttons were hard to read. It will say 0.68.0
 
 ## Now: the shared queue's first install (2 min of yours, on the MacBook)
 
