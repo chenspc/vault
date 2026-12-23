@@ -15,6 +15,10 @@
 - [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
 - [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
 
+## First, one yes: the Studio's disk
+
+- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; before 23 Dec 09:00: three pieces are held for it.) The disk fell from 47.6 to 28.5 GB free between 03:25 and 04:15. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
+
 ## New this morning: pictures to look at, and one yes
 
 - [ ] **[Read later, notes and Captured: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (5 min; any device). Nothing on them is built yet. Four things to say, or just "as drawn":
