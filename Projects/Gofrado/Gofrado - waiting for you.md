@@ -31,9 +31,7 @@ chen lane-hold clear agy@linux
 
 If it names anything more, leave it and send the lead the line. T-39, being built now, keeps agy from updating itself inside a turn; it comes to you with the workers' chain (T-28 to T-31)
 
-## First, one yes: the Studio's disk
-
-- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; today; three pieces are held for it.) The disk fell from 47.6 to 12.4 GB free between 03:25 and 05:16 and was at 25.6 at 09:25: it goes up and down with the builds. The rooms stop by themselves at 3 GB. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
+- [x] **The rooms delete their own Release build caches** (your yes, 09:51; answer 543). In force now, and `build.sh` will do it by itself (Z-239)
 
 ## New this morning: pictures to look at, and one yes
 
