@@ -17,7 +17,7 @@
 
 ## First of all: agy on Linux has stopped, and only you can start it
 
-- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: five checks wait behind it). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
+- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: eight checks and signatures wait behind it). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
 
 ```
 chen lane-hold status agy@linux
@@ -33,7 +33,7 @@ If it names anything more, leave it and send the lead the line. T-39, being buil
 
 ## First, one yes: the Studio's disk
 
-- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; as soon as you are up: seven pieces are held for it.) The disk fell from 47.6 to 15.2 GB free between 03:25 and 04:50, and the rooms stop by themselves at 3 GB. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
+- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; today; five pieces are held for it.) The disk fell from 47.6 to 12.4 GB free between 03:25 and 05:16 and was back at 21.6 by 05:59. The rooms stop by themselves at 3 GB. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
 
 ## New this morning: pictures to look at, and one yes
 
@@ -67,7 +67,7 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear, with **two questions** beside it: who gets it, and may Gofrado read the day's calendar
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **Android in look B is built** (06:00; `team`, `pictures/look/android-in-look-b-built.jpg`), and waits for agy's check. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear, with **two questions** beside it: who gets it, and may Gofrado read the day's calendar
 
 ## New: the project map
 
