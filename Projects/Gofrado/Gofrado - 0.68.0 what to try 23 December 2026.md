@@ -7,7 +7,7 @@
 
 - [ ] **It opens** on your phone, in "On my Mac", with your books, thoughts and words as they were. Settings, at its foot: "Gofrado 0.68.0 (6800)"
 - [ ] **Home, Capture and Review by day:** warm cream between the cards, never plain white
-- [ ] **The same by night:** blue-black, never pure black, and **the words on gold buttons are dark and easy to read** ("End the day", "Mark words")
+- [ ] **The same by night:** blue-black, and **the words on gold buttons are dark and easy to read** ("End the day", "Mark words")
 - [ ] **A book's page:** cream, with lighter rows, and the stars a deep orange
 - [ ] **Settings:** "Your Mac's settings" is one tap in, and "Anki on another computer" is at its foot, once
 - [ ] **Captured words, a word, "Write a meaning":** type one, Save, "Make a card". The card in Review has your meaning
@@ -19,7 +19,7 @@
 ## When you pass that way
 
 - [ ] "Remind me to read": the chosen days are easy to read by night
-- [ ] A book's page numbers, the ones you have read, by night
+- [ ] A book's page numbers, the ones you have read, by night. (That page itself is still pure black: known, and next in line)
 - [ ] With the Mac away: the line at the top is soft orange by day and dark brown by night, and as high as before
 - [ ] **A black disc at the top right of a page** is a fault: say which page. The checks' own pictures show one now and then
 - [ ] On a spare device with no Mac paired: the first page offers "Use Gofrado on this iPhone" first, and Settings has "I have Gofrado on a Mac" at its foot
