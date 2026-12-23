@@ -42,11 +42,11 @@
 Claude builds them now and agy checks (your yes, 03:40).
 
 - [x] **The paste for the plans' limits** (12:21): it costs nothing to ask, and it showed that the page would have read none of Claude's bars. Mended
-- [ ] **`chen cc`, once more only** (when the pages have passed; the lead says when). macOS keeps the installed folder closed to the lead, so the Command Centre will install by itself what agy has passed (T-38; **your yes, 12:21**, answer 546). It is being built, and stays off until you switch it on
+- [ ] **`chen cc`: ready** (3 min; MacBook; the steps are in the chat of 13:20, the settings block first, then `chen cc`). agy passed the two pages at 13:11 and the files are in your Dropbox folder. After this one, the Command Centre installs by itself what agy has passed (T-38; your yes, 12:21, answer 546), once you have switched that on
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **The iPhone in look B is built** (07:30; `team`, `pictures/U-30-before-and-after.jpg`); its finish follows. **Android in look B passed agy's check** and goes to `android` `main` with the pages after it, in one step (I wrote here at 11:18 that it was in `main` already: it was not; pictures: `team`, `pictures/look/android-in-look-b-built.jpg`). **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **The iPhone in look B is built** (07:30; `team`, `pictures/U-30-before-and-after.jpg`); its finish follows. **Android in look B is in `android` `main`** with nine more pages and fixes, passed by agy as a whole (13:18; pictures: `team`, `pictures/look/android-in-look-b-built.jpg`). **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear
 
 ## New: the project map
 
@@ -81,7 +81,7 @@ Claude builds them now and agy checks (your yes, 03:40).
 - [x] **The website's repository** is open to the lead (12:21). agy has passed the pages
 - [ ] **The website, in this order** (your word, 12:56: `support@` on `gofrado.app`; nothing is public until Part 2):
     - [x] **Part 1** (done 13:14, but for the test message): the mail at name.com, and the domain proved to GitHub: [[Gofrado - the website and its domain, step by step 23 December 2026]]
-    - [ ] **One test message** to the support address, from another account than the inbox it forwards to
+    - [x] **The support address works** (your test arrived, 13:17)
     - [x] The pages are in `main` (your yes, 13:17). Pages is off, so nothing is online
     - [ ] **Part 2** of the same note: GitHub Pages on, and the domain pointed at it
 - [ ] **Answer 487, agy's read-only app copy on `uranus`:** steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It lets agy on Linux read app pieces, which takes load off the Studio
