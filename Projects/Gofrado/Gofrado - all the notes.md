@@ -14,6 +14,8 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 ## Start here
 
 - [[Gofrado - waiting for you|Gofrado: waiting for you]]: what is open on your side, a line each, with a link to where you tick or answer it; kept by the lead (your answer 169)
+- [[Gofrado - Must try, still open, 23 December 2026|Gofrado: Must try, still open (23 December 2026)]]: every try not yet ticked, for J-32 and the releases before it; nothing there holds the workshop up
+- [[Gofrado - directions for the week 23 December 2026|Gofrado: directions for the week (23 December 2026)]]: eight directions from your two goals (answer 514), what starts now and what is left alone
 - [[Gofrado - the leads handover|Gofrado: the lead's handover]]: the rules and the state, for whoever leads next
 - [[Gofrado - questions for you 30 November 2026|Gofrado: questions for you (30 November 2026)]]: every open question, each with "Your answer:"
 - [[Gofrado - standing decisions by question number|Gofrado: standing decisions, by question number]]: each decision of yours that still stands, a line each under its question's number (your answer 233; made 8 December 2026)
@@ -191,6 +193,7 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 
 Notes kept whole when a living note was cut down or split (your answers 233 (a) and 234 (a)); tagged `gofrado/archive`; nothing in them is kept up to date.
 
+- [[Gofrado - waiting for you as it stood until 23 December 2026 archive|Gofrado: waiting for you, as it stood until 00:41 on 23 December 2026 (archive)]]
 - [[Gofrado - waiting for you as it stood until 11 -35 on 7 December 2026 archive|Gofrado: waiting for you, as it stood until 11:35 on 7 December 2026 (archive)]]
 
 ## Your own notes
