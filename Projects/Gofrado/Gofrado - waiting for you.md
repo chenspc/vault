@@ -29,6 +29,20 @@
     - [ ] Will you judge blind pairs yourself: 60 cards and 20 meanings? A model judges the rest (suggested: yes)
     - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
 
+## New: the Command Centre's two pages
+
+Claude builds them now and agy checks (your yes, 03:40).
+
+- [ ] **One paste for the plans' limits** (2 min; MacBook; before 23 Dec 12:00: the pressure page's readings wait for it). It changes nothing. It prints the names of the fields, percentages and reset times, and hides every other text, your account's name included. Send me all of it:
+
+```sh
+cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/command-centre
+agy --version; agy usage --json </dev/null | python3 usage-shape.py agy
+claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json --verbose </dev/null | python3 usage-shape.py claude
+```
+
+- [ ] **`chen cc`, once more only** (when the pages have passed; the lead says when). macOS keeps the installed folder closed to the lead, so a small design (T-38) lets the Command Centre install by itself what agy has passed. It comes to you for a yes before it is built
+
 ## New: the project map
 
 - [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 26 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 26 matters to you, say which** and it is planned next
