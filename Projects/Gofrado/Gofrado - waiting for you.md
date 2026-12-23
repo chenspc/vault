@@ -33,7 +33,7 @@ If it names anything more, leave it and send the lead the line. T-39, being buil
 
 ## First, one yes: the Studio's disk
 
-- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; before 23 Dec 09:00: three pieces are held for it.) The disk fell from 47.6 to 28.5 GB free between 03:25 and 04:15. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
+- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; as soon as you are up: seven pieces are held for it.) The disk fell from 47.6 to 15.2 GB free between 03:25 and 04:50, and the rooms stop by themselves at 3 GB. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
 
 ## New this morning: pictures to look at, and one yes
 
