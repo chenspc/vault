@@ -45,6 +45,10 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 - [ ] **`chen cc`, once more only** (when the pages have passed; the lead says when). macOS keeps the installed folder closed to the lead, so a small design (T-38) lets the Command Centre install by itself what agy has passed. It comes to you for a yes before it is built
 
+## New: one look on iPhone and Android
+
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **One question, no hurry:** does Gofrado want a look of its own on both (paper, ink, one warm colour), in place of the system's blue?
+
 ## New: the project map
 
 - [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 26 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 26 matters to you, say which** and it is planned next
@@ -83,7 +87,13 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && ./deploy/install.sh
 ```
 
-- [ ] **Install J-32 from Xcode, not yet:** agy passed it at 03:22. The lead moves the app's `main` at the next moment when no worker is running, and puts one block here. The service above comes first
+- [ ] **Install J-32: ready** (10 min; MacBook and iPhone; after the service above). The app's `main` is at J-32 since 03:53. It still says 0.67.0 (6700):
+
+```sh
+cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
+```
+
+  The last line begins with `f26f84e`. Then build to your iPhone from Xcode as usual. What to try is in [[Gofrado - J-32 what to try 23 December 2026]]
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)
