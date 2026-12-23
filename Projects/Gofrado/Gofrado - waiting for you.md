@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 23 December 2026, 23:44 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 23:48 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **Nothing below stops the workers tonight, but for the Studio's disk.**
 
@@ -28,8 +28,12 @@ df -h /System/Volumes/Data | tail -1
     - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
     - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
 - [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
-- [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (7 min; sections 6, 7 and 8, at the bottom; your asks of 23:31 to 23:43; section 8 is a highlight of any length). "As drawn", or what you would change, and one yes or no:
+- [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (9 min; sections 6 to 9, at the bottom; your asks of 23:31 to 23:46; section 8 is a highlight of any length, section 9 one word, one card). "As drawn", or what you would change, and one yes or no:
     - [ ] May a thought or a highlight be sent to the AI you chose when you add an AI tag? It is shown to you first, until you say otherwise for that tag (suggested: yes)
+- [ ] **The word bank, one question** (2 min; it is the hard part, and the only thing in it that is yours tonight): when the knowledge base moves off the Mac, may your phones write to it themselves?
+    - [ ] (a) Words and sentences only
+    - [ ] (b) Meanings too, each marked with where it comes from: Oxford on the Mac, Claude on the phone, your own words (suggested)
+    - [ ] (c) As today: everything waits for the Mac
 - [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
     - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
     - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
