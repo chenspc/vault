@@ -7,20 +7,22 @@ Written 23 December 2026, 13:00 UTC, by the Claude lead (https://claude.ai/code/
 
 ## Part 1: now or any day (15 min). Nothing becomes public
 
+**Done 23 December, 13:11:** the mail records are live, and GitHub has verified the domain. Only the test message is left.
+
 **The mail**
 
-- [ ] Sign in at name.com, **My Domains**, `gofrado.app`
-- [ ] **Email Forwarding**: `support` on the left, your inbox on the right, **Add Record**
+- [x] Sign in at name.com, **My Domains**, `gofrado.app`
+- [x] **Email Forwarding**: `support` on the left, your inbox on the right, **Add Record**
 - [ ] Wait an hour, then write to the address **from another account than the inbox it forwards to** (from the same one it goes round in a circle and does not arrive)
 
 It only receives. A reply comes from your own address unless we set up more: decide before the first outside tester.
 
 **The domain is yours, for GitHub** (so that nobody else can put a site on it)
 
-- [ ] GitHub, your picture, **Organizations**, `gofrado`, **Settings**, then **Pages** in the side bar, **Add a domain**: `gofrado.app`
-- [ ] GitHub shows a TXT record: a name that begins `_github-pages-challenge-gofrado`, and a code
-- [ ] name.com, `gofrado.app`, **Manage DNS Records**: type **TXT**, that name as host (name.com adds `.gofrado.app` itself), the code as answer, **Add Record**
-- [ ] Back at GitHub, **Verify**. It can take up to a day; then **Continue verifying** from the menu beside the domain. Leave the TXT record in place for good
+- [x] GitHub, your picture, **Organizations**, `gofrado`, **Settings**, then **Pages** in the side bar, **Add a domain**: `gofrado.app`
+- [x] GitHub shows a TXT record: a name that begins `_github-pages-challenge-gofrado`, and a code
+- [x] name.com, `gofrado.app`, **Manage DNS Records**: type **TXT**, that name as host (name.com adds `.gofrado.app` itself), the code as answer, **Add Record**
+- [x] Back at GitHub, **Verify**. It can take up to a day; then **Continue verifying** from the menu beside the domain. Leave the TXT record in place for good
 
 ## Part 2: when the lead says so. The site becomes public
 
