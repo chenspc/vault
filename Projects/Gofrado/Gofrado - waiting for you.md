@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 23 December 2026, 22:12 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 23:28 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **Nothing below stops the workers tonight, but for the Studio's disk.**
 
@@ -27,11 +27,7 @@ df -h /System/Volumes/Data | tail -1
 - [ ] **Two from your tries** (1 min), or just "as suggested":
     - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
     - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
-- [ ] **[Read later, notes and Captured: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (5 min). Four things to say, or just "as drawn":
-    - [ ] Home: two kept articles under the day's own articles, oldest first. Right place, or a card of its own?
-    - [ ] A book's notes: the words and people met on a page, folded under the note. Useful, or too much?
-    - [ ] Capture: the passage panel goes away as soon as a thought has begun. At once, or after a few words?
-    - [ ] Captured: one page with Thoughts, Words and phrases, Names, and Highlights
+- [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
 - [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
     - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
     - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
