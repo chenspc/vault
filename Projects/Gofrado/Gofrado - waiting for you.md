@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 18:58 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 19:00 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -28,7 +28,8 @@
     - [ ] "Search thoughts": the list narrows, and the box above does not move
 - [ ] **`chen cc`** on the MacBook (1 min): the Command Centre whose page stands beside its data (T-38-fix-3; agy passed it at 18:01). Close the old tab whose address holds `slots/a`. If the page is empty again: `sh install.sh --plain` in its folder, as before
 - [x] The mended poller is on all four machines (18:14), and agy's worker on the Studio works again
-- [ ] **Your yes to T-47** (asked in the chat, 18:58; agy passed it at 18:39): the Studio's new workers may work while the rooms work, and may send their pictures. Then the Studio's own steps, about 5 minutes with `sudo`, tomorrow when it suits you; I give them once a room is emptied for the first worker
+- [x] Your yes to T-47 (18:57, answer 555): merged
+- [ ] **On 24 December, once I say:** [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]] (5 min, `sudo`)
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
