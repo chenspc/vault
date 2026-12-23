@@ -42,7 +42,7 @@
 Claude builds them now and agy checks (your yes, 03:40).
 
 - [x] **The paste for the plans' limits** (12:21): it costs nothing to ask, and it showed that the page would have read none of Claude's bars. Mended
-- [ ] **`chen cc`: ready** (3 min; MacBook; the steps are in the chat of 13:20, the settings block first, then `chen cc`). agy passed the two pages at 13:11 and the files are in your Dropbox folder. After this one, the Command Centre installs by itself what agy has passed (T-38; your yes, 12:21, answer 546), once you have switched that on
+- [x] **`chen cc`** (your run of about 13:20): Planning and Pressure are in, and the figures reach the lead. **One more `chen cc` comes with T-38**, the piece that lets the Command Centre install by itself (your yes, 12:21, answer 546): I had said this one would be the last, and it is not quite
 
 ## New: one look on iPhone and Android
 
@@ -59,7 +59,7 @@ Claude builds them now and agy checks (your yes, 03:40).
 - [x] **What fills the Studio's disk:** found at 02:21. Six old simulator copies deleted; Time Machine's snapshots hold their space for up to a day. Nothing more for you
 - [x] **The Studio's rooms may delete their own old simulator copies** (your yes, 02:08): Z-226 is queued
 - [x] **The Command Centre may write its pressure figures to `team`** (your yes, 02:08)
-- [ ] **Claude's free limit reset** (1 min; phone; before bed on 24 Dec: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
+- [ ] **Claude's free limit reset** (1 min; phone; before 24 Dec 23:00: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
 - [x] **Both monthly credits are claimed** (your word, 02:07)
 
 ## If you have ten minutes
