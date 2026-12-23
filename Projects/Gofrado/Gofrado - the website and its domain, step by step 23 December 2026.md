@@ -26,7 +26,7 @@ It only receives. A reply comes from your own address unless we set up more: dec
 
 ## Part 2: when the lead says so. The site becomes public
 
-- [ ] The lead asks your yes and merges the pages into `main` of `gofrado/site`
+- [x] The lead asks your yes and merges the pages into `main` of `gofrado/site`
 - [ ] `gofrado/site`, Settings, Pages: branch `main`, folder `/ (root)`, **Save**. Custom domain `gofrado.app`, **Save**
 - [ ] name.com, **Manage DNS Records**: delete the A record `91.195.240.94`. Leave the MX and TXT records
 - [ ] Add four **A** records with an empty host: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`

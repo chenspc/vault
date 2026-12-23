@@ -81,7 +81,8 @@ Claude builds them now and agy checks (your yes, 03:40).
 - [x] **The website's repository** is open to the lead (12:21). agy has passed the pages
 - [ ] **The website, in this order** (your word, 12:56: `support@` on `gofrado.app`; nothing is public until Part 2):
     - [x] **Part 1** (done 13:14, but for the test message): the mail at name.com, and the domain proved to GitHub: [[Gofrado - the website and its domain, step by step 23 December 2026]]
-    - [ ] Tell the lead it works. The pages are ready and with agy; the lead asks you before they go to `main`
+    - [ ] **One test message** to the support address, from another account than the inbox it forwards to
+    - [x] The pages are in `main` (your yes, 13:17). Pages is off, so nothing is online
     - [ ] **Part 2** of the same note: GitHub Pages on, and the domain pointed at it
 - [ ] **Answer 487, agy's read-only app copy on `uranus`:** steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It lets agy on Linux read app pieces, which takes load off the Studio
 - [ ] **U-1's phone step** (section 9 of [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]]), after J-32 is on your phone; and **its reboot check**, when no turn runs there: `sudo reboot` on `uranus`, then as `puck` `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
