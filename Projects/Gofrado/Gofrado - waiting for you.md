@@ -15,6 +15,20 @@
 - [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
 - [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
 
+## New this morning: pictures to look at, and one yes
+
+- [ ] **[Read later, notes and Captured: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (5 min; any device). Nothing on them is built yet. Four things to say, or just "as drawn":
+    - [ ] Home: two kept articles under the day's own articles, oldest first. Right place, or a card of its own?
+    - [ ] A book's notes: the words and people met on a page, folded under the note. Useful, or too much?
+    - [ ] Capture: the passage panel goes away as soon as a thought has begun. At once, or after a few words?
+    - [ ] Captured: one page with Thoughts, Words and phrases, Names, and Highlights
+- [ ] **May I merge "the rules in force"** (`team` pull request #93)? It is the short version of your answers, checked by agy (draft 6). A change to the rules needs your yes; say "merge 93"
+- [ ] **What the AI costs a reader** (`reports/Z-229.md`): about $0.06 a month for a few words a week, $3 for a book a fortnight with cards, $38 for very heavy use; about a third of that on cheaper models, if they prove good enough. The prices are two to four weeks old. Four questions:
+    - [ ] May small trials make real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
+    - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
+    - [ ] Will you judge blind pairs yourself: 60 cards and 20 meanings? A model judges the rest (suggested: yes)
+    - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
+
 ## New: the project map
 
 - [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 26 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 26 matters to you, say which** and it is planned next
@@ -53,7 +67,7 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && ./deploy/install.sh
 ```
 
-- [ ] **Install J-32 from Xcode, not yet:** it waits for agy's review on the Studio. The lead moves the app's `main` then, and gives you one block
+- [ ] **Install J-32 from Xcode, not yet:** agy passed it at 03:22. The lead moves the app's `main` at the next moment when no worker is running, and puts one block here. The service above comes first
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)
