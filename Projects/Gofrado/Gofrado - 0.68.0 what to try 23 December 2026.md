@@ -12,11 +12,13 @@
 - [x] **Settings:** "Your Mac's settings" is one tap in, and "Anki on another computer" is at its foot, once
 - [ ] **Captured words, a word, "Write a meaning":** type one, Save, "Make a card". The card in Review has your meaning
 > I don't see where "Write a meaning" is.
-- [ ] **Captured words, the top row** reads "Make cards for all words with a meaning"
-- [ ] **Switch to "On this iPhone" and back:** Settings there starts with Dropbox, Google Drive and Keep in step, and nothing is missing when you come back
-- [ ] **"Export everything", in either mode:** it finishes, and the folder opens in Files
-- [ ] **The phone opened and folded** on Home and in Settings: nothing cut off, nothing under the bar
+- [x] **Captured words, the top row** reads "Make cards for all words with a meaning"
+The top always shows the "Captured on the phone" first, in my cas
+- [x] **Switch to "On this iPhone" and back:** Settings there starts with Dropbox, Google Drive and Keep in step, and nothing is missing when you come back
+- [x] **"Export everything", in either mode:** it finishes, and the folder opens in Files
+- [x] **The phone opened and folded** on Home and in Settings: nothing cut off, nothing under the bar
 
+> Review -> Words, shows nothing with warning of "Your Mac can't be reached. cancelled". But testing connection in the settings shows that the mac server is connected. 
 ## When you pass that way
 
 - [ ] "Remind me to read": the chosen days are easy to read by night
