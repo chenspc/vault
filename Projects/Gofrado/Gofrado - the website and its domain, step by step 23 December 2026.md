@@ -7,7 +7,7 @@ Written 23 December 2026, 13:00 UTC, by the Claude lead (https://claude.ai/code/
 
 ## Part 1: now or any day (15 min). Nothing becomes public
 
-**Done 23 December, 13:11:** the mail records are live, and GitHub has verified the domain. Only the test message is left.
+**23 December, 13:11:** the mail records are live. GitHub has verified the domain **for the organisation** (record `_gh-gofrado-o`): good to have, leave it in place. **The one for Pages is a second, separate record and is still to do** (`_github-pages-challenge-gofrado`; not found at 13:12). It is on another page: https://github.com/organizations/gofrado/settings/pages
 
 **The mail**
 
@@ -19,10 +19,10 @@ It only receives. A reply comes from your own address unless we set up more: dec
 
 **The domain is yours, for GitHub** (so that nobody else can put a site on it)
 
-- [x] GitHub, your picture, **Organizations**, `gofrado`, **Settings**, then **Pages** in the side bar, **Add a domain**: `gofrado.app`
-- [x] GitHub shows a TXT record: a name that begins `_github-pages-challenge-gofrado`, and a code
-- [x] name.com, `gofrado.app`, **Manage DNS Records**: type **TXT**, that name as host (name.com adds `.gofrado.app` itself), the code as answer, **Add Record**
-- [x] Back at GitHub, **Verify**. It can take up to a day; then **Continue verifying** from the menu beside the domain. Leave the TXT record in place for good
+- [ ] GitHub, your picture, **Organizations**, `gofrado`, **Settings**, then **Pages** in the side bar, **Add a domain**: `gofrado.app`
+- [ ] GitHub shows a TXT record: a name that begins `_github-pages-challenge-gofrado`, and a code
+- [ ] name.com, `gofrado.app`, **Manage DNS Records**: type **TXT**, that name as host (name.com adds `.gofrado.app` itself), the code as answer, **Add Record**
+- [ ] Back at GitHub, **Verify**. It can take up to a day; then **Continue verifying** from the menu beside the domain. Leave the TXT record in place for good
 
 ## Part 2: when the lead says so. The site becomes public
 
