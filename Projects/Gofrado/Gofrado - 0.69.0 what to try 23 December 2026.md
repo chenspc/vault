@@ -5,12 +5,12 @@
 
 ## Install
 
-- [ ] On the MacBook:
+- [x] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says `0205764 Merge pull request #4 from gofrado/piece/J-38`
-- [ ] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.69.0 (6900)"
+- [x] It says `0205764 Merge pull request #4 from gofrado/piece/J-38`
+- [x] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.69.0 (6900)"
 
 ## Try (about 8 minutes)
 
