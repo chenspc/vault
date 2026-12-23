@@ -11,6 +11,7 @@
 - [x] **A book's page:** cream, with lighter rows, and the stars a deep orange
 - [x] **Settings:** "Your Mac's settings" is one tap in, and "Anki on another computer" is at its foot, once
 - [ ] **Captured words, a word, "Write a meaning":** type one, Save, "Make a card". The card in Review has your meaning
+> I don't see where "Write a meaning" is.
 - [ ] **Captured words, the top row** reads "Make cards for all words with a meaning"
 - [ ] **Switch to "On this iPhone" and back:** Settings there starts with Dropbox, Google Drive and Keep in step, and nothing is missing when you come back
 - [ ] **"Export everything", in either mode:** it finishes, and the folder opens in Files
