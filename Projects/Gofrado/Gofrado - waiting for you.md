@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 01:07 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 01:11 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -15,14 +15,9 @@
 - [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
 - [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
 
-## One question (23 December, 01:02)
+## New: the project map
 
-**May the lead also move `app` and `service` `main` forward (`chen ff`), once both families' checks and level 3 reviews have passed?** Nothing reaches your phone or your Mac by it: you still install from Xcode and deploy the service when it suits you. Until you say, `chen ff` stays yours.
-
-> [!NOTE] Claude
-> My suggestion: yes.
-
-Your answer:
+- [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 26 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 26 matters to you, say which** and it is planned next
 
 ## If you have ten minutes
 
@@ -41,9 +36,9 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 
 ## Coming to you (nothing to do yet; the lead says when)
 
-- [x] **Merges with `chen merge`:** the lead's from now on, once both it and agy have checked (answer 519). Nothing for you to type
-- [ ] **`chen ff service C-111`**, once C-111-fix-5 has passed agy's level 3 re-check; before J-32
-- [ ] **`chen ff app J-32`** after it, and its tries
+- [x] **`chen merge` and `chen ff`:** the lead's from now on, once both families have checked (answers 519 and 520). Nothing for you to type
+- [ ] **Deploy the service**, once the lead has moved its `main` to C-111's last fix; before J-32. The lead gives you one block to paste
+- [ ] **Install J-32 from Xcode** after it, and its tries. The same: one block brings `~/Code/Duo` up to date first
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)
