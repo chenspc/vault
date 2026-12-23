@@ -3,12 +3,21 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 14:12 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 14:36 UTC, by the Claude lead==
 
 ## Where the run stands
 
-- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: built, and passed by agy at 13:52; a small check of its join with `main` is running. **It needs one yes from you before it is merged:** asked in the chat at 14:12
+- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line, one queue for every worker (P6), **is merged** (your yes, 14:16; answer 553). Two installs follow, one now and one later (just below)
 - **On your phone: J-34** (12:41, your five first tries passed). **Next: J-37 (look B, one Settings page, "Write a meaning") is built**, and its last two checks are running; it will say 0.68.0
+
+## Now: the shared queue's first install (2 min of yours, on the MacBook)
+
+- [ ] In Terminal on the MacBook, in your own account. It asks once, then waits for running turns to end, which can take up to 45 minutes; leave the window open:
+    ```sh
+    chen update && chen pollers --wait
+    ```
+    What you should see: each of the pollers brought to `team` `main`, and no lane held. After it, a building turn may run 90 minutes, where it had 40
+- **Later, not yet:** the Studio's half, with `sudo`. I found that its push tool would refuse a kind of file the rooms do send; it is being mended first (T-43), and I ask you again
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
