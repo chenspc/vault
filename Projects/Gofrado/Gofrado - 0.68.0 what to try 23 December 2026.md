@@ -13,7 +13,7 @@
 - [ ] **Captured words, a word, "Write a meaning":** type one, Save, "Make a card". The card in Review has your meaning
 > I don't see where "Write a meaning" is.
 - [x] **Captured words, the top row** reads "Make cards for all words with a meaning"
-The top always shows the "Captured on the phone" first, in my cas
+The top always shows the "Captured on the phone" first, in my case "16 of 16 selected". But the most recent words were not there as they were captured while in the On my Mac mode. I don't see "Make cards for all words with a meaning"
 - [x] **Switch to "On this iPhone" and back:** Settings there starts with Dropbox, Google Drive and Keep in step, and nothing is missing when you come back
 - [x] **"Export everything", in either mode:** it finishes, and the folder opens in Files
 - [x] **The phone opened and folded** on Home and in Settings: nothing cut off, nothing under the bar
