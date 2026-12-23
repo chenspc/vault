@@ -17,8 +17,8 @@
 
 ## If you have ten minutes
 
-- [ ] **A-417 (Android, agy's build) is paused in your name: may I start it again?** It stopped at 00:25 on a one-second network fault before building anything, and agy-lead asks for it too. This chat's own guard stopped me from lifting the pause without your word
-- [ ] **`chen merge team 100`**, or your word that I may: agy-lead's three letters (its replies on run 34, the hand-over and the Studio's sign-in); no code. The same guard stopped me
+- [x] **A-417** started again at your word (00:59)
+- [x] **Pull request #100** merged by the lead at your word (00:59)
 
 - [ ] **Is agy still signed in on the Studio?** As your admin user on the Studio, paste the whole block. It changes nothing and prints one line, `SIGNED_IN` or `LAPSED`; send me that word. `SIGNED_IN` means T-18 can be installed with no new sign-in; `LAPSED` means answer 332's choice comes back to you
 
