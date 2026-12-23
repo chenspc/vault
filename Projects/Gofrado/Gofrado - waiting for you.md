@@ -47,7 +47,7 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **One question, no hurry:** does Gofrado want a look of its own on both (paper, ink, one warm colour), in place of the system's blue?
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **One question, no hurry:** which should a new person see first, Plain or Paper?
 
 ## New: the project map
 
