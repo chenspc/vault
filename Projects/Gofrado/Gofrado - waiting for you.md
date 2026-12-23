@@ -17,7 +17,7 @@
 
 ## First of all: agy on Linux has stopped, and only you can start it
 
-- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: eight checks and signatures wait behind it). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
+- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: nine checks wait behind it; its reading jobs I moved to agy on the Studio at 07:11). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
 
 ```
 chen lane-hold status agy@linux
