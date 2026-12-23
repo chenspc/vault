@@ -15,6 +15,22 @@
 - [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
 - [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
 
+## First of all: agy on Linux has stopped, and only you can start it
+
+- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: five checks wait behind it). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
+
+```
+chen lane-hold status agy@linux
+```
+
+It should name `~/.local/bin/agy` and nothing else. If so:
+
+```
+chen lane-hold clear agy@linux
+```
+
+If it names anything more, leave it and send the lead the line. T-39, being built now, keeps agy from updating itself inside a turn; it comes to you with the workers' chain (T-28 to T-31)
+
 ## First, one yes: the Studio's disk
 
 - [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; before 23 Dec 09:00: three pieces are held for it.) The disk fell from 47.6 to 28.5 GB free between 03:25 and 04:15. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
@@ -51,11 +67,11 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn in the last two rows: nothing to answer yet
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear, with **two questions** beside it: who gets it, and may Gofrado read the day's calendar
 
 ## New: the project map
 
-- [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 26 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 26 matters to you, say which** and it is planned next
+- [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 10 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 10 matters to you, say which** and it is planned next
 
 ## New: system pressure (your ask of 01:51)
 
