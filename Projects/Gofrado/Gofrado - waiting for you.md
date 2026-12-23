@@ -3,33 +3,32 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 17:34 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 18:18 UTC, by the Claude lead==
 
 ## Where the run stands
 
 - **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line, one queue for every worker (P6), **is merged** (your yes, 14:16; answer 553). Two installs follow, one now and one later (just below)
-- **On your phone: J-34. 0.68.0 is ready to install** (just below): look B, one Settings page, "Write a meaning"
+- **On your phone: 0.68.0** (17:44): look B, one Settings page, "Write a meaning"
 
-## Now: install 0.68.0 on your iPhone (10 min)
+## Now: two tries, and one minute on the MacBook
 
-- [x] The MacBook's copy is at `0bc45c84` (17:11):
-    ```sh
-    cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
-    ```
-- [ ] Build to your iPhone from Xcode as usual, if you have not yet
-- [ ] What to try, ten lines: [[Gofrado - 0.68.0 what to try 23 December 2026]]
-
-## Now: the shared queue
-
-- [x] The Linux machines' pollers work by the new rules (since about 15:30); agy's worker on the Studio is reinstalled (16:58)
-- [x] **The new poller could not be read by the Mac's own `sh`:** mended (T-45), and your MacBook reads it (`READS`, 17:11)
-- [x] **Your yes to T-43 and T-45** (17:11, answer 554). Both are merged
-- [ ] **Bring the mended poller to the machines** (up to 45 min of waiting, one `y`), on the MacBook:
-    ```sh
-    chen update && chen pollers --wait
-    ```
-- [x] The Command Centre's page is back (17:27). **Until I say, no `chen cc`:** it would empty the page again (T-38-fix-3 is being built)
-- **Later:** the Studio's own steps, with `sudo`
+- [x] 0.68.0 is on your iPhone (17:44)
+- [ ] **What to try there:** [[Gofrado - 0.68.0 what to try 23 December 2026]]. Or just say what is off
+- [x] Android's Capture as one page is on your Pixel (18:14)
+- [ ] **What to try there,** ten lines (tap "Capture"):
+    - [ ] The page shows one box, "Paste", "Captured words", and your thoughts with "Search thoughts" over them
+    - [ ] Type: the title goes, and "Source", "Words", "Clear" and "Done" stand over the keyboard
+    - [ ] "Done": "Saved as a thought"; the thought is first in the list; after about 5 seconds "Paste" is back
+    - [ ] Another thought, then "It is a passage" before the line goes: its text is back in the box, its words ready to tap
+    - [ ] Tap a word: its sentence shows. "Keep this word": it is tinted
+    - [ ] "Source", "Type it", "Title": the keyboard covers neither the field nor "Done"
+    - [ ] "Done": "1 captured". The same again with a second passage: it counts one more
+    - [ ] Copy a paragraph elsewhere, come back, tap "Paste"
+    - [ ] Half a thought, the phone on its side and back, Gofrado swiped away and opened again: the words are there each time
+    - [ ] "Search thoughts": the list narrows, and the box above does not move
+- [ ] **`chen cc`** on the MacBook (1 min): the Command Centre whose page stands beside its data (T-38-fix-3; agy passed it at 18:01). Close the old tab whose address holds `slots/a`. If the page is empty again: `sh install.sh --plain` in its folder, as before
+- [x] The mended poller is on all four machines (18:14), and agy's worker on the Studio works again
+- **Later, in one sitting, not tomorrow morning:** the Studio's own steps for the shared queue, with `sudo` (T-47 first)
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
 
