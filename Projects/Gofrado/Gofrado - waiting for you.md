@@ -19,8 +19,9 @@
 - [x] **`chen merge team 98`** (T-25), then `chen update` and `chen pollers`: ready now
 - [ ] **agy@studio's job reinstalled (T-18), as `talion`:** the install's pre-flight fails only on agy's sign-in (21:44 to 21:47 tried over SSH); agy-lead is asked where agy keeps its sign-in and whether it lapsed (`letters/2026-12-22-talion-agy-sign-in-claude.md`). Then: install from a Terminal in `talion`'s own desktop session, or answer 332's choice. Not `agy login`
 - [ ] **`chen merge team 93`** (the rules in force) once agy passes draft 4
-- [ ] **Tomorrow, 07:00:** `chen ff app J-32`, then its Must try below on the phone, the iPad and the Mac
-- [ ] **Tomorrow, after the app:** `chen ff service C-111` (C-109 to C-111, the Mac takes the reading day; passed by agy at level 3, 20:42; it fast-forwards service `main`, 22 commits)
+- [ ] **07:00 (see the choice below):** `chen ff app J-32`, then its Must try below on the phone, the iPad and the Mac
+- [ ] **Before 07:00, a choice (found overnight by Z-220):** the Mac writes its reading times with no offset, and J-32's phone copies them as they are. (1) A piece first opened on the Mac can never be counted as read on the phone ("Give it another 4 minutes" each time). (2) Once the service has C-111, the phone's send of such a day gets refused and every later day stays unsent. **(2) is fixed by C-111-fix-4, building overnight; it needs agy's level 3 re-check, and agy on Linux is held.** So: release J-32 at 07:00 knowing (1), with the fix (way B) to follow, or hold J-32 until it comes. Either way, **hold `chen ff service C-111` until C-111-fix-4 has passed** (`reports/Z-220.md`)
+- [ ] **One question from Z-220:** has any phone run a build of `piece/O-603` or later (J-26 onward) with the Mac in reach? If yes, those records need a one-time mend
 - [ ] **U-1 section 9 (the phone):** after that release puts C-95's setting on your phone: [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]], about five minutes
 
 ## Must try in J-32 (tomorrow's release, 0.67.x)
