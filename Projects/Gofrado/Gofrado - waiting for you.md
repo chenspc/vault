@@ -23,7 +23,7 @@
 
 - [ ] **[Gofrado system pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc):** a first look with tonight's real figures. Say what you would change before it is built into the Command Centre (T-34 to T-37)
 - [x] Free the Studio's disk of old simulator copies: done at 02:06, nothing to delete
-- [ ] **Find what fills the Studio's disk** (3 min; MacBook; before 23 Dec 09:00: 61 GB at 02:06 and falling about 5.5 GB an hour). The second block is in the lead's chat; it only reads. Send me what it prints
+- [x] **What fills the Studio's disk:** found at 02:21. Six old simulator copies deleted; Time Machine's snapshots hold their space for up to a day. Nothing more for you
 - [x] **The Studio's rooms may delete their own old simulator copies** (your yes, 02:08): Z-226 is queued
 - [x] **The Command Centre may write its pressure figures to `team`** (your yes, 02:08)
 - [ ] **Claude's free limit reset** (1 min; phone; before bed on 24 Dec: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
@@ -47,8 +47,13 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 ## Coming to you (nothing to do yet; the lead says when)
 
 - [x] **`chen merge` and `chen ff`:** the lead's from now on, once both families have checked (answers 519 and 520). Nothing for you to type
-- [ ] **Deploy the service**, once the lead has moved its `main` to C-111's last fix; before J-32. The lead gives you one block to paste
-- [ ] **Install J-32 from Xcode** after it, and its tries. The same: one block brings `~/Code/Duo` up to date first
+- [ ] **Deploy the service: ready now** (5 min; MacBook; before the app is installed). `main` of `service` moved to C-111's last fix at 02:32, passed by both families. On the MacBook:
+
+```sh
+cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && ./deploy/install.sh
+```
+
+- [ ] **Install J-32 from Xcode, not yet:** it waits for agy's review on the Studio. The lead moves the app's `main` then, and gives you one block
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)
