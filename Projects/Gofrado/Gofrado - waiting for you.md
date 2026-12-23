@@ -43,6 +43,8 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 
 ## When you like (no rush)
 
+- [ ] **The website's repository, for the lead:** GitHub, your organisation's Settings, GitHub Apps, Claude, Configure: add `gofrado/site` to the repositories it may use. The site is built and with agy for its check; without this I cannot open or merge its pull request, as you allowed
+- [ ] **The support address** for the site (an alias, not your own): the site stays unpublished until it has one
 - [ ] **Answer 487, agy's read-only app copy on `uranus`:** steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It lets agy on Linux read app pieces, which takes load off the Studio
 - [ ] **U-1's phone step** (section 9 of [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]]), after J-32 is on your phone; and **its reboot check**, when no turn runs there: `sudo reboot` on `uranus`, then as `puck` `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
 - [ ] **O-806's try on `uranus`:** with Anki open there, a card can still be made from Captured words; then O-806 joins the service

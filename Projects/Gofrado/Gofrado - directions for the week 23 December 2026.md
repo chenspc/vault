@@ -45,3 +45,15 @@ A piece may be drafted and built without asking when it has a yes to one of thes
 - [ ] The Mac and iPad design (D) with mock-ups for him to look at
 - [ ] Android's Wave 2 through A-421; the site's skeleton ready to publish
 - [ ] P6 passed and waiting for the changeover, on 26 December or later
+
+## The order of the 26 topics nobody was on (your word of 01:13, 23 December)
+
+1. [ ] Your own reading notes; Read later; one list of every capture; a calmer Capture page. **Designed; with agy to sign; the first two pieces are briefed**
+2. [ ] Getting things in: Safari's title, sharing from any app, reporting a fault
+3. [ ] What the AI costs: a typical reader, a cheaper model for each job, Apple's own
+4. [ ] A day for readers who do not keep Bear: a planner, the calendar, feeds of one's own
+5. [ ] Ready for the first testers: an earlier space back, the manual, TestFlight
+6. [ ] Knowing more: phrases, the map of what you know, a deck made ahead, notes that link, Obsidian both ways, one deck from two
+7. [ ] Later, or your taste: widgets and the Watch, other languages, a place for users, the sticker
+
+Anything you see every day comes to you as a picture before it is built. The project map has the reasons and moves as the work does.
