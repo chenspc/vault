@@ -47,7 +47,7 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Choose Gofrado's own default look:** A, B or C in the last row, or a part of each. Both apps take it once you have
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo are drawn in the last row (04:07): nothing to answer yet
 
 ## New: the project map
 
