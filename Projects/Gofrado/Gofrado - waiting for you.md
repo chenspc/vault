@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 01:11 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 02:00 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -18,6 +18,15 @@
 ## New: the project map
 
 - [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 26 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 26 matters to you, say which** and it is planned next
+
+## New: system pressure (your ask of 01:51)
+
+- [ ] **[Gofrado system pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc):** a first look with tonight's real figures. Say what you would change before it is built into the Command Centre (T-34 to T-37)
+- [ ] **Free the Studio's disk** (3 min; MacBook; before 23 Dec 09:00: it was at 64 GB at 01:33 and falling about 5.5 GB an hour). The block is in the lead's chat
+- [ ] **May the Studio's rooms delete their own old simulator copies?** They may free nothing today. A yes queues Z-226, and this stops coming back to you
+- [ ] **May the Command Centre write its pressure figures to a branch of `team`?** Percentages, hours and gigabytes only, so that the lead chat can see them. It has written nothing to GitHub until now
+- [ ] **Claude's free limit reset** (1 min; phone; late on 24 Dec, before 25 Dec 07:59: it is lost): claude.ai, Settings, Usage, "Reset for free". Not before then: it clears whatever the week has used by that moment
+- [ ] **Are the two monthly credits claimed?** (5 min; any browser; this week.) Claude's $200 for the API: claude.ai, Settings, Billing, "API credits". Google's $100: the Google Developer Program's Benefits page. Tell me yes or no for each
 
 ## If you have ten minutes
 
