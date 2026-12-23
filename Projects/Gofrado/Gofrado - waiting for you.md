@@ -15,22 +15,10 @@
 - [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
 - [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
 
-## First of all: agy on Linux has stopped, and only you can start it
+## Done this morning
 
-- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: eleven checks wait behind it, all of Android and the Command Centre; its reading jobs I moved to agy on the Studio at 07:11). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
-
-```
-chen lane-hold status agy@linux
-```
-
-It should name `~/.local/bin/agy` and nothing else. If so:
-
-```
-chen lane-hold clear agy@linux
-```
-
-If it names anything more, leave it and send the lead the line. T-39, being built now, keeps agy from updating itself inside a turn; it comes to you with the workers' chain (T-28 to T-31)
-
+- [x] **agy on Linux runs again** (you cleared its hold, 09:55). Its eleven checks follow one after another
+- [x] **"Plan today"** is for people with no Mac set up, to begin with, and Gofrado may read the day's calendar (answers 544 and 545)
 - [x] **The rooms delete their own Release build caches** (your yes, 09:51; answer 543). In force now, and `build.sh` will do it by itself (Z-239)
 
 ## New this morning: pictures to look at, and one yes
@@ -65,7 +53,7 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 
 ## New: one look on iPhone and Android
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **The iPhone in look B is built** (07:30; `team`, `pictures/U-30-before-and-after.jpg`); its finish follows. **Android in look B is built** (06:00; `team`, `pictures/look/android-in-look-b-built.jpg`), and waits for agy's check. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear, with **two questions** beside it: who gets it, and may Gofrado read the day's calendar
+- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **The iPhone in look B is built** (07:30; `team`, `pictures/U-30-before-and-after.jpg`); its finish follows. **Android in look B is built** (06:00; `team`, `pictures/look/android-in-look-b-built.jpg`), and waits for agy's check. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear
 
 ## New: the project map
 
