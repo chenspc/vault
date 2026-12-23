@@ -12,13 +12,25 @@
 - [x] **Settings:** "Your Mac's settings" is one tap in, and "Anki on another computer" is at its foot, once
 - [ ] **Captured words, a word, "Write a meaning":** type one, Save, "Make a card". The card in Review has your meaning
 > I don't see where "Write a meaning" is.
+
+> [!NOTE] Claude
+> My line was wrong for your phone. The button is in "On this iPhone" only, and it hides where "Explain" is shown, which is so once a Claude key is saved. Whether it should stand beside "Explain" is asked in [[Gofrado - waiting for you]].
+
 - [x] **Captured words, the top row** reads "Make cards for all words with a meaning"
 The top always shows the "Captured on the phone" first, in my case "16 of 16 selected". But the most recent words were not there as they were captured while in the On my Mac mode. I don't see "Make cards for all words with a meaning"
+
+> [!NOTE] Claude
+> That button too is in "On this iPhone" only, and only while a word there has a meaning and no card yet: my line should have said so. In "On my Mac" your recent words are in the second list, "Captured on your Mac", under the phone's 16. Which should come first is asked in [[Gofrado - waiting for you]].
+
 - [x] **Switch to "On this iPhone" and back:** Settings there starts with Dropbox, Google Drive and Keep in step, and nothing is missing when you come back
 - [x] **"Export everything", in either mode:** it finishes, and the folder opens in Files
 - [x] **The phone opened and folded** on Home and in Settings: nothing cut off, nothing under the bar
 
 > Review -> Words, shows nothing with warning of "Your Mac can't be reached. cancelled". But testing connection in the settings shows that the mac server is connected. 
+
+> [!NOTE] Claude
+> A real fault, thank you. The page's request was dropped halfway, by the app itself, and the app reports that as if your Mac were away. The mend (Z-241) is in the workshop tonight. Until then: tap "Streaks", then "Words" again.
+
 ## When you pass that way
 
 - [ ] "Remind me to read": the chosen days are easy to read by night
