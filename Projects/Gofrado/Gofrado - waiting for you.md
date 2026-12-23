@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 00:56 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 01:07 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -14,6 +14,15 @@
 
 - [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
 - [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
+
+## One question (23 December, 01:02)
+
+**May the lead also move `app` and `service` `main` forward (`chen ff`), once both families' checks and level 3 reviews have passed?** Nothing reaches your phone or your Mac by it: you still install from Xcode and deploy the service when it suits you. Until you say, `chen ff` stays yours.
+
+> [!NOTE] Claude
+> My suggestion: yes.
+
+Your answer:
 
 ## If you have ten minutes
 
@@ -32,10 +41,10 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 
 ## Coming to you (nothing to do yet; the lead says when)
 
-- [ ] **Merges, gathered into one sitting a day:** T-27 (`chen pollers` waits for a running turn), P6's T-28 to T-31, Z-219, and #93 (the rules in force: one small update left, then agy's look)
+- [x] **Merges with `chen merge`:** the lead's from now on, once both it and agy have checked (answer 519). Nothing for you to type
 - [ ] **`chen ff service C-111`**, once C-111-fix-5 has passed agy's level 3 re-check; before J-32
 - [ ] **`chen ff app J-32`** after it, and its tries
-- [ ] Until T-27 is merged: `chen pollers` only when `chen pollers status` shows no agy turn running
+- [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)
 
