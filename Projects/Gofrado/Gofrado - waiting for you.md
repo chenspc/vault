@@ -26,7 +26,7 @@
     - [ ] Copy a paragraph elsewhere, come back, tap "Paste"
     - [ ] Half a thought, the phone on its side and back, Gofrado swiped away and opened again: the words are there each time
     - [ ] "Search thoughts": the list narrows, and the box above does not move
-- [ ] **`chen cc`** on the MacBook (1 min): the Command Centre whose page stands beside its data (T-38-fix-3; agy passed it at 18:01). Close the old tab whose address holds `slots/a`. If the page is empty again: `sh install.sh --plain` in its folder, as before
+- [x] `chen cc` with the mended page: run (your word, 19:03). If the page is ever empty: `sh install.sh --plain` in its folder, and tell me
 - [x] The mended poller is on all four machines (18:14), and agy's worker on the Studio works again
 - [x] Your yes to T-47 (18:57, answer 555): merged
 - [ ] **On 24 December, once I say:** [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]] (5 min, `sudo`)
