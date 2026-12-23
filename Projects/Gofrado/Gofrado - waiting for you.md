@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
 
-==Last brought up to date: 23 December 2026, 17:26 UTC, by the Claude lead==
+==Last brought up to date: 23 December 2026, 17:34 UTC, by the Claude lead==
 
 ## Where the run stands
 
@@ -23,12 +23,12 @@
 
 - [x] The Linux machines' pollers work by the new rules (since about 15:30); agy's worker on the Studio is reinstalled (16:58)
 - [x] **The new poller could not be read by the Mac's own `sh`:** mended (T-45), and your MacBook reads it (`READS`, 17:11)
-- [x] **Your yes to T-43 and T-45** (17:11, answer 554). T-43 is merged; T-45 follows when agy passes it. **Then, not before:** `chen update && chen pollers`; I tell you
-- [ ] **The Command Centre's page is empty since the 17:11 install:** our fault (it opens away from its data). This brings it back, 1 minute, on the MacBook:
+- [x] **Your yes to T-43 and T-45** (17:11, answer 554). Both are merged
+- [ ] **Bring the mended poller to the machines** (up to 45 min of waiting, one `y`), on the MacBook:
     ```sh
-    cd ~/Library/CloudStorage/Dropbox/_claude/exploration/command-centre && sh install.sh --plain
+    chen update && chen pollers --wait
     ```
-    The version that installs by itself is being mended (T-38-fix-3); until I say, no `chen cc`
+- [x] The Command Centre's page is back (17:27). **Until I say, no `chen cc`:** it would empty the page again (T-38-fix-3 is being built)
 - **Later:** the Studio's own steps, with `sudo`
 
 ## Answered on 23 December, 00:53 (nothing left to answer)
