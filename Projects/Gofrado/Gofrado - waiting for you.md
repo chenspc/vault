@@ -88,15 +88,7 @@ claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json -
 - [x] **A-417** started again at your word (00:59)
 - [x] **Pull request #100** merged by the lead at your word (00:59)
 
-- [ ] **Is agy still signed in on the Studio?** As your admin user on the Studio, paste the whole block. It changes nothing and prints one line, `SIGNED_IN` or `LAPSED`; send me that word. `SIGNED_IN` means T-18 can be installed with no new sign-in; `LAPSED` means answer 332's choice comes back to you
-
-```sh
-U=talion; N="$(id -u "$U")"
-sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
-  HOME="/Users/$U" USER="$U" LOGNAME="$U" PATH="/Users/$U/.local/bin:/usr/bin:/bin" \
-  HTTPS_PROXY=http://127.0.0.1:18443 HTTP_PROXY=http://127.0.0.1:18443 NO_PROXY=127.0.0.1,localhost,::1 \
-  "/Users/$U/.local/bin/agy" models >/dev/null 2>&1 && echo SIGNED_IN || echo LAPSED
-```
+- [x] **agy is signed in on the Studio:** it reviewed J-34 there at 07:55. Nothing to paste
 
 ## Coming to you (nothing to do yet; the lead says when)
 
@@ -107,13 +99,14 @@ sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
 cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && ./deploy/install.sh
 ```
 
-- [ ] **Install J-32: ready** (10 min; MacBook and iPhone; after the service above). The app's `main` is at J-32 since 03:53. It still says 0.67.0 (6700):
+- [ ] **Install the app: ready** (10 min; MacBook and iPhone; after the service above). `main` moved to **J-34** at 08:47, passed by both families; it holds J-32, so one install does both. It still says 0.67.0 (6700):
 
 ```sh
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
 
-  The last line begins with `f26f84e`. Then build to your iPhone from Xcode as usual. What to try is in [[Gofrado - J-32 what to try 23 December 2026]]
+  The last line begins with `08c6a5f`. Then build to your iPhone from Xcode as usual. What to try: [[Gofrado - J-32 what to try 23 December 2026]], its first part is J-34's
+  **Or wait for the next one:** look B, the one Settings page and "Write a meaning" are being joined for later today (J-37). If you want to install only once today, that is the one
 - [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
 
 ## When you like (no rush)

@@ -2,6 +2,12 @@
 
 The app's release of 23 December 2026 (`f26f84e`, still 0.67.0). From the builder's report. Tick what works; write a line under what does not.
 
+## New in J-34 (`08c6a5f`, 23 December, 08:47)
+
+- [ ] **Your Mac off, "On my Mac":** in Captured words, "Add to word bank" and "Make cards" say that they go when your Mac is back. Turn the Mac on and bring Gofrado to the front: the words are on the Mac, once, and no card is made before you tap
+- [ ] If the Mac refuses a word, it is named with the reason, and the others still go
+- [ ] *Later, once the service's next version is deployed (J-36):* Settings, "From your Mac" brings your own streaks and their days. Until then it says "Your Mac does not offer its streaks yet."
+
 ## Must try
 
 ### On install (first open after 0.67.0)
