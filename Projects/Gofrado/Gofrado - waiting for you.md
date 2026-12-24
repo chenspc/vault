@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 19:19 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 20:59 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -19,7 +19,7 @@ df -h /System/Volumes/Data | tail -1
 ```
 chen lane-hold clear agy@linux
 ```
-- [ ] **When you are back tonight, first: free the Studio's disk** (1 min, there, as your admin user). It had 119 GB at 19:11 and loses about 6 an hour:
+- [ ] **When you are back tonight, first: free the Studio's disk** (1 min, there, as your admin user). **This one matters tonight:** it had 106 GB at 20:46 and is losing up to 18 an hour, so it may be full before the morning:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 ```
