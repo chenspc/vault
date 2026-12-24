@@ -24,16 +24,16 @@
 
 ## 3. No more coordination tools
 
-- [x] The one for holds (T-52) is the last. The shared queue for the Studio and the automatic mending round are put off. **You need not do the Studio's half of the shared queue**
+- [x] The one for holds (T-52) is the last, and it is made smaller: harmless leftovers clear themselves, and a hold can be seen. The shared queue for the Studio and the automatic mending round are put off. **You need not do the Studio's half of the shared queue**
 - [x] A fault that stops work, or could let something leak, is still mended
 
 ## 4. TestFlight
 
-- [x] The design is written; agy looks at it next
-- [ ] The app learns to move from one iCloud database to the other, since TestFlight uses a different one (T-53-a)
-- [ ] The privacy manifest (W-104), and a look that nothing private is in the build (T-53-b)
+- [x] The design is written, and agy has signed it with changes. It found a real hole in mine: TestFlight's database would have stayed empty while the app said "in step"
+- [ ] The app learns to move from one iCloud database to the other, since TestFlight uses a different one (C-120, queued)
+- [ ] The privacy manifest, and a look that nothing private is in the build (W-104, queued)
 - [ ] Your part, once, about 25 minutes, with exact steps when it is ready: an export first, two pages in Apple's console, one upload from Xcode, then the iPad for a day before the iPhone
-- [ ] After that a version is one upload by you, and every device is offered it. A build stops opening after 90 days, so there must be a new one before then
+- [ ] After that a version is one upload by you, and your iPhones and iPads are offered it. The Mac stays as it is, installed from Xcode. A build stops opening after 90 days, so there must be a new one before then
 
 ## 5. Smaller releases
 

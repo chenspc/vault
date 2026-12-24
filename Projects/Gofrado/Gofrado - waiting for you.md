@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 12:03 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 12:58 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -19,6 +19,8 @@ df -h /System/Volumes/Data | tail -1
 ```
 chen lane-hold clear agy@linux
 ```
+- [ ] **Install 0.72.0 and try it** (13 min; it holds 0.71.0 whole): [[Gofrado - 0.72.0 what to try 24 December 2026]]
+- [ ] **agy on the Linux machine has taken nothing since 11:42.** On the MacBook, look first: `chen lane-hold status agy@linux`. Only a `projects/….json`: `chen lane-hold clear agy@linux`, and `y`. Anything else: paste it to me
 - [ ] **Try 0.71.0,** installed at 11:05 (11 min): [[Gofrado - 0.71.0 what to try 24 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
