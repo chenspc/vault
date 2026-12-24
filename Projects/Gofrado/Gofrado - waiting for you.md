@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 15:00 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 15:07 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -28,7 +28,7 @@ chen lane-hold clear agy@linux
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
-- [ ] **When I say so: Claude's free limit reset** (1 min, phone): Settings, Usage, "Reset for free". Probably late afternoon or evening. It is lost at 07:59 on the 25th, and a reminder comes at 22:30
+- [ ] **Claude's free limit reset, from your phone** (1 min): Settings, Usage, "Reset for free". By 20:00 is safest; I write in the chat if it is needed sooner. It is lost at 07:59 on the 25th
 
 ## To answer: the first two are enough for now
 
@@ -71,7 +71,7 @@ chen lane-hold clear agy@linux
     - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
     - [ ] Will you judge blind pairs yourself, 60 cards and 20 meanings? (suggested: yes)
     - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
-- [ ] **A card's meanings, how an answer is written** (1 min). You said yes to a key that says which meaning an answer was for. agy found that an older Gofrado would read three such answers as three grades for the whole card. So the answer itself is written a little differently ("fact:good", not "good"), and an older version sets it aside untouched. Nothing you have changes. May I? (suggested: yes)
+- [x] **A card's meanings, how an answer is written** (yes, 15:07) (1 min). You said yes to a key that says which meaning an answer was for. agy found that an older Gofrado would read three such answers as three grades for the whole card. So the answer itself is written a little differently ("fact:good", not "good"), and an older version sets it aside untouched. Nothing you have changes. May I? (suggested: yes)
 - [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
 - [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
 
