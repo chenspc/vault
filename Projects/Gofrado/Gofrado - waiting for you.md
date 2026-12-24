@@ -3,22 +3,19 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 03:31 UTC, by the Claude lead (one line added; the whole note by the morning)==
+==Last brought up to date: 24 December 2026, 04:20 UTC, by the Claude lead==
 
-**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **Nothing below stops the workers tonight, but for the Studio's disk.**
+**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.70.0 is built and being checked. Nothing below stops the workers, but for the Studio's disk.**
 
-## Tonight
+## On 24 December
 
-- [x] **Before bed, on the Studio: free its disk once more** (1 min). It had 140 GB at 22:02:
+- [ ] **First, on the Studio: free its disk** (1 min). It had 129 GB at 03:31 and fills by about 10 GB an hour:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 df -h /System/Volumes/Data | tail -1
 ```
-- [x] **0.69.0 is installed, and 0.68.0 and 0.69.0 are tried** (22:09). My answers stand under your lines: [[Gofrado - 0.68.0 what to try 23 December 2026]], [[Gofrado - 0.69.0 what to try 23 December 2026]]
-
-## On 24 December
-
-- [ ] **In the morning: the same two lines on the Studio** (1 min)
+- [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
+- [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 - [ ] **When I say so in the chat: the Studio's half of the shared queue** (5 min, `sudo`): [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]]
 - [ ] **When I say so: Claude's free limit reset** (1 min, phone): Settings, Usage, "Reset for free". Probably late afternoon or evening. It is lost at 07:59 on the 25th, and a reminder comes at 22:30
 
@@ -41,11 +38,19 @@ df -h /System/Volumes/Data | tail -1
     - [ ] Will you judge blind pairs yourself, 60 cards and 20 meanings? (suggested: yes)
     - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
 
+- [ ] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested":
+    - [ ] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
+    - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
+    - [ ] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
+    - [ ] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
+- [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
+- [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
+
 ## To try
 
 - [ ] **Your Back Tap shortcut from Safari, finished** (2 min, no hurry, nothing waits for it): [[Gofrado - one Back Tap from Safari, the shortcut 24 December 2026]]
 - [ ] **The one-page Capture on your Pixel** (10 lines): [[Gofrado - the one-page Capture on the Pixel, what to try 23 December 2026]]
-- [ ] **The Command Centre:** is its page full again? If it is ever empty: `sh install.sh --plain` in its folder, and tell me
+- [ ] **The Command Centre, after `chen cc`:** is its page full? If it is ever empty: `sh install.sh --plain` in its folder, and tell me
 - [ ] **Older tries,** none of them holding anything up: [[Gofrado - Must try, still open, 23 December 2026]]
 
 ## To look at, if you like (say only what you would change)
