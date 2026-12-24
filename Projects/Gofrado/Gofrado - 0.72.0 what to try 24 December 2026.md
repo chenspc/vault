@@ -5,13 +5,13 @@
 
 ## Install (5 min)
 
-- [ ] On the MacBook:
+- [x] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says `68394c0 Merge pull request #8 from gofrado/piece/J-43`
-- [ ] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.72.0 (7200)"
-- [ ] Press Stop in Xcode, and open Gofrado from the Home screen
+- [x] It says `68394c0 Merge pull request #8 from gofrado/piece/J-43`
+- [x] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.72.0 (7200)"
+- [x] Press Stop in Xcode, and open Gofrado from the Home screen
 
 ## 1. "Look it up" (2 min, "On this iPhone")
 
