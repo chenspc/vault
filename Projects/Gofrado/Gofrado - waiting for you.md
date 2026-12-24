@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 14:40 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 14:57 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -20,20 +20,12 @@ df -h /System/Volumes/Data | tail -1
 chen lane-hold clear agy@linux
 ```
 - [ ] **Install 0.72.0 and try it** (13 min; it holds 0.71.0 whole): [[Gofrado - 0.72.0 what to try 24 December 2026]]
-- [ ] **First: sign Claude in again on the Studio** (4 min). At 14:00 I tried one session, and it still met the old sign-in. On the Studio itself (Screen Sharing), as `celebrimbor`, in a new window; not the runner's, and no Ctrl-C there. One line at a time:
+- [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
+- [ ] **The workers' "stop" of 13:32** (1 min). The first line I gave looked in the wrong folder. On the MacBook, as one line:
 ```
-whoami
-security unlock-keychain ~/Library/Keychains/login.keychain-db
-claude auth logout
-claude auth login
-claude -p "Say ok"
+ssh oberon@uranus 'for d in ~/channel/sandbox-*/team-origin; do git -C "$d" cat-file -e 313761d84 2>/dev/null && echo "found the work" && git -C "$d" log -p 48d1abdf5..313761d84; done | grep -oiE "found the work|[a-z0-9-]+(\.[a-z0-9-]+)+\.ts\.net" | sort | uniq -c'
 ```
-    - The first must say `celebrimbor`. The second asks for that user's Mac password. The last must answer "ok". Then tell me "it says ok"
-- [ ] **Second: the workers' "stop" went on at 13:32** (1 min). A Claude turn wrote a private network name into its own work; it was caught and **not uploaded**. I can't see which name. On the MacBook:
-```
-ssh oberon@uranus 'for d in ~/channel/team-*; do git -C "$d" log -p 48d1abdf5..313761d84 2>/dev/null; done | grep -oiE "[a-z0-9-]+(\.[a-z0-9-]+)+\.ts\.net" | sort -u'
-```
-    - Look at the names and tell me only "made up" or "one is mine". Please don't paste them
+    - It should say "found the work", and names under it. Tell me "made up", "one is mine", or that it found nothing. Please don't paste the names
 - [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
 - [ ] **Try 0.71.0,** installed at 11:05 (11 min): [[Gofrado - 0.71.0 what to try 24 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
