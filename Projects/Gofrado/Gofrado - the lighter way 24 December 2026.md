@@ -22,7 +22,7 @@
 
 - [x] **Small changes are checked once,** together, when a version is put together. Small means words, a mend, or under about 300 lines with no new screen
 - [x] **Your data, sync, deletes, keys and privacy** keep the signed design, the check and the other AI's review, as before
-- [ ] The new wording of the rules is checked by agy, then goes in
+- [x] The new wording of the rules is checked by agy, mended in five places, and in (16:31)
 
 ## 3. No more coordination tools
 
