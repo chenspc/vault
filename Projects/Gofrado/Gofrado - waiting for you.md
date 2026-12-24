@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 15:07 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 15:37 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -19,6 +19,7 @@ df -h /System/Volumes/Data | tail -1
 ```
 chen lane-hold clear agy@linux
 ```
+- [ ] **Deploy the service 0.59.1** (4 min, best before 03:00): [[Gofrado - service 0.59.1 your steps 24 December 2026]]
 - [ ] **Install 0.72.0 and try it** (13 min; it holds 0.71.0 whole): [[Gofrado - 0.72.0 what to try 24 December 2026]]
 - [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
 - [x] **The workers' "stop" of 13:32:** lifted at 15:00. The names were made up, from a test; nothing had left the machine
