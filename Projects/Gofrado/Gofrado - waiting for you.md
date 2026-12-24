@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 14:57 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 15:00 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -21,11 +21,7 @@ chen lane-hold clear agy@linux
 ```
 - [ ] **Install 0.72.0 and try it** (13 min; it holds 0.71.0 whole): [[Gofrado - 0.72.0 what to try 24 December 2026]]
 - [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
-- [ ] **The workers' "stop" of 13:32** (1 min). The first line I gave looked in the wrong folder. On the MacBook, as one line:
-```
-ssh oberon@uranus 'for d in ~/channel/sandbox-*/team-origin; do git -C "$d" cat-file -e 313761d84 2>/dev/null && echo "found the work" && git -C "$d" log -p 48d1abdf5..313761d84; done | grep -oiE "found the work|[a-z0-9-]+(\.[a-z0-9-]+)+\.ts\.net" | sort | uniq -c'
-```
-    - It should say "found the work", and names under it. Tell me "made up", "one is mine", or that it found nothing. Please don't paste the names
+- [x] **The workers' "stop" of 13:32:** lifted at 15:00. The names were made up, from a test; nothing had left the machine
 - [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
 - [ ] **Try 0.71.0,** installed at 11:05 (11 min): [[Gofrado - 0.71.0 what to try 24 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
