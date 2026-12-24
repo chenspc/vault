@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 04:20 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 05:16 UTC, by the Claude lead==
 
-**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.70.0 is built and being checked. Nothing below stops the workers, but for the Studio's disk.**
+**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.70.0 is ready for your iPhone. Two things below hold work up: the Studio's disk, and agy on the Linux machine.**
 
 ## On 24 December
 
@@ -14,6 +14,14 @@
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 df -h /System/Volumes/Data | tail -1
 ```
+- [ ] **agy on the Linux machine has stood still since about 04:42** (2 min, on the MacBook). It has six checks waiting; Claude there goes on. The first line says why; send me what it prints. If it says that the lane is held for a change in agy's own program (`~/.local/bin/agy`, its self-update), the second clears it:
+```
+chen lane-hold status agy@linux
+```
+```
+chen lane-hold clear agy@linux
+```
+- [ ] **0.70.0 on your iPhone** (5 min, then 8 to try): [[Gofrado - 0.70.0 what to try 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 - [ ] **When I say so in the chat: the Studio's half of the shared queue** (5 min, `sudo`): [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]]
@@ -43,6 +51,7 @@ df -h /System/Volumes/Data | tail -1
     - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
     - [ ] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
     - [ ] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
+- [ ] **A card's meanings, how an answer is written** (1 min). You said yes to a key that says which meaning an answer was for. agy found that an older Gofrado would read three such answers as three grades for the whole card. So the answer itself is written a little differently ("fact:good", not "good"), and an older version sets it aside untouched. Nothing you have changes. May I? (suggested: yes)
 - [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
 - [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
 
