@@ -9,7 +9,7 @@
 
 ## Tonight
 
-- [ ] **Before bed, on the Studio: free its disk once more** (1 min). It had 140 GB at 22:02:
+- [x] **Before bed, on the Studio: free its disk once more** (1 min). It had 140 GB at 22:02:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 df -h /System/Volumes/Data | tail -1
@@ -30,9 +30,11 @@ df -h /System/Volumes/Data | tail -1
 - [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
 - [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (7 min; sections 6, 7 and 8; your asks of 23:31 to 23:43; section 8 is a highlight of any length. Section 9, one word, one card, is answered). "As drawn", or what you would change, and one yes or no:
     - [ ] May a thought or a highlight be sent to Claude when you add an AI tag? It is shown to you first, until you say otherwise for that tag. ChatGPT and Gemini stay out of it, as your rule on thoughts says, unless you open it to them (suggested: yes, Claude alone)
-- [ ] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
-    - [ ] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
-    - [ ] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
+- [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
+    - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
+> Yes.
+    - [x] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
+> Yes.
 - [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
     - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
     - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
