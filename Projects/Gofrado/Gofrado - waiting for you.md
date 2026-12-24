@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 13:29 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 13:53 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -26,6 +26,11 @@ claude auth login
 claude auth status
 ```
     - Sign in with your own plan. The second line should say `"loggedIn": true`. Then tell me "signed in", and I start the rooms
+- [ ] **Second: the workers' "stop" went on at 13:32** (1 min). A Claude turn wrote a private network name into its own work; it was caught and **not uploaded**. I can't see which name. On the MacBook:
+```
+ssh oberon@uranus 'for d in ~/channel/team-*; do git -C "$d" log -p 48d1abdf5..313761d84 2>/dev/null; done | grep -oiE "[a-z0-9-]+(\.[a-z0-9-]+)+\.ts\.net" | sort -u'
+```
+    - Look at the names and tell me only "made up" or "one is mine". Please don't paste them
 - [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
 - [ ] **Try 0.71.0,** installed at 11:05 (11 min): [[Gofrado - 0.71.0 what to try 24 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
