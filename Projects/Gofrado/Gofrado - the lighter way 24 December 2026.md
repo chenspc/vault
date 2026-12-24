@@ -7,7 +7,7 @@
 
 **Done when** you can leave the MacBook shut for three days and miss nothing:
 
-- [ ] 0.72.0 is on your phone: Capture in one page, "Look it up"
+- [ ] 0.73.0 is on your phone (it holds 0.72.0: Capture in one page, "Look it up")
 - [ ] The two modes are one Gofrado: Home, Library, Notes, Review and Capture all work from the phone's own things (N-251 to N-258)
 - [ ] The word bank and its cards live on the phone, and your two decks can be made one (D-104 to D-108)
 - [ ] Your bookcases come over from the Mac (O-917, O-919), and rare words are marked with no Mac (N-211)
