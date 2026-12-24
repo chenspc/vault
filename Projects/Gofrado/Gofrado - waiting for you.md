@@ -3,25 +3,24 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 08:45 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 10:33 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is ready for your iPhone, and holds 0.70.0. Two things below hold work up: the Studio's disk, and agy on the Linux machine.**
 
 ## On 24 December
 
-- [ ] **First, on the Studio: free its disk** (1 min). It had 95 GB at 08:36, about 12 hours at this pace:
+- [ ] **First, on the Studio: free its disk** (1 min). It had 84 GB at 10:22, about 10 hours at this pace:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 df -h /System/Volumes/Data | tail -1
 ```
-- [ ] **agy on the Linux machine has stood still since about 04:42** (2 min, on the MacBook). **This is what holds up the most:** eight finished Android pieces wait for its checks, among them Dropbox and "Keep in step". The first line says why; send me what it prints. If it says that the lane is held for a change in agy's own program (`~/.local/bin/agy`, its self-update), the second clears it:
-```
-chen lane-hold status agy@linux
-```
+- [x] **agy on the Linux machine:** its hold was read (10:32): one leftover file of its own, from a turn that died at 03:50. The guard has already removed it
+- [ ] **Clear it** (1 min, on the MacBook; answer `y`). Eight Android pieces wait for its checks:
 ```
 chen lane-hold clear agy@linux
 ```
 - [ ] **0.71.0 on your iPhone** (5 min, then 11 to try; it holds 0.70.0 whole): [[Gofrado - 0.71.0 what to try 24 December 2026]]
+- [ ] **The Mac's service, 0.59.0** (5 min, then 4 to try): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 - [ ] **When I say so in the chat: the Studio's half of the shared queue** (5 min, `sudo`): [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]]
