@@ -5,22 +5,22 @@
 
 ## Deploy (on the MacBook, about 5 min)
 
-- [ ] Fetch it:
+- [x] Fetch it:
 ```
 cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git fetch origin && git checkout main && git merge --ff-only origin/main && git log --oneline -1
 ```
-- [ ] It says `64e7bc0 Merge pull request #2 from gofrado/piece/J-42`
-- [ ] **Turn on the word bank's second copy.** It reads your word bank, never writes to it, and keeps its own copy in a folder `kb2` beside it. This starts the 14 nights of comparing that you agreed on 20 December. It adds one line to the service's settings and prints nothing of them:
+- [x] It says `64e7bc0 Merge pull request #2 from gofrado/piece/J-42`
+- [x] **Turn on the word bank's second copy.** It reads your word bank, never writes to it, and keeps its own copy in a folder `kb2` beside it. This starts the 14 nights of comparing that you agreed on 20 December. It adds one line to the service's settings and prints nothing of them:
 ```
 f=~/.config/gofrado-service/env; [ -f "$f" ] || f=~/.config/duo-service/env; grep -q '^GOFRADO_KB_SHADOW' "$f" || printf '\nGOFRADO_KB_SHADOW=on\n' >> "$f"; grep -c '^GOFRADO_KB_SHADOW=on' "$f"
 ```
-- [ ] It says `1`
-- [ ] Install:
+- [x] It says `1`
+- [x] Install:
 ```
 ./deploy/install.sh
 ```
-- [ ] It says "Version 0.59.0", and its last step says that the service answers and reaches Bear
-- [ ] Tell me "service deployed"
+- [x] It says "Version 0.59.0", and its last step says that the service answers and reaches Bear
+- [x] Tell me "service deployed"
 
 ## Try (4 min)
 
