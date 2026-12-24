@@ -14,7 +14,9 @@
 - [ ] The Pixel keeps in step with your other devices (A-418 to A-421, A-476 to A-478)
 - [ ] The three days themselves, by you
 
-**Held until then, 26 pieces, nothing lost:** the list "Captured", "Kept for later" on Home, highlights of any length, tags, cards by each meaning, card sets, the end of a chapter, keys for Review, the ways in from other apps, the Translate trial, free time in the plan, Japanese's first piece, and the four pieces on sight and size. What is already built and checked still goes in, a little at a time
+**Changed at 15:05, by your word:** 21 of the 26 held pieces are back in the queue, **behind** what takes the app off the Mac, so that no room is idle while you are away. Five wait for your answer: cards by each meaning (4), and the Translate trial
+
+*As it was at 12:01:* **Held until then, 26 pieces, nothing lost:** the list "Captured", "Kept for later" on Home, highlights of any length, tags, cards by each meaning, card sets, the end of a chapter, keys for Review, the ways in from other apps, the Translate trial, free time in the plan, Japanese's first piece, and the four pieces on sight and size. What is already built and checked still goes in, a little at a time
 
 ## 2. Lighter checks
 
