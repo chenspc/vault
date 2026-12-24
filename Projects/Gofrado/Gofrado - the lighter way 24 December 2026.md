@@ -1,0 +1,45 @@
+# Gofrado: the lighter way
+#gofrado/plan
+
+**From your yes at 11:59 on 24 December 2026** (answer 585). By the Claude lead (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 12:03 UTC. The lead ticks this as it goes.
+
+## 1. Off the Mac first
+
+**Done when** you can leave the MacBook shut for three days and miss nothing:
+
+- [ ] 0.72.0 is on your phone: Capture in one page, "Look it up"
+- [ ] The two modes are one Gofrado: Home, Library, Notes, Review and Capture all work from the phone's own things (N-251 to N-258)
+- [ ] The word bank and its cards live on the phone, and your two decks can be made one (D-104 to D-108)
+- [ ] Your bookcases come over from the Mac (O-917, O-919), and rare words are marked with no Mac (N-211)
+- [ ] The Pixel keeps in step with your other devices (A-418 to A-421, A-476 to A-478)
+- [ ] The three days themselves, by you
+
+**Held until then, 26 pieces, nothing lost:** the list "Captured", "Kept for later" on Home, highlights of any length, tags, cards by each meaning, card sets, the end of a chapter, keys for Review, the ways in from other apps, the Translate trial, free time in the plan, Japanese's first piece, and the four pieces on sight and size. What is already built and checked still goes in, a little at a time
+
+## 2. Lighter checks
+
+- [x] **Small changes are checked once,** together, when a version is put together. Small means words, a mend, or under about 300 lines with no new screen
+- [x] **Your data, sync, deletes, keys and privacy** keep the signed design, the check and the other AI's review, as before
+- [ ] The new wording of the rules is checked by agy, then goes in
+
+## 3. No more coordination tools
+
+- [x] The one for holds (T-52) is the last. The shared queue for the Studio and the automatic mending round are put off. **You need not do the Studio's half of the shared queue**
+- [x] A fault that stops work, or could let something leak, is still mended
+
+## 4. TestFlight
+
+- [x] The design is written; agy looks at it next
+- [ ] The app learns to move from one iCloud database to the other, since TestFlight uses a different one (T-53-a)
+- [ ] The privacy manifest (W-104), and a look that nothing private is in the build (T-53-b)
+- [ ] Your part, once, about 25 minutes, with exact steps when it is ready: an export first, two pages in Apple's console, one upload from Xcode, then the iPad for a day before the iPhone
+- [ ] After that a version is one upload by you, and every device is offered it. A build stops opening after 90 days, so there must be a new one before then
+
+## 5. Smaller releases
+
+- [x] At most three things you can see in a version, and at most one install a day. A change to your data comes in a version of its own
+- [x] What you notice in use comes before what was planned next. Say it in the chat, in any words
+
+## What would show that this is wrong
+
+- [ ] Faults that a separate check would have caught reach your phone: then small changes get their own check back. The lead counts them here: **0**

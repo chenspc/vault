@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 11:07 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 12:03 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -22,37 +22,26 @@ chen lane-hold clear agy@linux
 - [ ] **Try 0.71.0,** installed at 11:05 (11 min): [[Gofrado - 0.71.0 what to try 24 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
+- [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
-- [ ] **When I say so in the chat: the Studio's half of the shared queue** (5 min, `sudo`): [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]]
 - [ ] **When I say so: Claude's free limit reset** (1 min, phone): Settings, Usage, "Reset for free". Probably late afternoon or evening. It is lost at 07:59 on the 25th, and a reminder comes at 22:30
 
-## To answer: the next pieces wait for these
-
-- [ ] **Two from your tries** (1 min), or just "as suggested":
-    - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
-    - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
-- [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
-- [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (7 min; sections 6, 7 and 8; your asks of 23:31 to 23:43; section 8 is a highlight of any length. Section 9, one word, one card, is answered). "As drawn", or what you would change, and one yes or no:
-    - [ ] May a thought or a highlight be sent to Claude when you add an AI tag? It is shown to you first, until you say otherwise for that tag. ChatGPT and Gemini stay out of it, as your rule on thoughts says, unless you open it to them (suggested: yes, Claude alone)
-- [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
-    - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
-> Yes.
-    - [x] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
-> Yes.
-- [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
-    - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
-    - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
-    - [ ] Will you judge blind pairs yourself, 60 cards and 20 meanings? (suggested: yes)
-    - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
+## To answer: the first two are enough for now
 
 - [ ] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested":
     - [ ] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
     - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
     - [ ] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
     - [ ] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
-- [ ] **A card's meanings, how an answer is written** (1 min). You said yes to a key that says which meaning an answer was for. agy found that an older Gofrado would read three such answers as three grades for the whole card. So the answer itself is written a little differently ("fact:good", not "good"), and an older version sets it aside untouched. Nothing you have changes. May I? (suggested: yes)
-- [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
-- [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
+- [ ] **Two from your tries** (1 min), or just "as suggested":
+    - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
+    - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
+- [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
+- [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
+    - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
+> Yes.
+    - [x] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
+> Yes.
 
 ## To try
 
@@ -67,6 +56,19 @@ chen lane-hold clear agy@linux
 - [ ] [The project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD) (as it stood early today): if one of the topics nobody is on matters to you, name it
 - [ ] [System pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc), the first drawing of the page now in the Command Centre
 - [ ] [[Gofrado - directions for the week 23 December 2026]]: strike or reorder
+
+## To answer later: nothing waits for these while new things are held (answer 585)
+
+- [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (7 min; sections 6, 7 and 8; your asks of 23:31 to 23:43; section 8 is a highlight of any length. Section 9, one word, one card, is answered). "As drawn", or what you would change, and one yes or no:
+    - [ ] May a thought or a highlight be sent to Claude when you add an AI tag? It is shown to you first, until you say otherwise for that tag. ChatGPT and Gemini stay out of it, as your rule on thoughts says, unless you open it to them (suggested: yes, Claude alone)
+- [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
+    - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
+    - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
+    - [ ] Will you judge blind pairs yourself, 60 cards and 20 meanings? (suggested: yes)
+    - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
+- [ ] **A card's meanings, how an answer is written** (1 min). You said yes to a key that says which meaning an answer was for. agy found that an older Gofrado would read three such answers as three grades for the whole card. So the answer itself is written a little differently ("fact:good", not "good"), and an older version sets it aside untouched. Nothing you have changes. May I? (suggested: yes)
+- [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
+- [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
 
 ## When you have a longer while
 
