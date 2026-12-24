@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 13:53 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 14:21 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -20,12 +20,15 @@ df -h /System/Volumes/Data | tail -1
 chen lane-hold clear agy@linux
 ```
 - [ ] **Install 0.72.0 and try it** (13 min; it holds 0.71.0 whole): [[Gofrado - 0.72.0 what to try 24 December 2026]]
-- [ ] **First: sign Claude in again on the Studio** (3 min). Its sign-in ran out at 13:11, and every Claude room there stands still. In a new window, as `celebrimbor` on the Studio (Screen Sharing is surest; not the runner's own window, and no Ctrl-C there):
+- [ ] **First: sign Claude in again on the Studio** (4 min). At 14:00 I tried one session, and it still met the old sign-in. On the Studio itself (Screen Sharing), as `celebrimbor`, in a new window; not the runner's, and no Ctrl-C there. One line at a time:
 ```
+whoami
+security unlock-keychain ~/Library/Keychains/login.keychain-db
+claude auth logout
 claude auth login
-claude auth status
+claude -p "Say ok"
 ```
-    - Sign in with your own plan. The second line should say `"loggedIn": true`. Then tell me "signed in", and I start the rooms
+    - The first must say `celebrimbor`. The second asks for that user's Mac password. The last must answer "ok". Then tell me "it says ok"
 - [ ] **Second: the workers' "stop" went on at 13:32** (1 min). A Claude turn wrote a private network name into its own work; it was caught and **not uploaded**. I can't see which name. On the MacBook:
 ```
 ssh oberon@uranus 'for d in ~/channel/team-*; do git -C "$d" log -p 48d1abdf5..313761d84 2>/dev/null; done | grep -oiE "[a-z0-9-]+(\.[a-z0-9-]+)+\.ts\.net" | sort -u'
