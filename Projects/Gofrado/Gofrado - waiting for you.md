@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 07:11 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 08:45 UTC, by the Claude lead==
 
-**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.70.0 is ready for your iPhone. Two things below hold work up: the Studio's disk, and agy on the Linux machine.**
+**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is ready for your iPhone, and holds 0.70.0. Two things below hold work up: the Studio's disk, and agy on the Linux machine.**
 
 ## On 24 December
 
-- [ ] **First, on the Studio: free its disk** (1 min). It had 106 GB at 07:02 and fills by about 7 GB an hour:
+- [ ] **First, on the Studio: free its disk** (1 min). It had 95 GB at 08:36, about 12 hours at this pace:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 df -h /System/Volumes/Data | tail -1
@@ -21,7 +21,7 @@ chen lane-hold status agy@linux
 ```
 chen lane-hold clear agy@linux
 ```
-- [ ] **0.70.0 on your iPhone** (5 min, then 8 to try): [[Gofrado - 0.70.0 what to try 24 December 2026]]
+- [ ] **0.71.0 on your iPhone** (5 min, then 11 to try; it holds 0.70.0 whole): [[Gofrado - 0.71.0 what to try 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 - [ ] **When I say so in the chat: the Studio's half of the shared queue** (5 min, `sudo`): [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]]

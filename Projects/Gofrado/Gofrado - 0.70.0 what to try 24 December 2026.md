@@ -3,6 +3,8 @@
 
 **By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 05:16 UTC. The version with "Plan today", and without the "cancelled" you met on Review. Claude's rooms and agy have both passed it. Tick what works; write a line under what does not.
 
+==**08:45: 0.71.0 is out and holds all of this. If you have not installed 0.70.0, leave it and go to** [[Gofrado - 0.71.0 what to try 24 December 2026]]==
+
 ## Install (5 min)
 
 - [ ] On the MacBook:
