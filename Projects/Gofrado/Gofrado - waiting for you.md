@@ -1,138 +1,91 @@
 # Gofrado: waiting for you
 #gofrado/start
 
-**Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer. The note as it stood before this clean-up, whole: [[Gofrado - waiting for you as it stood until 23 December 2026 archive]]. The tries: [[Gofrado - Must try, still open, 23 December 2026]].
+**Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 23 December 2026, 02:00 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 07:11 UTC, by the Claude lead==
 
-## Where the run stands
+**The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.70.0 is ready for your iPhone. Two things below hold work up: the Studio's disk, and agy on the Linux machine.**
 
-- **Run 34 is open until 23:00 on 25 December** (answer 513). Its main line is P6, one queue for every worker: T-27 to T-29 are built and in agy's check, T-30 is building, T-31 is queued. None is merged
-- **The next release, J-32, passed its review and waits for the service's fix** (C-111-fix-5): the service first, then the app. I tell you when
+## On 24 December
 
-## Answered on 23 December, 00:53 (nothing left to answer)
-
-- [x] **The six questions**, recorded as answers 513 to 518: the run goes on until 23:00 on 25 December, its limits raised while it runs when they are needed; approved and aligned work is built without asking; the lead may merge Android's briefs, specification and vectors; J-32 is held for the service's fix; no device is newer than 0.67.0; the hand-over standard is agreed
-- [ ] **If you like: [[Gofrado - directions for the week 23 December 2026]]**, eight directions from your two goals. Work follows it now; strike or reorder anything
-
-## First of all: agy on Linux has stopped, and only you can start it
-
-- [ ] **Lift agy's hold** (1 min; MacBook; as soon as you are up: nine checks wait behind it; its reading jobs I moved to agy on the Studio at 07:11). At 04:46 agy updated its own program in the middle of a turn, and the guard stopped the lane, as it should. On the MacBook, first look:
-
+- [ ] **First, on the Studio: free its disk** (1 min). It had 106 GB at 07:02 and fills by about 7 GB an hour:
+```
+sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
+df -h /System/Volumes/Data | tail -1
+```
+- [ ] **agy on the Linux machine has stood still since about 04:42** (2 min, on the MacBook). **This is what holds up the most:** eight finished Android pieces wait for its checks, among them Dropbox and "Keep in step". The first line says why; send me what it prints. If it says that the lane is held for a change in agy's own program (`~/.local/bin/agy`, its self-update), the second clears it:
 ```
 chen lane-hold status agy@linux
 ```
-
-It should name `~/.local/bin/agy` and nothing else. If so:
-
 ```
 chen lane-hold clear agy@linux
 ```
+- [ ] **0.70.0 on your iPhone** (5 min, then 8 to try): [[Gofrado - 0.70.0 what to try 24 December 2026]]
+- [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
+- [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
+- [ ] **When I say so in the chat: the Studio's half of the shared queue** (5 min, `sudo`): [[Gofrado - the Studios half of the shared queue your steps 24 December 2026]]
+- [ ] **When I say so: Claude's free limit reset** (1 min, phone): Settings, Usage, "Reset for free". Probably late afternoon or evening. It is lost at 07:59 on the 25th, and a reminder comes at 22:30
 
-If it names anything more, leave it and send the lead the line. T-39, being built now, keeps agy from updating itself inside a turn; it comes to you with the workers' chain (T-28 to T-31)
+## To answer: the next pieces wait for these
 
-## First, one yes: the Studio's disk
-
-- [ ] **May the Studio's rooms delete their own build caches when a build is finished?** (1 min; any device; today; five pieces are held for it.) The disk fell from 47.6 to 12.4 GB free between 03:25 and 05:16 and was back at 21.6 by 05:59. The rooms stop by themselves at 3 GB. Most of it is caches of Release builds, made afresh each time and never used again. Only the rooms' own folders `duo-build-release-…` in the rooms' account; nothing of yours
-
-## New this morning: pictures to look at, and one yes
-
-- [ ] **[Read later, notes and Captured: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (5 min; any device). Nothing on them is built yet. Four things to say, or just "as drawn":
-    - [ ] Home: two kept articles under the day's own articles, oldest first. Right place, or a card of its own?
-    - [ ] A book's notes: the words and people met on a page, folded under the note. Useful, or too much?
-    - [ ] Capture: the passage panel goes away as soon as a thought has begun. At once, or after a few words?
-    - [ ] Captured: one page with Thoughts, Words and phrases, Names, and Highlights
-    - [x] **The space above the keyboard:** yes, the title and the captions go away while you type (03:46, answer 533)
-    - [x] **Capture as one page that changes shape** (row 5): yes, it is being tried (03:50, answer 535). One box for a thought and a passage comes with it, to judge in the first build
-- [x] **"The rules in force" is merged** (`team` pull request #93; your yes, 03:33; answer 529)
-- [ ] **What the AI costs a reader** (`reports/Z-229.md`): about $0.06 a month for a few words a week, $3 for a book a fortnight with cards, $38 for very heavy use; about a quarter of that on cheaper models, if they prove good enough. The prices are two to four weeks old. Four questions:
-    - [ ] May small trials make real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
+- [ ] **Two from your tries** (1 min), or just "as suggested":
+    - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
+    - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
+- [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
+- [ ] **[Tags, linked notes, other apps as the home of notes, and AI tags: the pictures](https://claude.ai/artifact/5FeRSiHaFQqnS51VVpD1d2)** (7 min; sections 6, 7 and 8; your asks of 23:31 to 23:43; section 8 is a highlight of any length. Section 9, one word, one card, is answered). "As drawn", or what you would change, and one yes or no:
+    - [ ] May a thought or a highlight be sent to Claude when you add an AI tag? It is shown to you first, until you say otherwise for that tag. ChatGPT and Gemini stay out of it, as your rule on thoughts says, unless you open it to them (suggested: yes, Claude alone)
+- [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
+    - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
+> Yes.
+    - [x] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
+> Yes.
+- [ ] **What the AI costs a reader** (3 min; figures in `team`, `reports/Z-229.md`). Four questions, or just "as suggested":
+    - [ ] Small trials with real calls, on made-up text only, with a key of their own capped at $20? About $8 in all (suggested: yes)
     - [ ] Is the app's Claude key in the Console organisation that has your $200 credit, and may your own use draw on it? (suggested: yes, if it is)
-    - [ ] Will you judge blind pairs yourself: 60 cards and 20 meanings? A model judges the rest (suggested: yes)
+    - [ ] Will you judge blind pairs yourself, 60 cards and 20 meanings? (suggested: yes)
     - [ ] May reading a shelf be tried on Opus beside Fable? Nothing changes until you have seen the result (suggested: yes)
 
-## New: the Command Centre's two pages
+- [ ] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested":
+    - [ ] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
+    - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
+    - [ ] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
+    - [ ] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
+- [ ] **A card's meanings, how an answer is written** (1 min). You said yes to a key that says which meaning an answer was for. agy found that an older Gofrado would read three such answers as three grades for the whole card. So the answer itself is written a little differently ("fact:good", not "good"), and an older version sets it aside untouched. Nothing you have changes. May I? (suggested: yes)
+- [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
+- [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
 
-Claude builds them now and agy checks (your yes, 03:40).
+## To try
 
-- [ ] **One paste for the plans' limits** (2 min; MacBook; before 23 Dec 12:00: the pressure page's readings wait for it). It changes nothing. It prints the names of the fields, percentages and reset times, and hides every other text, your account's name included. Send me all of it:
+- [ ] **Your Back Tap shortcut from Safari, finished** (2 min, no hurry, nothing waits for it): [[Gofrado - one Back Tap from Safari, the shortcut 24 December 2026]]
+- [ ] **The one-page Capture on your Pixel** (10 lines): [[Gofrado - the one-page Capture on the Pixel, what to try 23 December 2026]]
+- [ ] **The Command Centre, after `chen cc`:** is its page full? If it is ever empty: `sh install.sh --plain` in its folder, and tell me
+- [ ] **Older tries,** none of them holding anything up: [[Gofrado - Must try, still open, 23 December 2026]]
 
-```sh
-cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/command-centre
-agy --version; agy usage --json </dev/null | python3 usage-shape.py agy
-claude --version; claude -p "/usage" --max-turns 1 --output-format stream-json --verbose </dev/null | python3 usage-shape.py claude
-```
+## To look at, if you like (say only what you would change)
 
-- [ ] **`chen cc`, once more only** (when the pages have passed; the lead says when). macOS keeps the installed folder closed to the lead, so a small design (T-38) lets the Command Centre install by itself what agy has passed. It comes to you for a yes before it is built
+- [ ] [One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W): the two side by side, the themes, your highlighters and your bookcase
+- [ ] [The project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD) (as it stood early today): if one of the topics nobody is on matters to you, name it
+- [ ] [System pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc), the first drawing of the page now in the Command Centre
+- [ ] [[Gofrado - directions for the week 23 December 2026]]: strike or reorder
 
-## New: one look on iPhone and Android
+## When you have a longer while
 
-- [ ] **[One look on iPhone and Android](https://claude.ai/artifact/EcmEpf2dgpgV6RfJ8Jih2W)** (3 min; any device): the two side by side, and Android in our colours. Your word of 03:53 is being built. **Themes** (your idea of 04:01) are drawn there too: four ready ones, and two made from a book's cover. **Gofrado's default look is B** (your choice, 04:07). **Your own highlighters** from a photo and **your own bookcase** in Gofrado's hand are drawn below them: nothing to answer yet. **Android in look B is built** (06:00; `team`, `pictures/look/android-in-look-b-built.jpg`), and waits for agy's check. **New at 04:51:** Capture, Notes, Review, a card and Settings in look B, and "Plan today" for a reader who does not keep Bear, with **two questions** beside it: who gets it, and may Gofrado read the day's calendar
-
-## New: the project map
-
-- [ ] **[Gofrado project map](https://claude.ai/artifact/RFWGiuUrn65213GigdNUVD):** what is being planned, what is planned next, and the 10 topics nobody is on, a colour for each area. It becomes a tab in the Command Centre (T-33). **If one of the 10 matters to you, say which** and it is planned next
-
-## New: system pressure (your ask of 01:51)
-
-- [ ] **[Gofrado system pressure](https://claude.ai/artifact/EfzE6oWVimyqVWEHNVQkDc):** a first look with tonight's real figures. Say what you would change before it is built into the Command Centre (T-34 to T-37)
-- [x] Free the Studio's disk of old simulator copies: done at 02:06, nothing to delete
-- [x] **What fills the Studio's disk:** found at 02:21. Six old simulator copies deleted; Time Machine's snapshots hold their space for up to a day. Nothing more for you
-- [x] **The Studio's rooms may delete their own old simulator copies** (your yes, 02:08): Z-226 is queued
-- [x] **The Command Centre may write its pressure figures to `team`** (your yes, 02:08)
-- [ ] **Claude's free limit reset** (1 min; phone; before bed on 24 Dec: it is lost at 07:59 on the 25th): Settings, Usage, "Reset for free". The lead reminds you at 22:30 that evening
-- [x] **Both monthly credits are claimed** (your word, 02:07)
-
-## If you have ten minutes
-
-- [x] **A-417** started again at your word (00:59)
-- [x] **Pull request #100** merged by the lead at your word (00:59)
-
-- [ ] **Is agy still signed in on the Studio?** As your admin user on the Studio, paste the whole block. It changes nothing and prints one line, `SIGNED_IN` or `LAPSED`; send me that word. `SIGNED_IN` means T-18 can be installed with no new sign-in; `LAPSED` means answer 332's choice comes back to you
-
-```sh
-U=talion; N="$(id -u "$U")"
-sudo /bin/launchctl asuser "$N" /usr/bin/sudo -H -u "$U" /usr/bin/env -i \
-  HOME="/Users/$U" USER="$U" LOGNAME="$U" PATH="/Users/$U/.local/bin:/usr/bin:/bin" \
-  HTTPS_PROXY=http://127.0.0.1:18443 HTTP_PROXY=http://127.0.0.1:18443 NO_PROXY=127.0.0.1,localhost,::1 \
-  "/Users/$U/.local/bin/agy" models >/dev/null 2>&1 && echo SIGNED_IN || echo LAPSED
-```
-
-## Coming to you (nothing to do yet; the lead says when)
-
-- [x] **`chen merge` and `chen ff`:** the lead's from now on, once both families have checked (answers 519 and 520). Nothing for you to type
-- [ ] **Deploy the service: ready now** (5 min; MacBook; before the app is installed). `main` of `service` moved to C-111's last fix at 02:32, passed by both families. On the MacBook:
-
-```sh
-cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git checkout main && git pull --ff-only && ./deploy/install.sh
-```
-
-- [ ] **Install J-32: ready** (10 min; MacBook and iPhone; after the service above). The app's `main` is at J-32 since 03:53. It still says 0.67.0 (6700):
-
-```sh
-cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
-```
-
-  The last line begins with `f26f84e`. Then build to your iPhone from Xcode as usual. What to try is in [[Gofrado - J-32 what to try 23 December 2026]]
-- [ ] **Please leave `chen update` and `chen pollers` alone** until the lead names a minute for one last run. After that the workers update themselves (T-32, its design with agy)
-
-## When you like (no rush)
-
-- [ ] **The website's repository, for the lead:** GitHub, your organisation's Settings, GitHub Apps, Claude, Configure: add `gofrado/site` to the repositories it may use. The site is built and with agy for its check; without this I cannot open or merge its pull request, as you allowed
-- [ ] **The support address** for the site (an alias, not your own): the site stays unpublished until it has one
-- [ ] **Answer 487, agy's read-only app copy on `uranus`:** steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It lets agy on Linux read app pieces, which takes load off the Studio
-- [ ] **U-1's phone step** (section 9 of [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]]), after J-32 is on your phone; and **its reboot check**, when no turn runs there: `sudo reboot` on `uranus`, then as `puck` `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
-- [ ] **O-806's try on `uranus`:** with Anki open there, a card can still be made from Captured words; then O-806 joins the service
-- [ ] **The camera try on the Pixel** ("Gofrado camera try"): ML Kit against Tesseract on a few book pages; your verdict decides AC-04 and AC-05
-- [ ] **O-809** needs one line from your Mac's service log: the key names in Anki's `getDeckConfig` reply
-- [ ] **A look at the vocabulary chart** with your two outside-test results, before they leave the code (answer 449)
-- [ ] **Before O-916** (days away): move the app's Anthropic package to a version that knows Fable 5.2 (answer 413)
-- [ ] **The Studio's caches** (33 GB): `sudo sh -c 'du -sh /Users/celebrimbor/Library/Caches/* 2>/dev/null' | sort -h | tail -8` on the Studio, and send the lead the lines
-- [ ] **`menglou`'s wired link**, if you want it back: a new cable or port, then Ethernet on and Wi-Fi off
-- [ ] **The Orca trial's** five tests, and **Codex on the MacBook** (check the training opt-out in ChatGPT's settings first)
+- [ ] **The website, Part 2:** GitHub Pages on, and the domain pointed at it: [[Gofrado - the website and its domain, step by step 23 December 2026]]
+- [ ] **Anki on `uranus`, the phone's step** (section 9 of [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]]): open now, since J-32 is on your phone
+- [ ] **Its reboot check,** when no turn runs there: `sudo reboot`, then as `puck` `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
+- [ ] **O-806 on `uranus`:** with Anki open there, a card can still be made from Captured words
+- [ ] **agy's read-only app copy on `uranus`** (answer 487): steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It takes load off the Studio
+- [ ] **"Gofrado camera try" on the Pixel:** ML Kit against Tesseract on a few book pages; your verdict decides AC-04 and AC-05
+- [ ] **O-809:** one line from your Mac's service log, the key names in Anki's `getDeckConfig` reply
+- [ ] **The vocabulary chart** with your two outside-test results: a look before they leave the code (answer 449)
+- [ ] **Before O-916** (days away): the app's Anthropic package moved to a version that knows Fable 5.2 (answer 413)
+- [ ] **The Studio's caches** (33 GB): `sudo sh -c 'du -sh /Users/celebrimbor/Library/Caches/* 2>/dev/null' | sort -h | tail -8`, and send me the lines
+- [ ] **`menglou`'s wired link,** if you want it back: a new cable or port, then Ethernet on and Wi-Fi off
+- [ ] **The Orca trial's** five tests, and **Codex on the MacBook** (the training opt-out in ChatGPT's settings first)
 
 ## Standing
 
+- [ ] **Please leave `chen update` and `chen pollers` alone** until I name a minute
 - [ ] For the tabs' round, as you notice things: [[Gofrado - what I would change tab by tab week of 7 December 2026]]
-- [ ] The website (Home, Support, Privacy): [[Gofrado - a website and a community plans to choose from 28 November 2026]]; W-101 builds it
 - [ ] When a tester is near, say so (answer 144)
