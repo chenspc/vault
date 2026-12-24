@@ -3,18 +3,18 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 05:16 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 07:11 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.70.0 is ready for your iPhone. Two things below hold work up: the Studio's disk, and agy on the Linux machine.**
 
 ## On 24 December
 
-- [ ] **First, on the Studio: free its disk** (1 min). It had 129 GB at 03:31 and fills by about 10 GB an hour:
+- [ ] **First, on the Studio: free its disk** (1 min). It had 106 GB at 07:02 and fills by about 7 GB an hour:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 df -h /System/Volumes/Data | tail -1
 ```
-- [ ] **agy on the Linux machine has stood still since about 04:42** (2 min, on the MacBook). It has six checks waiting; Claude there goes on. The first line says why; send me what it prints. If it says that the lane is held for a change in agy's own program (`~/.local/bin/agy`, its self-update), the second clears it:
+- [ ] **agy on the Linux machine has stood still since about 04:42** (2 min, on the MacBook). **This is what holds up the most:** eight finished Android pieces wait for its checks, among them Dropbox and "Keep in step". The first line says why; send me what it prints. If it says that the lane is held for a change in agy's own program (`~/.local/bin/agy`, its self-update), the second clears it:
 ```
 chen lane-hold status agy@linux
 ```
