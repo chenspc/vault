@@ -32,8 +32,8 @@
 ## 4. TestFlight
 
 - [x] The design is written, and agy has signed it with changes. It found a real hole in mine: TestFlight's database would have stayed empty while the app said "in step"
-- [ ] The app learns to move from one iCloud database to the other, since TestFlight uses a different one (C-120, queued)
-- [ ] The privacy manifest, and a look that nothing private is in the build (W-104, queued)
+- [ ] The app learns to move from one iCloud database to the other, since TestFlight uses a different one (C-120, built; being checked)
+- [ ] The privacy manifest, and a look that nothing private is in the build (W-104 built; the look found no private name, and some test code that has to go: W-104-fix-1)
 - [ ] Your part, once, about 25 minutes, with exact steps when it is ready: an export first, two pages in Apple's console, one upload from Xcode, then the iPad for a day before the iPhone
 - [ ] After that a version is one upload by you, and your iPhones and iPads are offered it. The Mac stays as it is, installed from Xcode. A build stops opening after 90 days, so there must be a new one before then
 

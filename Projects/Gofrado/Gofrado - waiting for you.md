@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 15:37 UTC, by the Claude lead==
+==Last brought up to date: 24 December 2026, 19:19 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -18,6 +18,18 @@ df -h /System/Volumes/Data | tail -1
 - [x] **Clear it** (1 min, on the MacBook; answer `y`). Eight Android pieces wait for its checks:
 ```
 chen lane-hold clear agy@linux
+```
+- [ ] **When you are back tonight, first: free the Studio's disk** (1 min, there, as your admin user). It had 119 GB at 19:11 and loses about 6 an hour:
+```
+sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
+```
+- [ ] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19:
+```
+chen pollers --wait
+```
+- [ ] **The Studio's third checking room, `reviewer`, has started nothing since 14:00** (1 min; nothing is stuck, the other two do its work). There, as `celebrimbor`, and paste me what it says; it holds nothing private:
+```
+for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb | head -5; done
 ```
 - [ ] **Deploy the service 0.59.1** (4 min, best before 03:00): [[Gofrado - service 0.59.1 your steps 24 December 2026]]
 - [ ] **Install 0.72.0 and try it** (13 min; it holds 0.71.0 whole): [[Gofrado - 0.72.0 what to try 24 December 2026]]
@@ -93,6 +105,6 @@ chen lane-hold clear agy@linux
 
 ## Standing
 
-- [ ] **Please leave `chen update` and `chen pollers` alone** until I name a minute
+- [ ] **Please leave `chen update` alone** until I name a minute
 - [ ] For the tabs' round, as you notice things: [[Gofrado - what I would change tab by tab week of 7 December 2026]]
 - [ ] When a tester is near, say so (answer 144)
