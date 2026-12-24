@@ -24,7 +24,10 @@ f=~/.config/gofrado-service/env; [ -f "$f" ] || f=~/.config/duo-service/env; gre
 
 ## Try (4 min)
 
-- [ ] **The second copy, two minutes after:** the line below lists five `kb-….jsonl` files and `stamp.json`. **If it says "No such file", that is expected and harmless:** four tables have columns nobody could see from here, and it stops rather than guess. Tell me, and I send one line that shows which
+> [!NOTE] Claude, 11:12
+> It stopped and wrote nothing, as it should: three of the four tables were not as guessed. Your lines gave their real shape. Two things came out of them that no test here could have shown: one table is the dictionary's own phrases, which now stay out of your word bank; and a sentence's link to its meaning is a number, not a row, which the copy had wrong. Mended in 0.59.1 (D-103-fix-2). Nothing to undo.
+
+- [x] **The second copy, two minutes after:** the line below lists five `kb-….jsonl` files and `stamp.json`. **If it says "No such file", that is expected and harmless:** four tables have columns nobody could see from here, and it stops rather than guess. Tell me, and I send one line that shows which
 ```
 ls -l ~/Library/CloudStorage/Dropbox/_claude/cowork/language/kb2
 ```
