@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 07:02 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 07:35 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The channel may take 1000 turns in all, 500 a family (it was 500 and 250; raised by your answer 513). 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -20,8 +20,18 @@ chen update
 chen cc
 ```
 - [ ] **Eighteen drawings from the night** (12 min, in seven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
+- [ ] **Rare words underlined on Android's Capture** (1 min, yes or no), as the iPhone's does in its next versions: the two pictures are in the lead's chat of this morning. It is built and waits for your look (suggested: yes)
 - [ ] **Ideas from five helpers** (5 min, no hurry; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
+
+## What went in during the night (nothing to do)
+
+- **The iPhone's app:** 0.73.0 and 0.74.0, one word one card. 0.74.0 is the one to install
+- **The service:** 0.59.1, which you deployed at 03:16
+- **Android,** on `main` and waiting for your next `installDebug` (six pieces, each passed by both families): a book's pages marked on a grid; a book's notes written out; what Claude costs you, counted; TalkBack and large letters on every screen; words and cards by TalkBack, one tap a word; the strip under Capture in two rows, and Review's decks
+- **The workshop:** the Command Centre no longer tells you to merge, and `chen` refuses a piece I hold (yours after `chen update`)
+- **Not in yet:** Android's word bank. agy found three faults this morning; they are being mended
+- **Seventeen design papers,** eighteen drawings of them, and agy's sign-off of the plan for a space that stays quick at any size
 
 ## To try
 
@@ -66,12 +76,12 @@ chen cc
 
 ## Standing
 
-- [ ] **Please leave `chen update` alone** until I name a minute
 - [ ] For the tabs' round, as you notice things: [[Gofrado - what I would change tab by tab week of 7 December 2026]]
 - [ ] When a tester is near, say so (answer 144)
 
 ## Done on 24 December and in the night
 
+- [x] **The lighter way of working:** read (04:16)
 - [x] **First, on the Studio: free its disk** (1 min). It had 84 GB at 10:22, about 10 hours at this pace:
 - [x] **agy on the Linux machine:** its hold was read (10:32): one leftover file of its own, from a turn that died at 03:50. The guard has already removed it
 - [x] **Clear it** (1 min, on the MacBook; answer `y`). Eight Android pieces wait for its checks:
