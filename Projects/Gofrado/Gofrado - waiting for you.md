@@ -27,7 +27,7 @@ sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 ```
 chen pollers --wait
 ```
-- [ ] **The Studio's third checking room, `reviewer`** (1 min; there, as `celebrimbor`). Two files left by the session that died yesterday stop it. This sets them aside, and deletes nothing:
+- [x] **The Studio's third checking room, `reviewer`** (done 03:39) (1 min; there, as `celebrimbor`). Two files left by the session that died yesterday stop it. This sets them aside, and deletes nothing:
 ```
 cd ~/Code/reviewer/team && mkdir -p ~/reviewer-set-aside && mv checks/C-102-fix-1.diff pictures/C-102-fix-1-sheet.jpg ~/reviewer-set-aside/ && git merge --ff-only origin/main | tail -1 && git -C ../app stash push -m "left by C-102-fix-1" && git status -sb
 ```
