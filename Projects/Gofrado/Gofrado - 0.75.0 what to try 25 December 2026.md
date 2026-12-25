@@ -1,7 +1,7 @@
 # 0.75.0: what to try
 #gofrado/start
 
-**By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:35 UTC. **One install and one list for 0.71.0 to 0.75.0.** 0.75.0 looks as 0.74.0 does; it is made ready for TestFlight, and Undo of a join now gives back every card that stood before it. The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most.
+**By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:09 UTC. **One install and one list for 0.71.0 to 0.75.0.** 0.75.0 looks as 0.74.0 does; it is made ready for TestFlight, and Undo of a join now gives back every card that stood before it. The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most.
 
 ## Install (7 min)
 

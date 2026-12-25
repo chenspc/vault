@@ -1,7 +1,7 @@
 # TestFlight: your steps
 #gofrado/start
 
-By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:35 UTC. For 0.75.0. **About 30 minutes, once; later builds are step 4 alone.** You have done: the internal group with yourself in it, and Xcode 27.2. Nothing else waits for this, so another day is as good.
+By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:09 UTC. For 0.75.0. **About 30 minutes, once; later builds are step 4 alone.** You have done: the internal group with yourself in it, and Xcode 27.2. Nothing else waits for this, so another day is as good.
 
 **What changes:** Gofrado comes from the TestFlight app instead of from Xcode, so the MacBook is no longer needed to install it. Each build lasts 90 days. **What does not:** your things, and your iPhone's Gofrado is never deleted first; the new one goes over it.
 

@@ -1,7 +1,7 @@
 # Gofrado: designs to look at, 25 December 2026
 #gofrado/start
 
-By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 10:35 UTC. **Thirty-one pictures on one canvas: [Gofrado: designs for Chen, 25 December](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR)** (about 20 min). All books, words and numbers in them are made up. Nothing here is built, and nothing holds up the app's way off the Mac.
+By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 10:09 UTC. **Thirty-one pictures on one canvas: [Gofrado: designs for Chen, 25 December](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR)** (about 20 min). All books, words and numbers in them are made up. Nothing here is built, and nothing holds up the app's way off the Mac.
 
 **"As suggested" answers all of a part at once.** Or tick what you agree with, and write under a line what you would change.
 
