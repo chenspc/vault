@@ -26,7 +26,7 @@
 
 ## 3. No more coordination tools
 
-- [x] The one for holds (T-52) is the last, and it is made smaller: harmless leftovers clear themselves, and a hold can be seen. The shared queue for the Studio and the automatic mending round are put off. **You need not do the Studio's half of the shared queue**
+- [x] The one for holds (T-52) is the last, and it is made smaller: harmless leftovers clear themselves, and a hold can be seen. The shared queue for the Studio and the automatic mending round are put off. **You need not do the Studio's half of the shared queue**. (25 December, 04:24, your word: put off, not dropped. It is weighed before Claude's week ends, if there is allowance to spare)
 - [x] A fault that stops work, or could let something leak, is still mended
 
 ## 4. TestFlight
