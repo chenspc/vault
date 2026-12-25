@@ -1,7 +1,7 @@
 # 0.75.0: what to try
 #gofrado/start
 
-**By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:09 UTC. **One install and one list for 0.71.0 to 0.75.0.** 0.75.0 looks as 0.74.0 does; it is made ready for TestFlight, and Undo of a join now gives back every card that stood before it. The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most.
+**By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:09 UTC. **One install and one list for 0.71.0 to 0.75.0.** 0.75.0 looks as 0.74.0 does; it is made ready for TestFlight, and Undo of a join now gives back every card that stood before it. The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most. **Sections 1 to 3 are done (25 December). Sections 4 to 6 can wait for 0.76.0**, whose list takes over what still matters in them.
 
 ## Install (7 min)
 
@@ -20,13 +20,16 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 - [x] Capture "thing": one card "thing", nothing asked
 - [x] Capture "wedding": both "wedding" and "wed" are offered; tap one
 > In all three cases above, the "Make card" button didn't work. I had to use "Make cards for all words with a meaning" to trigger the card making. I'm not sure if this is only a "On this iPhone" issue.
+> **Claude lead, 20:24:** found, and it is only in "On this iPhone". By the code, your first tap did make the card, but the row was never drawn again, so it looked as if nothing had happened. Mended in 0.76.0 (J-47-fix-6). You have no double cards from it: one word keeps one card
 - [ ] Review: where two cards you already had may be one, it asks. Say yes to a pair: "cards on this iPhone" drops by one. Tap Undo: both are back, each with its answers
 > I didn't get to see this interface. 
+> **Claude lead, 20:24:** it comes only when two of your cards look like the same word, so you probably have no such pair. The list should have said so. Nothing to do
 
 ## 2. A meaning with no key (2 min, "On this iPhone")
 
 - [ ] Captured words, "Look it up" on a word. It asks once; "Allow". The meaning comes with its credit. Only the word is sent, never the sentence
 > I don't see where "Look it up" is. The word would have "* Explain" or "Write a meaning"
+> **Claude lead, 20:24:** my mistake in the list. "Look it up" shows only when no Claude key is saved. With yours, "Explain" stands in its place. To have Wiktionary asked first, switch on "Wiktionary first, when online" in Settings. The next line is for that too, so skip both
 - [ ] Make a card of it: Review shows the credit under the meaning
 
 ## 3. Books and articles (5 min, "On this iPhone")
@@ -34,6 +37,7 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 - [x] A book you are reading, "Mark the pages on a grid": tap the last page you read, Save
 - [x] An article, "Notes": write one, Save
 > The "where" should be a slide bar with options to 
+> **Claude lead, 20:24:** your line stops here. Options to do what? For example: per cent, paragraph, or typing a page
 - [ ] A new article, "Read later" in place of Done. Its list on Home comes in a later version
 
 ## 4. Capture in one page (5 min; Settings, Try out)

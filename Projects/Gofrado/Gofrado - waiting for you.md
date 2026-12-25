@@ -3,25 +3,22 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 19:30 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 25 December 2026, 20:24 UTC, by the Claude lead==
 
-**Where things are:** the newest app to install is **0.75.0**; 0.76.0 is in its last checks. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
+**Where things are:** your iPhone has the newest app, **0.75.0**; 0.76.0 is in its last mends. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
 ## Two cares, until I say they are mended (both phones)
 
 - **Give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 
-## Tonight, if you have the time (15 min)
+## Two quick answers and one half sentence (3 min), here or in the chat
 
-- [ ] **1. Install 0.75.0 on your iPhone** (7 min), "Export everything" first: [[Gofrado - 0.75.0 what to try 25 December 2026]]
-- [ ] **2. Section 1 of its list: one word, one card** (6 min). 0.76.0 stands on it, so what you find tonight can be mended before. The rest of the list can wait
-    - One care in this version and those before: if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds
-- [ ] **3. Two quick answers,** here or in the chat:
-    - [ ] Which five of the ten themes? Pictures 19 to 28 of [the drawings](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
-    - [ ] Rare words underlined on Android's Capture, as on the iPhone in its next versions? The pictures `light.png` and `dark.png` are in the chat (suggested: yes)
+- [ ] **1. An article's "Where" as a slide bar:** your line in the 0.75.0 list stops at "with options to". Options to do what?
+- [ ] **2. Which five of the ten themes?** Pictures 19 to 28 of [the drawings](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
+- [ ] **3. Rare words underlined on Android's Capture,** as on the iPhone in its next versions? The pictures `light.png` and `dark.png` are in the chat (suggested: yes)
 
-**Would you rather install once?** Then wait for 0.76.0, and do only "Export everything" and the two answers.
+**0.75.0 is installed and its sections 1 to 3 are tried: thank you.** The rest of that list can wait for 0.76.0. One care until then: if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds.
 
 ## Tomorrow, in daylight
 
@@ -36,15 +33,16 @@ chen cc
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, one Gofrado that needs no Mac to begin:** built (19:01). The seventeen faults found are mended. Its check and agy's review run now; tonight if they find nothing, else tomorrow morning. One install and one list of twelve lines
+- **0.76.0, one Gofrado that needs no Mac to begin:** its last mends are being built, with yours of tonight ("Make a card" now shows that it worked). Then its check and agy's review. Tomorrow morning, if they find nothing. One install and one list of twelve lines
+- **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): being built, for a version after 0.76.0
 - **0.77.0,** a day or so after: rare words marked with no Mac, and "Kept for later"
-- **Android, one install and one list for all of it:** joined on one tree (18:48). Four mends, then the whole suite, then agy's check. Please leave `installDebug` until I write here
+- **Android, one install and one list for all of it:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
 - **After those:** the two cares above taken away, on both phones
 
 ## When you have longer
 
 - [ ] **The rest of the thirty-three drawings** (20 min, in eleven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
-- [ ] **TestFlight** (30 min, once; after section 1 of the list is well): [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **TestFlight** (30 min, once; after 0.76.0, whose list looks at "Make a card" again): [[Gofrado - TestFlight, your steps 25 December 2026]]
 - [ ] **Ideas from five helpers** (5 min; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
 - [ ] **What agy thinks of the direction** (2 min): [[Gofrado - agy on the direction 24 December 2026]]
 - [ ] **Try what came with the service 0.59.0** (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
