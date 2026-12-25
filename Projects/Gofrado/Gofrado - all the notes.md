@@ -14,6 +14,7 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 ## Start here
 
 - [[Gofrado - waiting for you|Gofrado: waiting for you]]: what is open on your side, a line each, with a link to where you tick or answer it; kept by the lead (your answer 169)
+- [[Gofrado - put away, nothing waits for this]]: what stood in the note above and holds no work up; nothing in it is asked of you
 - [[Gofrado - Must try, still open, 23 December 2026|Gofrado: Must try, still open (23 December 2026)]]: every try not yet ticked, for J-32 and the releases before it; nothing there holds the workshop up
 - [[Gofrado - 0.69.0 what to try 23 December 2026|0.69.0: what to try]]
 - [[Gofrado - the website and its domain, step by step 23 December 2026]]

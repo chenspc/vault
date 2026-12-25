@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 20:29 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 25 December 2026, 20:30 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has the newest app, **0.75.0**; 0.76.0 is in its last mends. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -23,15 +23,14 @@
 
 ## Yours alone, no machine can do it
 
-- [ ] **4. The camera try on the Pixel** (10 min; scanning a page on Android waits for it alone). The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
-- [ ] **5. On the MacBook** (2 min). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days. Is its page full afterwards? If it is ever empty: `sh install.sh --plain` in its folder, and tell me:
+- [ ] **4. On the MacBook** (2 min). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days. Is its page full afterwards? If it is ever empty: `sh install.sh --plain` in its folder, and tell me:
 ```
 chen update
 ```
 ```
 chen cc
 ```
-- [ ] **6. TestFlight** (30 min, once, after 0.76.0). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **5. TestFlight** (30 min, once, after 0.76.0). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
 
 ## What comes to you next (nothing to do yet)
 
@@ -39,6 +38,7 @@ chen cc
 - **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): being built, for a version after 0.76.0
 - **0.77.0,** a day or so after: rare words marked with no Mac, and "Kept for later"
 - **Android, one install for all of it:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
+- **The camera try on your Pixel is no longer asked of you.** A robot measures the two readers of print on photographed pages. I bring you the figures, and one question if something is left for you to choose
 - **After those:** the cares above taken away, on both phones
 
 **Everything else that stood here is put away,** and nothing waits for it: [[Gofrado - put away, nothing waits for this]]. Read it only if you feel like it.

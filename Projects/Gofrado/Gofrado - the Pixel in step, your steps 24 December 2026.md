@@ -66,6 +66,8 @@ ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 
 ## The camera try (10 min): which reader of text
 
+> **Claude lead, 25 December, 20:30:** leave this one. A robot does the measuring (A-557), and I come back with the figures.
+
 "Gofrado camera try" shows the same picture read twice: ML Kit (Google's, on the phone) above, Tesseract below. No picture or text is saved, and the app has no way onto the network. Google's reader keeps usage records of its own inside the app; they go when the app goes.
 
 - [ ] "Made-up page 1", then "Made-up page 2": write down "letters wrong in a hundred" and the milliseconds, for both
