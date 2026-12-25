@@ -3,15 +3,14 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 06:50 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 07:02 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The channel may take 1000 turns in all, 500 a family (it was 500 and 250; raised by your answer 513). 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
 ## Now, on 25 December
 
 - [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and the camera try by daylight (10 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
-- [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). At 03:35 a fault was found: the original form of "thing" came out as "the". It is mended first; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
-- [ ] What you have not yet tried of 0.71.0 goes into the same list
+- [ ] **0.74.0 is ready: one install and one list,** for 0.71.0 to 0.74.0 together (7 min for the install, 25 for the list, in six parts; the first matters most): [[Gofrado - 0.74.0 what to try 25 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook** (2 min; both changes are in). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days:
 ```
