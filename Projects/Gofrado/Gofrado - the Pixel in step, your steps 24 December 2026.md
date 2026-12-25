@@ -42,11 +42,11 @@ ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 
 ## Turn it on (4 min, on the Pixel)
 
-- [ ] Settings opens with "Keep in step" at the top, on Off, and "Dropbox" under it
-- [ ] "Sign in to Dropbox", "Open Dropbox", sign in with **the same Dropbox account as your iPhone**, paste the code, "Use this code": "Signed in to Dropbox."
-- [ ] Tap the Dropbox row under "Keep in step". A box counts what would come, change, be removed and be sent. **Nothing has moved yet**
-- [ ] **If "removed" is not 0 and you did not expect it: Cancel,** and tell me the four numbers
-- [ ] Otherwise "Keep in step". The line says "In step with Dropbox at" and the time
+- [x] Settings opens with "Keep in step" at the top, on Off, and "Dropbox" under it
+- [x] "Sign in to Dropbox", "Open Dropbox", sign in with **the same Dropbox account as your iPhone**, paste the code, "Use this code": "Signed in to Dropbox."
+- [x] Tap the Dropbox row under "Keep in step". A box counts what would come, change, be removed and be sent. **Nothing has moved yet**
+- [x] **If "removed" is not 0 and you did not expect it: Cancel,** and tell me the four numbers
+- [x] Otherwise "Keep in step". The line says "In step with Dropbox at" and the time
 
 ## Try (4 min)
 
