@@ -39,7 +39,7 @@ chen update
 ```
 chen cc
 ```
-- [ ] **Thirty-one drawings, ten themes among them** (20 min, in nine parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
+- [ ] **Thirty-three drawings, ten themes among them** (20 min, in eleven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
 - [ ] **Rare words underlined on Android's Capture** (1 min, yes or no), as the iPhone's does in its next versions: the two pictures are in the lead's chat of this morning. It is built and waits for your look (suggested: yes)
 - [ ] **Ideas from five helpers** (5 min, no hurry; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it

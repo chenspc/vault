@@ -1,7 +1,7 @@
 # Gofrado: designs to look at, 25 December 2026
 #gofrado/start
 
-By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 10:09 UTC. **Thirty-one pictures on one canvas: [Gofrado: designs for Chen, 25 December](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR)** (about 20 min). All books, words and numbers in them are made up. Nothing here is built, and nothing holds up the app's way off the Mac.
+By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 10:09 UTC. **Thirty-three pictures on one canvas: [Gofrado: designs for Chen, 25 December](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR)** (about 20 min). All books, words and numbers in them are made up. Nothing here is built, and nothing holds up the app's way off the Mac.
 
 **"As suggested" answers all of a part at once.** Or tick what you agree with, and write under a line what you would change.
 
@@ -71,6 +71,10 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 - [ ] **With no AI key,** "Write a meaning" also offers the phone's own dictionary or translator, by the system's sheet. Gofrado sends nothing itself, but the app you choose there gets the word (suggested: yes, the word alone)
 
 They also found the largest gap: a paper page cannot be scanned from Android's Capture at all. The button and all that follows it are built now; what is missing is which camera and reader of text to use, and that is what your camera try on the Pixel decides.
+
+## 11. Notifications without a Mac (32 and 33)
+
+- [ ] The page in Settings, and the bell's "Found on this iPhone" (suggested: as drawn; everything is off at first)
 
 ## Where the papers are
 
