@@ -12,13 +12,14 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
 - [x] It says `01155a5 Merge pull request #11 from gofrado/piece/J-46-fix-2`
 - [x] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.75.0 (7500)"
-- [ ] Press Stop in Xcode, and open Gofrado from the Home screen
+- [x] Press Stop in Xcode, and open Gofrado from the Home screen
 
 ## 1. One word, one card (6 min, "On this iPhone")
 
-- [ ] From a passage, capture "counted,". The card's word is "count". Capture "counting" from another sentence: still one card, with both sentences
-- [ ] Capture "thing": one card "thing", nothing asked
-- [ ] Capture "wedding": both "wedding" and "wed" are offered; tap one
+- [x] From a passage, capture "counted,". The card's word is "count". Capture "counting" from another sentence: still one card, with both sentences
+- [x] Capture "thing": one card "thing", nothing asked
+- [x] Capture "wedding": both "wedding" and "wed" are offered; tap one
+> In all three cases above, the "Make card" button didn't work. I had to use "Make cards for all words with a meaning" to trigger the card making. I'm not sure if this is only a "On this iPhone" issue.
 - [ ] Review: where two cards you already had may be one, it asks. Say yes to a pair: "cards on this iPhone" drops by one. Tap Undo: both are back, each with its answers
 
 ## 2. A meaning with no key (2 min, "On this iPhone")
