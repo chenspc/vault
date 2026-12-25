@@ -3,26 +3,15 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 16:18 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 18:55 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16.
 
 ## Now, on 25 December
 
-**All of Android stands still.** agy's lane on the Linux machine is held since 15:24, and Claude's lane there has begun nothing since 14:59. These three free the one and show the cause of the other.
+**Android goes on again since 18:39.** agy's lane is free, and its poller on the Linux machine was brought up to date at 18:54 (seen from its own report at 18:55).
 
-- [ ] **Free agy's lane** (1 min, on the MacBook; answer `y` if it names only a file under `.gemini/config/projects/`):
-```
-chen lane-hold clear agy@linux
-```
-- [ ] **What the pollers say of themselves** (1 min, on the MacBook; it only looks). Send me the lines of the Linux machine:
-```
-chen pollers
-```
-- [ ] **What fills the memory there** (1 min; it only looks, and asks for your password there). Claude's last turn died as it began to compile. My guess is that dead turns left Java running, and that both lanes wait because too little memory is free. Send me the lines:
-```
-ssh -t chen@uranus 'free -h; ps -eo user,etimes,rss,comm --sort=-rss | head -15; sudo journalctl -k --since "today" --no-pager | grep -iE "oom|killed process" | cut -c1-200 | tail -15'
-```
+- [ ] **One yes, in the chat:** may the memory limits on the Linux machine be raised (8 GB a job in place of 3.5)? Until then only two of Claude's builds run there at a time
 - [ ] **1. The camera try on the Pixel, in daylight, so tomorrow now** (10 min; scanning a page on Android waits for it alone). The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **2. Remove a book on the Pixel and bring it back** (2 min), in the same note
 - [ ] **3. Install 0.75.0 on your iPhone** (7 min; "Export everything" first): [[Gofrado - 0.75.0 what to try 25 December 2026]]
