@@ -23,11 +23,11 @@ chen lane-hold clear agy@linux
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 ```
-- [ ] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19:
+- [x] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19:
 ```
 chen pollers --wait
 ```
-- [ ] **The Studio's third checking room, `reviewer`, has started nothing since 14:00** (1 min; nothing is stuck, the other two do its work). There, as `celebrimbor`, and paste me what it says; it holds nothing private:
+- [x] **The Studio's third checking room, `reviewer`, has started nothing since 14:00** (1 min; nothing is stuck, the other two do its work). There, as `celebrimbor`, and paste me what it says; it holds nothing private:
 ```
 for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb | head -5; done
 ```
