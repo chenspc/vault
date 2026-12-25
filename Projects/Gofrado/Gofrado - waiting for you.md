@@ -18,7 +18,7 @@
 - [ ] **2. Which five of the ten themes?** Pictures 19 to 28 of [the drawings](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
 - [ ] **3. Rare words underlined on Android's Capture,** as on the iPhone in its next versions? The pictures `light.png` and `dark.png` are in the chat (suggested: yes)
 
-**0.75.0 is installed and its sections 1 to 3 are tried: thank you.** That list is closed. **From now on a version asks at most three things of you;** a robot tries the rest before you are asked to install (your word of 20:24). The older lists of tries are off this page too. One care until then: if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds.
+**0.75.0 is installed and its sections 1 to 3 are tried: thank you.** That list is closed. **From now on a robot tries each version before you are asked to install it.** You get a line only when no machine can find the fault, with the reason beside it. Often that will be none. The older lists of tries are off this page too. One care until then: if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds.
 
 ## Tomorrow, in daylight
 
@@ -33,10 +33,10 @@ chen cc
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, one Gofrado that needs no Mac to begin:** its last mends are being built, with yours of tonight ("Make a card" now shows that it worked). Then its check and agy's review. Tomorrow morning, if they find nothing. A robot walks it first. One install, and at most three things to look at
+- **0.76.0, one Gofrado that needs no Mac to begin:** its last mends are being built, with yours of tonight ("Make a card" now shows that it worked). Then its check and agy's review. Tomorrow morning, if they find nothing. A robot walks it first. One install, and a line for you only if it needs your eyes
 - **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): being built, for a version after 0.76.0
 - **0.77.0,** a day or so after: rare words marked with no Mac, and "Kept for later"
-- **Android, one install for all of it, and at most three things to look at:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
+- **Android, one install for all of it:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
 - **After those:** the two cares above taken away, on both phones
 
 ## When you have longer
