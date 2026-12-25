@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 24 December 2026, 23:40 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 01:12 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -45,6 +45,7 @@ for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb
 
 ## To answer: the first two are enough for now
 
+- [ ] **"Look it up" on the Pixel** (yes or no): may Gofrado on Android ask Wiktionary for a word's meaning, as the iPhone does since 0.72.0? It asks you first, once, and sends the word alone. **I suggest yes**
 - [ ] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested":
     - [ ] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
     - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
