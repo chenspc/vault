@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 20:24 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 25 December 2026, 20:26 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has the newest app, **0.75.0**; 0.76.0 is in its last mends. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -18,7 +18,7 @@
 - [ ] **2. Which five of the ten themes?** Pictures 19 to 28 of [the drawings](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
 - [ ] **3. Rare words underlined on Android's Capture,** as on the iPhone in its next versions? The pictures `light.png` and `dark.png` are in the chat (suggested: yes)
 
-**0.75.0 is installed and its sections 1 to 3 are tried: thank you.** The rest of that list can wait for 0.76.0. One care until then: if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds.
+**0.75.0 is installed and its sections 1 to 3 are tried: thank you.** That list is closed. **From now on a version asks at most three things of you;** a robot tries the rest before you are asked to install (your word of 20:24). The older lists of tries are off this page too. One care until then: if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds.
 
 ## Tomorrow, in daylight
 
@@ -33,22 +33,19 @@ chen cc
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, one Gofrado that needs no Mac to begin:** its last mends are being built, with yours of tonight ("Make a card" now shows that it worked). Then its check and agy's review. Tomorrow morning, if they find nothing. One install and one list of twelve lines
+- **0.76.0, one Gofrado that needs no Mac to begin:** its last mends are being built, with yours of tonight ("Make a card" now shows that it worked). Then its check and agy's review. Tomorrow morning, if they find nothing. A robot walks it first. One install, and at most three things to look at
 - **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): being built, for a version after 0.76.0
 - **0.77.0,** a day or so after: rare words marked with no Mac, and "Kept for later"
-- **Android, one install and one list for all of it:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
+- **Android, one install for all of it, and at most three things to look at:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
 - **After those:** the two cares above taken away, on both phones
 
 ## When you have longer
 
 - [ ] **The rest of the thirty-three drawings** (20 min, in eleven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
-- [ ] **TestFlight** (30 min, once; after 0.76.0, whose list looks at "Make a card" again): [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **TestFlight** (30 min, once; after 0.76.0): [[Gofrado - TestFlight, your steps 25 December 2026]]
 - [ ] **Ideas from five helpers** (5 min; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
 - [ ] **What agy thinks of the direction** (2 min): [[Gofrado - agy on the direction 24 December 2026]]
-- [ ] **Try what came with the service 0.59.0** (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
-- [ ] **The one-page Capture on your Pixel** (10 lines): [[Gofrado - the one-page Capture on the Pixel, what to try 23 December 2026]]
 - [ ] **Your Back Tap shortcut from Safari, finished** (2 min): [[Gofrado - one Back Tap from Safari, the shortcut 24 December 2026]]
-- [ ] **Older tries,** none of them holding anything up: [[Gofrado - Must try, still open, 23 December 2026]]
 
 ## To look at, if you like (say only what you would change)
 

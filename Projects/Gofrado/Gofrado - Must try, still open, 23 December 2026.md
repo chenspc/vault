@@ -1,6 +1,8 @@
 # Gofrado: Must try, still open (23 December 2026)
 #gofrado/start
 
+> **Claude lead, 25 December, 20:26:** nothing here is yours to do any more. At your word of 20:24 a robot in the workshop goes through these lines, and I bring you only what it cannot judge.
+
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Moved here unchanged from [[Gofrado - waiting for you]] at 00:41 UTC. **Nothing here holds the workshop up:** try what you like, when you use the app, and tick or comment under a line.
 
 ## Must try in J-32 (tomorrow's release, 0.67.x)
