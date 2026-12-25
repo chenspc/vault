@@ -3,14 +3,22 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 14:54 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 15:31 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16.
 
 ## Now, on 25 December
 
-**Nothing holds the rooms up.** agy works again, but its turns on the Linux machine still die without a word.
+**agy's lane on the Linux machine is held again since 15:24; the first two lines free it and look for the cause.**
 
+- [ ] **Free agy's lane** (1 min, on the MacBook; answer `y` if it names only a file under `.gemini/config/projects/`):
+```
+chen lane-hold clear agy@linux
+```
+- [ ] **Why turns die on the Linux machine** (1 min, on the MacBook; it only looks, and asks for your password there). I think they run out of memory. Send me the lines:
+```
+ssh -t chen@uranus 'free -h; sudo journalctl -k --since "today" --no-pager | grep -iE "oom|killed process" | cut -c1-200 | tail -15'
+```
 - [ ] **1. The camera try on the Pixel, while it is light** (10 min; scanning a page on Android waits for it alone). The sun sets a little before 16:00. The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **2. Remove a book on the Pixel and bring it back** (2 min), in the same note
 - [ ] **3. Install 0.75.0 on your iPhone** (7 min; "Export everything" first): [[Gofrado - 0.75.0 what to try 25 December 2026]]
@@ -21,10 +29,6 @@ chen update
 ```
 ```
 chen cc
-```
-- [ ] **Why turns die on the Linux machine** (1 min, on the MacBook; it only looks, and asks for your password there). I think they run out of memory. Send me the lines:
-```
-ssh -t chen@uranus 'free -h; sudo journalctl -k --since "today" --no-pager | grep -iE "oom|killed process" | cut -c1-200 | tail -15'
 ```
 - [ ] **6. Two quick answers,** here or in the chat:
     - [ ] Which five of the ten themes? Pictures 19 to 28 of [the new canvas](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
@@ -40,7 +44,7 @@ ssh -t chen@uranus 'free -h; sudo journalctl -k --since "today" --no-pager | gre
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, the one that needs no Mac to begin:** its last fixes are being built, then one check and agy's review
+- **0.76.0, the one that needs no Mac to begin:** agy's review found five faults, one of them that a scanned page is lost. They are mended first; then a check and agy's look
 - **Android, one install and one list for all of it:** built and joined; agy checks the word bank first. Please leave `installDebug` until then
 
 ## To try
