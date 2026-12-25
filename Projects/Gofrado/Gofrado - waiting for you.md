@@ -5,7 +5,7 @@
 
 ==Last brought up to date: 25 December 2026, 11:44 UTC, by the Claude lead==
 
-**The run:** run 34 is open until 23:00 on 27 December (596). The channel may take 1000 turns in all, 500 a family (it was 500 and 250; raised by your answer 513). 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
+**The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16. Nothing below holds the rooms up but the first two lines.
 
 ## Now, on 25 December
 
