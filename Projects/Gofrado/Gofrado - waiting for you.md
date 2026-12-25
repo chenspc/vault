@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 02:05 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 03:11 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -51,6 +51,7 @@ for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb
     - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
     - [ ] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
     - [ ] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
+    - [ ] In the iPhone's own Settings, Gofrado has a switch called "Open with my Mac next time", for a day when the app will not open. Without a Mac that name is untrue. May it say **"Don't open my things next time"**, with the line "Gofrado will show one page and a button to open them."? (suggested: yes)
 - [ ] **Two from your tries** (1 min), or just "as suggested":
     - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
     - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
