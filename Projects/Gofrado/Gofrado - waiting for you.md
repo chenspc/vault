@@ -3,20 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 11:44 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 13:23 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16. Nothing below holds the rooms up but the first two lines.
 
 ## Now, on 25 December
 
-- [ ] **First of all: free the Studio's disk** (1 min, there, as your admin user). It had 74 GB at 11:34 and would be full about 16:30:
-```
-sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
-```
-```
-df -h /System/Volumes/Data | tail -1
-```
-- [ ] **Then: agy on the Linux machine has taken no work since 06:43** (3 min, on the MacBook). Two of its turns went silent, and all of Android's checks wait for it, the word bank's first. I cannot see why from here. The first command only looks:
+- [ ] **First: agy on the Linux machine has taken no work since 06:43** (3 min, on the MacBook). Two of its turns went silent, and all of Android's checks wait for it, the word bank's first. I cannot see why from here. The first command only looks:
 ```
 chen lane-hold status agy@linux
 ```
@@ -27,6 +20,13 @@ chen lane-hold clear agy@linux
     - [ ] If it says it is not held, send me the end of this:
 ```
 chen pollers status
+```
+- [ ] **Free the Studio's disk** (1 min, there, as your admin user). It was at 64 GB at 12:17, and has 73 GB at 13:22 after macOS cleared some itself. Best before the evening:
+```
+sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
+```
+```
+df -h /System/Volumes/Data | tail -1
 ```
 - [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and **the camera try by daylight** (10 min; scanning a page on Android waits for it alone): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **0.75.0 is ready: one install and one list,** for 0.71.0 to 0.75.0 together (7 min for the install, 25 for the list, in six parts; the first matters most): [[Gofrado - 0.75.0 what to try 25 December 2026]]
