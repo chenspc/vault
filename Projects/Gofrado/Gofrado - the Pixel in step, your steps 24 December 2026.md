@@ -50,9 +50,11 @@ ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 
 ## Try (4 min)
 
-- [ ] Your books and thoughts from the iPhone are in the Pixel's Library and Notes, without closing the app
+- [x] Your books and thoughts from the iPhone are in the Pixel's Library and Notes, without closing the app
 - [ ] A thought on the Pixel; a few seconds later open Gofrado on the iPhone: it is there
-- [ ] A thought on the iPhone; open Gofrado on the Pixel: it is there
+> The Pixel-to-iPhone sync is not automatic.
+- [x] A thought on the iPhone; open Gofrado on the Pixel: it is there
+> An iPhone thought will trigger a Dropbox in step, which will bring previously Pixel messages that weren't synced. 
 - [ ] Library, remove a book you do not need: it goes to "Recently Deleted" for 30 days. Bring it back: it stands on the iPhone too
 
 ## Known
