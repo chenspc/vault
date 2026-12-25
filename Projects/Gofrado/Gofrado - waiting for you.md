@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 09:50 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 10:35 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The channel may take 1000 turns in all, 500 a family (it was 500 and 250; raised by your answer 513). 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -22,7 +22,8 @@ chen lane-hold clear agy@linux
 chen pollers status
 ```
 - [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and the camera try by daylight (10 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
-- [ ] **Please wait with the install: 0.75.0 comes in place of 0.74.0,** about midday. It has the same list, brings back a card that Undo took away in one rare case, and is the version made for TestFlight. So it is one install, not two. The list is ready to read: [[Gofrado - 0.74.0 what to try 25 December 2026]]
+- [ ] **0.75.0 is ready: one install and one list,** for 0.71.0 to 0.75.0 together (7 min for the install, 25 for the list, in six parts; the first matters most): [[Gofrado - 0.75.0 what to try 25 December 2026]]
+- [ ] **TestFlight, your steps** (30 min, once; any day after the install): [[Gofrado - TestFlight, your steps 25 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook** (2 min; both changes are in). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days:
 ```
@@ -31,14 +32,14 @@ chen update
 ```
 chen cc
 ```
-- [ ] **Eighteen drawings from the night** (12 min, in seven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
+- [ ] **Thirty-one drawings, ten themes among them** (20 min, in nine parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
 - [ ] **Rare words underlined on Android's Capture** (1 min, yes or no), as the iPhone's does in its next versions: the two pictures are in the lead's chat of this morning. It is built and waits for your look (suggested: yes)
 - [ ] **Ideas from five helpers** (5 min, no hurry; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 
 ## What went in during the night (nothing to do)
 
-- **The iPhone's app:** 0.73.0 and 0.74.0, one word one card. 0.74.0 is the one to install
+- **The iPhone's app:** 0.73.0, and 0.74.0, one word one card. and 0.75.0, which is the one to install
 - **The service:** 0.59.1, which you deployed at 03:16
 - **Android,** on `main` and waiting for your next `installDebug` (six pieces, each passed by both families): a book's pages marked on a grid; a book's notes written out; what Claude costs, counted within (nothing on a screen yet); TalkBack and large letters on every screen; words and cards by TalkBack, one tap a word; the strip under Capture in two rows, and Review's decks
 - **The workshop:** the Command Centre no longer tells you to merge, and `chen` refuses a piece I hold (yours after `chen update`)

@@ -1,9 +1,7 @@
-# 0.74.0: what to try
+# 0.75.0: what to try
 #gofrado/start
 
-==Please do not install this one: 0.75.0 takes its place about midday, with the same list. This note will be changed then.==
-
-**By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 07:00 UTC. **One install and one list for 0.71.0, 0.72.0, 0.73.0 and 0.74.0.** The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most.
+**By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:35 UTC. **One install and one list for 0.71.0 to 0.75.0.** 0.75.0 looks as 0.74.0 does; it is made ready for TestFlight, and Undo of a join now gives back every card that stood before it. The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most.
 
 ## Install (7 min)
 
@@ -12,8 +10,8 @@
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says `7c6dac3 Merge pull request #10 from gofrado/piece/J-45-fix-3`
-- [ ] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.74.0 (7400)"
+- [ ] It says `01155a5 Merge pull request #11 from gofrado/piece/J-46-fix-2`
+- [ ] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.75.0 (7500)"
 - [ ] Press Stop in Xcode, and open Gofrado from the Home screen
 
 ## 1. One word, one card (6 min, "On this iPhone")
@@ -52,9 +50,12 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 - [ ] With Tailscale off, save a thought: it waits. Tailscale on, Gofrado opened again: it has gone
 - [ ] Your streaks and your decks from Anki are as they were
 
+## After this: TestFlight
+
+- [ ] When section 1 is well: [[Gofrado - TestFlight, your steps 25 December 2026]] (about 30 min, once)
+
 ## Known
 
-- **Undo after joining, in one rare case:** you changed a captured word into another word, that other word then took part in a join, and you undo the join. The changed word's card does not come back into Review. Nothing is lost: its meaning and its answers are kept, and 0.75.0 brings the card back. If you have changed no word, it cannot happen
 - The deck page counts cards of the new kind as "New" even after you have answered them. Being mended
 - At the very largest text size the grid opens a little way down
 - Settings, Developer, "One Settings, with a Mac and without (try-out)": please leave it off
