@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 13:53 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 14:54 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16.
 
 ## Now, on 25 December
 
-**Nothing holds the rooms up. agy took work again at 13:51.**
+**Nothing holds the rooms up.** agy works again, but its turns on the Linux machine still die without a word.
 
 - [ ] **1. The camera try on the Pixel, while it is light** (10 min; scanning a page on Android waits for it alone). The sun sets a little before 16:00. The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **2. Remove a book on the Pixel and bring it back** (2 min), in the same note
@@ -21,6 +21,10 @@ chen update
 ```
 ```
 chen cc
+```
+- [ ] **Why turns die on the Linux machine** (1 min, on the MacBook; it only looks, and asks for your password there). I think they run out of memory. Send me the lines:
+```
+ssh -t chen@uranus 'free -h; sudo journalctl -k --since "today" --no-pager | grep -iE "oom|killed process" | cut -c1-200 | tail -15'
 ```
 - [ ] **6. Two quick answers,** here or in the chat:
     - [ ] Which five of the ten themes? Pictures 19 to 28 of [the new canvas](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
