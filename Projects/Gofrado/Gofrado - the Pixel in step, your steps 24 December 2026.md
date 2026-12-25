@@ -7,26 +7,37 @@
 
 - [x] Settings, "Export everything", and save the file. It is your way back
 
-## Install (6 min, on the Linux machine as `chen`: `ssh chen@uranus`; the Pixel plugged in there)
+## Install (6 min, on the Linux machine, the Pixel plugged in there and unlocked)
 
-Not on the MacBook: it has no Java and no Android tools, and a build from another machine is signed with another key, which the Pixel would refuse. (The lead had put the MacBook here by mistake at 02:05.)
+Brought up to date 25 December, 03:54 UTC, from what you met tonight. **Not on the MacBook** (no Java, no Android tools), and **as `chen`, not `titania`:** the folder is yours since 19 December.
 
-- [ ] First Gofrado itself. What the phone holds stays:
+- [x] Sign in:
+```
+ssh chen@uranus
+```
+- [x] Fetch it. The last line begins with `574e47e`, the newest version whose whole suite has been run:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 574e47e7 && git log --oneline -1
 ```
-- [ ] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
+- [x] The Pixel is seen, as `device`:
 ```
-cd ~/Code/android-try && ./gradlew --no-daemon installDebug
+/opt/android-sdk/platform-tools/adb devices
 ```
-- [ ] `BUILD SUCCESSFUL`
-- [ ] The old camera try goes first, since the Pixel takes no lower version number over it (20 December's is 3000, today's is 1). The name ends in `.cameratry`: that is the try alone, never Gofrado:
+- [ ] Install Gofrado. What the phone holds stays. It ends in `BUILD SUCCESSFUL`. **If you saw that before 03:50, tick it.** The folder now stands on the camera try, so to run it again, fetch first (the line above):
+```
+ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+- [ ] **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me. Do not uninstall Gofrado: that deletes what the Pixel holds
+
+**The camera try, an app of its own: installed 03:53.** It was refused at first, because the one before it, of 20 December, has a higher version number (3000 over 1).
+
+- [x] Remove the old one. Copy the whole name: with `.cameratry` at its end it is the try, without it it is Gofrado. It says `Success`:
 ```
 /opt/android-sdk/platform-tools/adb uninstall com.gofradoapp.gofrado.cameratry
 ```
-- [ ] Then the camera try, an app of its own beside it; it touches nothing of Gofrado's:
+- [x] Install the new one. It says `Success`:
 ```
-cd ~/Code/android-try && git checkout --detach origin/piece/A-475 && ./gradlew --no-daemon :cameratry:installDebug
+/opt/android-sdk/platform-tools/adb install ~/Code/android-try/cameratry/build/outputs/apk/debug/cameratry-debug.apk
 ```
 
 ## Turn it on (4 min, on the Pixel)
@@ -50,7 +61,7 @@ cd ~/Code/android-try && git checkout --detach origin/piece/A-475 && ./gradlew -
 
 ## The camera try (10 min): which reader of text
 
-"Gofrado camera try" shows the same picture read twice: ML Kit (Google's, on the phone) above, Tesseract below. Nothing is saved or sent.
+"Gofrado camera try" shows the same picture read twice: ML Kit (Google's, on the phone) above, Tesseract below. No picture or text is saved, and the app has no way onto the network. Google's reader keeps usage records of its own inside the app; they go when the app goes.
 
 - [ ] "Made-up page 1", then "Made-up page 2": write down "letters wrong in a hundred" and the milliseconds, for both
 - [ ] "Choose a photo": a paperback page lying flat by day

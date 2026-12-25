@@ -3,69 +3,24 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 03:34 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 03:54 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
-## On 24 December
+## Now, on 25 December
 
-- [x] **First, on the Studio: free its disk** (1 min). It had 84 GB at 10:22, about 10 hours at this pace:
-```
-sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
-df -h /System/Volumes/Data | tail -1
-```
-- [x] **agy on the Linux machine:** its hold was read (10:32): one leftover file of its own, from a turn that died at 03:50. The guard has already removed it
-- [x] **Clear it** (1 min, on the MacBook; answer `y`). Eight Android pieces wait for its checks:
-```
-chen lane-hold clear agy@linux
-```
-- [x] **When you are back tonight, first: free the Studio's disk** (done, 01:20) (1 min, there, as your admin user). **This one matters tonight:** it had 90 GB at 23:20 and loses about 9 an hour:
-```
-sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
-```
-- [x] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19: Done 03:32
-```
-chen pollers --wait
-```
-- [x] **The Studio's third checking room, `reviewer`** (done 03:39) (1 min; there, as `celebrimbor`). Two files left by the session that died yesterday stop it. This sets them aside, and deletes nothing:
-```
-cd ~/Code/reviewer/team && mkdir -p ~/reviewer-set-aside && mv checks/C-102-fix-1.diff pictures/C-102-fix-1-sheet.jpg ~/reviewer-set-aside/ && git merge --ff-only origin/main | tail -1 && git -C ../app stash push -m "left by C-102-fix-1" && git status -sb
-```
-- [x] **Deploy the service 0.59.1** (done 03:16 on the 25th; the word bank's second copy is written, the first night that counts is the 26th's): [[Gofrado - service 0.59.1 your steps 24 December 2026]]
+- [ ] **Claude's free limit reset, from your phone** (1 min): Settings, Usage, "Reset for free". Now is the time: it is lost at 07:59 on the 25th
+- [ ] **The Pixel in step with your other devices, and the camera try** (both apps' installs run on the 25th, 03:50; what is left is on the Pixel itself, about 15 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). At 03:35 a fault was found: the original form of "thing" came out as "the". It is mended first; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
-- [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
-- [x] **The workers' "stop" of 13:32:** lifted at 15:00. The names were made up, from a test; nothing had left the machine
-- [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
 - [ ] What you have not yet tried of 0.71.0 goes into the same list
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
-- [ ] **Claude's free limit reset, from your phone** (1 min): Settings, Usage, "Reset for free". Now is the time: it is lost at 07:59 on the 25th
-
-## To answer: the first two are enough for now
-
-- [x] **"Look it up" on the Pixel** (yes or no): may Gofrado on Android ask Wiktionary for a word's meaning, as the iPhone does since 0.72.0? It asks you first, once, and sends the word alone. **I suggest yes** **Yes (590)**
-- [x] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested": **Yes (590)**
-    - [x] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
-    - [x] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
-    - [x] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
-    - [x] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
-    - [x] In the iPhone's own Settings, Gofrado has a switch called "Open with my Mac next time", for a day when the app will not open. Without a Mac that name is untrue. May it say **"Don't open my things next time"**, with the line "Gofrado will show one page and a button to open them."? (suggested: yes)
-- [x] **Two from your tries** (1 min), or just "as suggested": **Yes (590)**
-    - [x] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
-    - [x] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
-- [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
-- [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
-    - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
-> Yes.
-    - [x] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
-> Yes.
 
 ## To try
 
 - [ ] **Your Back Tap shortcut from Safari, finished** (2 min, no hurry, nothing waits for it): [[Gofrado - one Back Tap from Safari, the shortcut 24 December 2026]]
-- [ ] **The Pixel in step with your other devices, and the camera try** (25 min, no hurry; one sitting): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **The one-page Capture on your Pixel** (10 lines): [[Gofrado - the one-page Capture on the Pixel, what to try 23 December 2026]]
 - [ ] **The Command Centre, after `chen cc`:** is its page full? If it is ever empty: `sh install.sh --plain` in its folder, and tell me
 - [ ] **Older tries,** none of them holding anything up: [[Gofrado - Must try, still open, 23 December 2026]]
@@ -97,7 +52,6 @@ cd ~/Code/reviewer/team && mkdir -p ~/reviewer-set-aside && mv checks/C-102-fix-
 - [ ] **Its reboot check,** when no turn runs there: `sudo reboot`, then as `puck` `systemctl --user is-active anki-display anki gofrado-anki-service` gives `active` three times
 - [ ] **O-806 on `uranus`:** with Anki open there, a card can still be made from Captured words
 - [ ] **agy's read-only app copy on `uranus`** (answer 487): steps 1 to 9 of `team` `plans/2026-12-21/cleanup-and-naming-stage2-agy.md` §1. It takes load off the Studio
-- [ ] **"Gofrado camera try" on the Pixel:** ML Kit against Tesseract on a few book pages; your verdict decides AC-04 and AC-05
 - [ ] **O-809:** one line from your Mac's service log, the key names in Anki's `getDeckConfig` reply
 - [ ] **The vocabulary chart** with your two outside-test results: a look before they leave the code (answer 449)
 - [ ] **Before O-916** (days away): the app's Anthropic package moved to a version that knows Fable 5.2 (answer 413)
@@ -110,3 +64,32 @@ cd ~/Code/reviewer/team && mkdir -p ~/reviewer-set-aside && mv checks/C-102-fix-
 - [ ] **Please leave `chen update` alone** until I name a minute
 - [ ] For the tabs' round, as you notice things: [[Gofrado - what I would change tab by tab week of 7 December 2026]]
 - [ ] When a tester is near, say so (answer 144)
+
+## Done on 24 December and in the night
+
+- [x] **First, on the Studio: free its disk** (1 min). It had 84 GB at 10:22, about 10 hours at this pace:
+- [x] **agy on the Linux machine:** its hold was read (10:32): one leftover file of its own, from a turn that died at 03:50. The guard has already removed it
+- [x] **Clear it** (1 min, on the MacBook; answer `y`). Eight Android pieces wait for its checks:
+- [x] **When you are back tonight, first: free the Studio's disk** (done, 01:20) (1 min, there, as your admin user). **This one matters tonight:** it had 90 GB at 23:20 and loses about 9 an hour:
+- [x] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19: Done 03:32
+- [x] **The Studio's third checking room, `reviewer`** (done 03:39) (1 min; there, as `celebrimbor`). Two files left by the session that died yesterday stop it. This sets them aside, and deletes nothing:
+- [x] **Deploy the service 0.59.1** (done 03:16 on the 25th; the word bank's second copy is written, the first night that counts is the 26th's): [[Gofrado - service 0.59.1 your steps 24 December 2026]]
+- [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
+- [x] **The workers' "stop" of 13:32:** lifted at 15:00. The names were made up, from a test; nothing had left the machine
+- [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
+- [x] **"Look it up" on the Pixel** (yes or no): may Gofrado on Android ask Wiktionary for a word's meaning, as the iPhone does since 0.72.0? It asks you first, once, and sends the word alone. **I suggest yes** **Yes (590)**
+- [x] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested": **Yes (590)**
+    - [x] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
+    - [x] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
+    - [x] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
+    - [x] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
+    - [x] In the iPhone's own Settings, Gofrado has a switch called "Open with my Mac next time", for a day when the app will not open. Without a Mac that name is untrue. May it say **"Don't open my things next time"**, with the line "Gofrado will show one page and a button to open them."? (suggested: yes)
+- [x] **Two from your tries** (1 min), or just "as suggested": **Yes (590)**
+    - [x] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
+    - [x] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
+- [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
+- [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
+    - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
+> Yes.
+    - [x] **The phone's word bank:** the five kinds agreed on 20 December (words, meanings, where met, sources, cards) begin to be saved on the phone and travel in your own synced space. No Oxford text (suggested: yes, once agy has signed the design)
+> Yes.
