@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 05:27 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 06:50 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The channel may take 1000 turns in all, 500 a family (it was 500 and 250; raised by your answer 513). 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -20,8 +20,8 @@ chen update
 ```
 chen cc
 ```
+- [ ] **Eighteen drawings from the night** (12 min, in seven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
 - [ ] **Ideas from five helpers** (5 min, no hurry; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
-- [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 
 ## To try
