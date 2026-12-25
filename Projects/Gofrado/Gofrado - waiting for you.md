@@ -3,55 +3,41 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 13:23 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 13:53 UTC, by the Claude lead==
 
-**The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16. Nothing below holds the rooms up but the first two lines.
+**The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16.
 
 ## Now, on 25 December
 
-- [ ] **First: agy on the Linux machine has taken no work since 06:43** (3 min, on the MacBook). Two of its turns went silent, and all of Android's checks wait for it, the word bank's first. I cannot see why from here. The first command only looks:
-```
-chen lane-hold status agy@linux
-```
-    - [ ] If it says the lane is held, read the reason. If it names a leftover file of agy's own, clear it, and answer `y`. If it names anything else, clear nothing and send me the lines:
-```
-chen lane-hold clear agy@linux
-```
-    - [ ] If it says it is not held, send me the end of this:
-```
-chen pollers status
-```
-- [ ] **Free the Studio's disk** (1 min, there, as your admin user). It was at 64 GB at 12:17, and has 73 GB at 13:22 after macOS cleared some itself. Best before the evening:
-```
-sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
-```
-```
-df -h /System/Volumes/Data | tail -1
-```
-- [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and **the camera try by daylight** (10 min; scanning a page on Android waits for it alone): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
-- [ ] **0.75.0 is ready: one install and one list,** for 0.71.0 to 0.75.0 together (7 min for the install, 25 for the list, in six parts; the first matters most): [[Gofrado - 0.75.0 what to try 25 December 2026]]
-- [ ] **TestFlight, your steps** (30 min, once; any day after the install): [[Gofrado - TestFlight, your steps 25 December 2026]]
-- [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
-- [ ] **On the MacBook** (2 min; both changes are in). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days:
+**Nothing holds the rooms up. agy took work again at 13:51.**
+
+- [ ] **1. The camera try on the Pixel, while it is light** (10 min; scanning a page on Android waits for it alone). The sun sets a little before 16:00. The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
+- [ ] **2. Remove a book on the Pixel and bring it back** (2 min), in the same note
+- [ ] **3. Install 0.75.0 on your iPhone** (7 min; "Export everything" first): [[Gofrado - 0.75.0 what to try 25 December 2026]]
+- [ ] **4. Its list, section 1 at least: one word, one card** (6 min; the whole list is 25, in six parts)
+- [ ] **5. On the MacBook** (2 min). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days:
 ```
 chen update
 ```
 ```
 chen cc
 ```
-- [ ] **Thirty-three drawings, ten themes among them** (20 min, in eleven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
-- [ ] **Rare words underlined on Android's Capture** (1 min, yes or no), as the iPhone's does in its next versions: the two pictures are in the lead's chat of this morning. It is built and waits for your look (suggested: yes)
-- [ ] **Ideas from five helpers** (5 min, no hurry; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
-- [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
+- [ ] **6. Two quick answers,** here or in the chat:
+    - [ ] Which five of the ten themes? Pictures 19 to 28 of [the new canvas](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
+    - [ ] Rare words underlined on Android's Capture, as on the iPhone in its next versions? The pictures `light.png` and `dark.png` are in the chat (suggested: yes)
 
-## What went in during the night (nothing to do)
+## When you have longer
 
-- **The iPhone's app:** 0.73.0, and 0.74.0, one word one card. and 0.75.0, which is the one to install
-- **The service:** 0.59.1, which you deployed at 03:16
-- **Android,** on `main` and waiting for your next `installDebug` (six pieces, each passed by both families): a book's pages marked on a grid; a book's notes written out; what Claude costs, counted within (nothing on a screen yet); TalkBack and large letters on every screen; words and cards by TalkBack, one tap a word; the strip under Capture in two rows, and Review's decks
-- **The workshop:** the Command Centre no longer tells you to merge, and `chen` refuses a piece I hold (yours after `chen update`)
-- **Not in yet:** Android's word bank. agy found three faults this morning; they are being mended
-- **Seventeen design papers,** eighteen drawings of them, and agy's sign-off of the plan for a space that stays quick at any size
+- [ ] **The rest of the thirty-three drawings** (20 min, in eleven parts; "as suggested" answers a part): [[Gofrado - designs to look at 25 December 2026]]
+- [ ] **TestFlight** (30 min, once; after section 1 of the list is well): [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **Try the service 0.59.0** (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
+- [ ] **Ideas from five helpers** (5 min; eight things to say yes or no to): [[Gofrado - ideas from five helpers 25 December 2026]]
+- [ ] **What agy thinks of the direction** (2 min): [[Gofrado - agy on the direction 24 December 2026]]
+
+## What comes to you next (nothing to do yet)
+
+- **0.76.0, the one that needs no Mac to begin:** its last fixes are being built, then one check and agy's review
+- **Android, one install and one list for all of it:** built and joined; agy checks the word bank first. Please leave `installDebug` until then
 
 ## To try
 
@@ -80,7 +66,7 @@ chen cc
 - [ ] **For Japanese** (1 min): each explanation the phone keeps gains two optional things, the word's reading and which language it is in. Nothing you have changes (suggested: yes)
 - [ ] **The Translate trial** (N-275): you wanted to try it. agy has said twice that it would not build it, since an app that takes Translate's place must be a translator. It stands last in the queue. Keep it, or drop it?
 
-## When you have a longer while
+## Larger, any day
 
 - [ ] **The website, Part 2:** GitHub Pages on, and the domain pointed at it: [[Gofrado - the website and its domain, step by step 23 December 2026]]
 - [ ] **Anki on `uranus`, the phone's step** (section 9 of [[Gofrado - U-1 Anki on uranus, in blocks 22 December 2026]]): open now, since J-32 is on your phone
@@ -101,6 +87,9 @@ chen cc
 
 ## Done on 24 December and in the night
 
+- [x] **agy on the Linux machine:** its lane freed (done 13:51 on the 25th); it had stood still since 06:43
+- [x] **The Studio's disk freed** (done, 13:53 on the 25th)
+- [x] **What went in during the night of the 24th:** the iPhone's 0.73.0 to 0.75.0; the service 0.59.1; six Android pieces (pages on a grid, a book's notes written out, Claude's cost counted within, TalkBack and large letters, words and cards by TalkBack, the strip in two rows and Review's decks); the Command Centre's and `chen`'s mends
 - [x] **The lighter way of working:** read (04:16)
 - [x] **First, on the Studio: free its disk** (1 min). It had 84 GB at 10:22, about 10 hours at this pace:
 - [x] **agy on the Linux machine:** its hold was read (10:32): one leftover file of its own, from a turn that died at 03:50. The guard has already removed it
