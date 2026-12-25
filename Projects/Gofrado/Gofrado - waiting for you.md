@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 04:06 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 04:08 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -15,7 +15,7 @@
 - [ ] What you have not yet tried of 0.71.0 goes into the same list
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **The Command Centre's "Ready for you": run none of its `chen ff` or `chen merge` lines.** It showed two for 0.74.0 that are held (04:03). The merges are mine; what is yours stands in this note. The lines go with T-55
-- [ ] **Then, on the MacBook: `chen cc`** (1 min), once I write here that T-55 is in: it brings that and the new forecast (24 hours, 3 days) in one go
+- [ ] **Then, on the MacBook: `chen update` and `chen cc`** (2 min), once I write here that T-55 and T-56 are in: `chen update`, then `chen cc`. That takes those lines away, makes `chen` refuse a piece on hold, and brings the new forecast (24 hours, 3 days)
 - [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 
