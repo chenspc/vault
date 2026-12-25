@@ -22,6 +22,13 @@ chen lane-hold clear agy@linux
 chen pollers status
 ```
 - [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and the camera try by daylight (10 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
+- [ ] **Free the Studio's disk, some time before 20:00** (1 min, there, as your admin user). It had 95 GB at 10:40 and loses about 9 an hour:
+```
+sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
+```
+```
+df -h /System/Volumes/Data | tail -1
+```
 - [ ] **0.75.0 is ready: one install and one list,** for 0.71.0 to 0.75.0 together (7 min for the install, 25 for the list, in six parts; the first matters most): [[Gofrado - 0.75.0 what to try 25 December 2026]]
 - [ ] **TestFlight, your steps** (30 min, once; any day after the install): [[Gofrado - TestFlight, your steps 25 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
