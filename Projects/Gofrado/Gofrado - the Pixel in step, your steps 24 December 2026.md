@@ -11,9 +11,9 @@
 
 - [ ] First Gofrado itself. What the phone holds stays:
 ```
-cd /Users/chen/Code/android && git fetch origin && git switch --detach origin/main && git log --oneline -1
+cd /Users/chen/Code/android && git fetch origin && git switch --detach 574e47e7 && git log --oneline -1
 ```
-- [ ] It says `cbb53e0` or something newer
+- [ ] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
 ```
 ./gradlew --no-daemon installDebug
 ```

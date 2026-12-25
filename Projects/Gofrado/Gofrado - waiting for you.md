@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 03:17 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 03:22 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -41,7 +41,7 @@ for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
-- [ ] **Claude's free limit reset, from your phone** (1 min): Settings, Usage, "Reset for free". By 20:00 is safest; I write in the chat if it is needed sooner. It is lost at 07:59 on the 25th
+- [ ] **Claude's free limit reset, from your phone** (1 min): Settings, Usage, "Reset for free". Now is the time: it is lost at 07:59 on the 25th
 
 ## To answer: the first two are enough for now
 
