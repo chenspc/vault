@@ -7,16 +7,21 @@
 
 - [ ] Settings, "Export everything", and save the file. It is your way back
 
-## Install (5 min, on the Linux machine as `titania`, the Pixel plugged in; as yesterday)
+## Install (6 min, on the MacBook, the Pixel plugged in)
 
+- [ ] First Gofrado itself. What the phone holds stays:
 ```
-cd /home/gofrado/Code/android-try && git fetch origin && git checkout --detach origin/main && git log --oneline -1
+cd /Users/chen/Code/android && git fetch origin && git switch --detach origin/main && git log --oneline -1
 ```
 - [ ] It says `cbb53e0` or something newer
 ```
-cd /home/gofrado/Code/android-try && ./gradlew --no-daemon installDebug
+./gradlew --no-daemon installDebug
 ```
-- [ ] `BUILD SUCCESSFUL`. What the phone holds stays
+- [ ] Then the camera try, an app of its own beside it; it touches nothing of Gofrado's:
+```
+git switch --detach origin/piece/A-475 && ./gradlew --no-daemon :cameratry:installDebug && git switch main
+```
+- [ ] `BUILD SUCCESSFUL` both times. If git says that you have changes of your own in that folder, stop and paste it to me
 
 ## Turn it on (4 min, on the Pixel)
 
@@ -36,5 +41,17 @@ cd /home/gofrado/Code/android-try && ./gradlew --no-daemon installDebug
 ## Known
 
 - If you have said on the iPhone that two cards are not the same, the Pixel says that a change is waiting. It leaves that answer untouched in Dropbox
+
+## The camera try (10 min): which reader of text
+
+"Gofrado camera try" shows the same picture read twice: ML Kit (Google's, on the phone) above, Tesseract below. Nothing is saved or sent.
+
+- [ ] "Made-up page 1", then "Made-up page 2": write down "letters wrong in a hundred" and the milliseconds, for both
+- [ ] "Choose a photo": a paperback page lying flat by day
+- [ ] The same page held as you read, curved, by lamp light
+- [ ] Footnotes or an index; and a page with italics and dates
+- [ ] A Japanese or Chinese page, with its chip chosen first (Tesseract has English only here)
+- [ ] The first page again through "Scan a page": does Google's straightening help
+- [ ] **Your verdict, one line:** which reader
 
 **Your notes:**

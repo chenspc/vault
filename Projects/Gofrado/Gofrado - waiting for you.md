@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 01:21 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 02:05 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -64,7 +64,7 @@ for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb
 ## To try
 
 - [ ] **Your Back Tap shortcut from Safari, finished** (2 min, no hurry, nothing waits for it): [[Gofrado - one Back Tap from Safari, the shortcut 24 December 2026]]
-- [ ] **The Pixel in step with your other devices** (14 min, no hurry): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
+- [ ] **The Pixel in step with your other devices, and the camera try** (25 min, no hurry; one sitting): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **The one-page Capture on your Pixel** (10 lines): [[Gofrado - the one-page Capture on the Pixel, what to try 23 December 2026]]
 - [ ] **The Command Centre, after `chen cc`:** is its page full? If it is ever empty: `sh install.sh --plain` in its folder, and tell me
 - [ ] **Older tries,** none of them holding anything up: [[Gofrado - Must try, still open, 23 December 2026]]
