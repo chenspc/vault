@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 03:22 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 03:34 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -23,16 +23,16 @@ chen lane-hold clear agy@linux
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 ```
-- [x] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19:
+- [x] **Then the last coordination tool, T-54** (2 min, on the MacBook). A dead turn's leftover clears itself from now on, and a hold can be seen. Merged at 19:19: Done 03:32
 ```
 chen pollers --wait
 ```
-- [x] **The Studio's third checking room, `reviewer`, has started nothing since 14:00** (1 min; nothing is stuck, the other two do its work). There, as `celebrimbor`, and paste me what it says; it holds nothing private:
+- [ ] **The Studio's third checking room, `reviewer`** (1 min; there, as `celebrimbor`). Two files left by the session that died yesterday stop it. This sets them aside, and deletes nothing:
 ```
-for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb | head -5; done
+cd ~/Code/reviewer/team && mkdir -p ~/reviewer-set-aside && mv checks/C-102-fix-1.diff pictures/C-102-fix-1-sheet.jpg ~/reviewer-set-aside/ && git merge --ff-only origin/main | tail -1 && git -C ../app stash push -m "left by C-102-fix-1" && git status -sb
 ```
 - [x] **Deploy the service 0.59.1** (done 03:16 on the 25th; the word bank's second copy is written, the first night that counts is the 26th's): [[Gofrado - service 0.59.1 your steps 24 December 2026]]
-- [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). It has one short mend and its last checks to go; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
+- [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). At 03:35 a fault was found: the original form of "thing" came out as "the". It is mended first; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
 - [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
 - [x] **The workers' "stop" of 13:32:** lifted at 15:00. The names were made up, from a test; nothing had left the machine
 - [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
@@ -45,16 +45,16 @@ for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb
 
 ## To answer: the first two are enough for now
 
-- [ ] **"Look it up" on the Pixel** (yes or no): may Gofrado on Android ask Wiktionary for a word's meaning, as the iPhone does since 0.72.0? It asks you first, once, and sends the word alone. **I suggest yes**
-- [ ] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested":
-    - [ ] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
-    - [ ] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
-    - [ ] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
-    - [ ] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
-    - [ ] In the iPhone's own Settings, Gofrado has a switch called "Open with my Mac next time", for a day when the app will not open. Without a Mac that name is untrue. May it say **"Don't open my things next time"**, with the line "Gofrado will show one page and a button to open them."? (suggested: yes)
-- [ ] **Two from your tries** (1 min), or just "as suggested":
-    - [ ] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
-    - [ ] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
+- [x] **"Look it up" on the Pixel** (yes or no): may Gofrado on Android ask Wiktionary for a word's meaning, as the iPhone does since 0.72.0? It asks you first, once, and sends the word alone. **I suggest yes** **Yes (590)**
+- [x] **For the one app, off the Mac** (3 min; from `team` `reports/Z-242.md`). Or just "as suggested": **Yes (590)**
+    - [x] When the app no longer asks where Gofrado saves things, may that row in Settings become one plain line that says where they are? (suggested: yes; the choice itself goes, since there is one place)
+    - [x] Should your Mac's streaks stay reachable under "Your Mac" until the phone's ticks reach it? (suggested: yes)
+    - [x] "Scan with Claude", page after page: on the phone too, with your own key? (suggested: yes, later; the Mac's stays until then)
+    - [x] May the Mac copy your books' PDFs into your own synced folder, so that chapters and finding a word in a PDF work on the phone? (suggested: yes; it is built, K-403, and off until you turn it on)
+    - [x] In the iPhone's own Settings, Gofrado has a switch called "Open with my Mac next time", for a day when the app will not open. Without a Mac that name is untrue. May it say **"Don't open my things next time"**, with the line "Gofrado will show one page and a button to open them."? (suggested: yes)
+- [x] **Two from your tries** (1 min), or just "as suggested": **Yes (590)**
+    - [x] "Write a meaning" beside "Explain" too, when a Claude key is saved? (suggested: yes, as a small second button)
+    - [x] Captured words in "On my Mac": the list "Captured on your Mac" first, the phone's own below it? (suggested: yes, since your new words go there)
 - [x] **The pictures of read later, notes and Captured:** "As drawn" (23:27, answer 556). Being built, on the iPhone and then Android
 - [x] **New kinds in your data** (1 min; I always ask before a format changes). Everything is added; nothing you have is changed or removed. "Yes" to both, or to one:
     - [x] **Tags:** a record for each tag, for each group of tags, and for which ways of keeping notes are on; and an optional list of tags on a thought (suggested: yes)
