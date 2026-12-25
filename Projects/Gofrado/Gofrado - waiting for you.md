@@ -19,7 +19,7 @@ df -h /System/Volumes/Data | tail -1
 ```
 chen lane-hold clear agy@linux
 ```
-- [ ] **When you are back tonight, first: free the Studio's disk** (1 min, there, as your admin user). **This one matters tonight:** it had 90 GB at 23:20 and loses about 9 an hour:
+- [x] **When you are back tonight, first: free the Studio's disk** (done, 01:20) (1 min, there, as your admin user). **This one matters tonight:** it had 90 GB at 23:20 and loses about 9 an hour:
 ```
 sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
 ```
