@@ -10,7 +10,8 @@
 ## Now, on 25 December
 
 - [ ] **Claude's free limit reset, from your phone** (1 min): Settings, Usage, "Reset for free". Now is the time: it is lost at 07:59 on the 25th
-- [ ] **The Pixel in step with your other devices, and the camera try** (both apps' installs run on the 25th, 03:50; what is left is on the Pixel itself, about 15 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
+- [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and the camera try by daylight (10 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
+- [ ] **May Gofrado look for changes every 30 seconds while it is open** (Dropbox, both phones), and send what is new when you leave it? It changes your answer 307. Nothing in the background (suggested: yes)
 - [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). At 03:35 a fault was found: the original form of "thing" came out as "the". It is mended first; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
 - [ ] What you have not yet tried of 0.71.0 goes into the same list
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]

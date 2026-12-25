@@ -53,6 +53,8 @@ ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 - [x] Your books and thoughts from the iPhone are in the Pixel's Library and Notes, without closing the app
 - [ ] A thought on the Pixel; a few seconds later open Gofrado on the iPhone: it is there
 > The Pixel-to-iPhone sync is not automatic.
+
+    - **The lead, 25 December:** as built, not as you would expect. Gofrado syncs when it comes to the front and two seconds after a change made on that same device. A phone that is already open does not look. Until that is changed: leave Gofrado on the iPhone and open it again. A change is designed, and agy is reading it (`team` `plans/2026-12-25/while-gofrado-is-open-claude.md`)
 - [x] A thought on the iPhone; open Gofrado on the Pixel: it is there
 > An iPhone thought will trigger a Dropbox in step, which will bring previously Pixel messages that weren't synced. 
 - [ ] Library, remove a book you do not need: it goes to "Recently Deleted" for 30 days. Bring it back: it stands on the iPhone too
