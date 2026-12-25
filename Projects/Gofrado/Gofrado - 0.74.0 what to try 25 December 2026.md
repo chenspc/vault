@@ -1,6 +1,8 @@
 # 0.74.0: what to try
 #gofrado/start
 
+==Please do not install this one: 0.75.0 takes its place about midday, with the same list. This note will be changed then.==
+
 **By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 07:00 UTC. **One install and one list for 0.71.0, 0.72.0, 0.73.0 and 0.74.0.** The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most.
 
 ## Install (7 min)
