@@ -64,6 +64,14 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 - [ ] Your own Mac: nothing changes until you choose "Open my space on this Mac" (suggested: yes)
 - [ ] Dropbox first, then iCloud, then Google Drive (suggested: yes)
 
+## 10. From four imaginary readers who lived a week with Android (no picture)
+
+- [ ] **A thought with a book chosen as its source** cannot be saved from Android's Capture today. "Done" saves it as that book's note (suggested: yes; no new button)
+- [ ] **"Write a meaning"** opens filled when the word stands at the start of its own line, as in "Mitosis: division of a cell" (suggested: yes)
+- [ ] **With no AI key,** "Write a meaning" also offers the phone's own dictionary or translator, by the system's sheet. Gofrado sends nothing itself, but the app you choose there gets the word (suggested: yes, the word alone)
+
+They also found that a paper page cannot be scanned from Android's Capture: the button is there in the code and hidden. It is being joined up now, and is merged after your camera try on the Pixel.
+
 ## Where the papers are
 
-`team`, `plans/2026-12-25/`: twenty-two papers from the night and the morning, one for each part above and for speed at any size, Obsidian, the manual, the App Store's words, five testers, other languages and the website. The website's and the languages' questions come to you separately, once I have drawn them.
+`team`, `plans/2026-12-25/`: twenty-five papers from the night and the morning, one for each part above and for speed at any size, Obsidian, the manual, the App Store's words, five testers, other languages and the website. The website's and the languages' questions come to you separately, once I have drawn them.
