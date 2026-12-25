@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 18:55 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 18:59 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16.
 
@@ -11,7 +11,17 @@
 
 **Android goes on again since 18:39.** agy's lane is free, and its poller on the Linux machine was brought up to date at 18:54 (seen from its own report at 18:55).
 
-- [ ] **One yes, in the chat:** may the memory limits on the Linux machine be raised (8 GB a job in place of 3.5)? Until then only two of Claude's builds run there at a time
+- [ ] **The new memory limits on the Linux machine, Claude's half** (2 min, on the MacBook, no `sudo`; now). `chen pollers`, and `y`; agy's two lanes may say "not moved", which is right this time:
+```
+chen pollers
+```
+```
+ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cd ~/channel/bin && sh tools/channel-systemd/install.sh workers claude 3'
+```
+- [ ] **agy's half, only when I say its lane is empty** (2 min). First `chen pollers` again: it must say `Linux (agy): at team main` and "poller clone moved". Then at once:
+```
+ssh titania@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cd ~/channel/bin && sh tools/channel-systemd/install.sh workers agy 3'
+```
 - [ ] **1. The camera try on the Pixel, in daylight, so tomorrow now** (10 min; scanning a page on Android waits for it alone). The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **2. Remove a book on the Pixel and bring it back** (2 min), in the same note
 - [ ] **3. Install 0.75.0 on your iPhone** (7 min; "Export everything" first): [[Gofrado - 0.75.0 what to try 25 December 2026]]
