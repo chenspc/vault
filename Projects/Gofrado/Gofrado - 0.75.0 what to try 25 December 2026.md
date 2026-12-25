@@ -21,16 +21,19 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 - [x] Capture "wedding": both "wedding" and "wed" are offered; tap one
 > In all three cases above, the "Make card" button didn't work. I had to use "Make cards for all words with a meaning" to trigger the card making. I'm not sure if this is only a "On this iPhone" issue.
 - [ ] Review: where two cards you already had may be one, it asks. Say yes to a pair: "cards on this iPhone" drops by one. Tap Undo: both are back, each with its answers
+> I didn't get to see this interface. 
 
 ## 2. A meaning with no key (2 min, "On this iPhone")
 
 - [ ] Captured words, "Look it up" on a word. It asks once; "Allow". The meaning comes with its credit. Only the word is sent, never the sentence
+> I don't see where "Look it up" is. The word would have "* Explain" or "Write a meaning"
 - [ ] Make a card of it: Review shows the credit under the meaning
 
 ## 3. Books and articles (5 min, "On this iPhone")
 
-- [ ] A book you are reading, "Mark the pages on a grid": tap the last page you read, Save
-- [ ] An article, "Notes": write one, Save
+- [x] A book you are reading, "Mark the pages on a grid": tap the last page you read, Save
+- [x] An article, "Notes": write one, Save
+> The "where" should be a slide bar with options to 
 - [ ] A new article, "Read later" in place of Done. Its list on Home comes in a later version
 
 ## 4. Capture in one page (5 min; Settings, Try out)
