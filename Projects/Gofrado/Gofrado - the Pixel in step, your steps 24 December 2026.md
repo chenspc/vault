@@ -7,25 +7,23 @@
 
 - [x] Settings, "Export everything", and save the file. It is your way back
 
-## Install (6 min, on the MacBook, the Pixel plugged in)
+## Install (6 min, on the Linux machine as `titania`, the Pixel plugged in there)
 
-- [x] First Gofrado itself. What the phone holds stays:
+Not on the MacBook: it has no Java and no Android tools, and a build from another machine is signed with another key, which the Pixel would refuse. (The lead had put the MacBook here by mistake at 02:05.)
+
+- [ ] First Gofrado itself. What the phone holds stays:
 ```
-cd /Users/chen/Code/android && git fetch origin && git switch --detach 574e47e7 && git log --oneline -1
+cd /home/gofrado/Code/android-try && git fetch origin && git checkout --detach 574e47e7 && git log --oneline -1
 ```
-- [x] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
-- [ ] Say where Java is (Android Studio brings one; needed once in each window):
+- [ ] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
 ```
-export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+cd /home/gofrado/Code/android-try && ./gradlew --no-daemon installDebug
 ```
-```
-./gradlew --no-daemon installDebug
-```
+- [ ] `BUILD SUCCESSFUL`
 - [ ] Then the camera try, an app of its own beside it; it touches nothing of Gofrado's:
 ```
-git switch --detach origin/piece/A-475 && ./gradlew --no-daemon :cameratry:installDebug && git switch main
+cd /home/gofrado/Code/android-try && git checkout --detach origin/piece/A-475 && ./gradlew --no-daemon :cameratry:installDebug
 ```
-- [ ] `BUILD SUCCESSFUL` both times. If git says that you have changes of your own in that folder, stop and paste it to me
 
 ## Turn it on (4 min, on the Pixel)
 
