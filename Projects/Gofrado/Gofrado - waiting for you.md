@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 15:31 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 15:52 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The service is 0.59.1 since 03:16.
 
@@ -15,14 +15,14 @@
 ```
 chen lane-hold clear agy@linux
 ```
-- [ ] **Why turns die on the Linux machine** (1 min, on the MacBook; it only looks, and asks for your password there). I think they run out of memory. Send me the lines:
+- [ ] **Why turns die on the Linux machine** (1 min, on the MacBook; it only looks, and asks for your password there). A long turn of Claude's died there too, at 14:59. I think they run out of memory. Send me the lines:
 ```
 ssh -t chen@uranus 'free -h; sudo journalctl -k --since "today" --no-pager | grep -iE "oom|killed process" | cut -c1-200 | tail -15'
 ```
-- [ ] **1. The camera try on the Pixel, while it is light** (10 min; scanning a page on Android waits for it alone). The sun sets a little before 16:00. The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
+- [ ] **1. The camera try on the Pixel, in daylight, so tomorrow now** (10 min; scanning a page on Android waits for it alone). The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **2. Remove a book on the Pixel and bring it back** (2 min), in the same note
 - [ ] **3. Install 0.75.0 on your iPhone** (7 min; "Export everything" first): [[Gofrado - 0.75.0 what to try 25 December 2026]]
-- [ ] **4. Its list, section 1 at least: one word, one card** (6 min; the whole list is 25, in six parts)
+- [ ] **4. Its list, section 1 at least: one word, one card** (6 min; the whole list is 25, in six parts). **One care, in this version and those before it:** if a book's Chapters page, reached from Your Mac, shows an error at the top, leave it and open it again before you add anything. What you add there can replace the list your Mac holds. It is being mended
 - [ ] **5. On the MacBook** (2 min). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days:
 ```
 chen update
