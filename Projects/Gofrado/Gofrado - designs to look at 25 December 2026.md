@@ -70,7 +70,7 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 - [ ] **"Write a meaning"** opens filled when the word stands at the start of its own line, as in "Mitosis: division of a cell" (suggested: yes)
 - [ ] **With no AI key,** "Write a meaning" also offers the phone's own dictionary or translator, by the system's sheet. Gofrado sends nothing itself, but the app you choose there gets the word (suggested: yes, the word alone)
 
-They also found that a paper page cannot be scanned from Android's Capture: the button is there in the code and hidden. It is being joined up now, and is merged after your camera try on the Pixel.
+They also found the largest gap: a paper page cannot be scanned from Android's Capture at all. The button and all that follows it are built now; what is missing is which camera and reader of text to use, and that is what your camera try on the Pixel decides.
 
 ## Where the papers are
 

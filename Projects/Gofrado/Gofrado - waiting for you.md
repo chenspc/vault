@@ -3,13 +3,20 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 11:02 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 11:44 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 27 December (596). The channel may take 1000 turns in all, 500 a family (it was 500 and 250; raised by your answer 513). 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
 ## Now, on 25 December
 
-- [ ] **First: agy on the Linux machine has taken no work since 06:43** (3 min, on the MacBook). Two of its turns went silent, and eight Android checks wait for it, the word bank's first. I cannot see why from here. The first command only looks:
+- [ ] **First of all: free the Studio's disk** (1 min, there, as your admin user). It had 74 GB at 11:34 and would be full about 16:30:
+```
+sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
+```
+```
+df -h /System/Volumes/Data | tail -1
+```
+- [ ] **Then: agy on the Linux machine has taken no work since 06:43** (3 min, on the MacBook). Two of its turns went silent, and all of Android's checks wait for it, the word bank's first. I cannot see why from here. The first command only looks:
 ```
 chen lane-hold status agy@linux
 ```
@@ -21,14 +28,7 @@ chen lane-hold clear agy@linux
 ```
 chen pollers status
 ```
-- [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and the camera try by daylight (10 min): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
-- [ ] **Free the Studio's disk, some time before 20:00** (1 min, there, as your admin user). It had 95 GB at 10:40 and loses about 9 an hour:
-```
-sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4
-```
-```
-df -h /System/Volumes/Data | tail -1
-```
+- [ ] **The Pixel:** in step since 04:44. Left: remove a book and bring it back (2 min), and **the camera try by daylight** (10 min; scanning a page on Android waits for it alone): [[Gofrado - the Pixel in step, your steps 24 December 2026]]
 - [ ] **0.75.0 is ready: one install and one list,** for 0.71.0 to 0.75.0 together (7 min for the install, 25 for the list, in six parts; the first matters most): [[Gofrado - 0.75.0 what to try 25 December 2026]]
 - [ ] **TestFlight, your steps** (30 min, once; any day after the install): [[Gofrado - TestFlight, your steps 25 December 2026]]
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
