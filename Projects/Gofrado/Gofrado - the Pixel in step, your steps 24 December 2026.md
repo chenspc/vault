@@ -20,6 +20,10 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 574e47e7 && g
 cd ~/Code/android-try && ./gradlew --no-daemon installDebug
 ```
 - [ ] `BUILD SUCCESSFUL`
+- [ ] The old camera try goes first, since the Pixel takes no lower version number over it (20 December's is 3000, today's is 1). The name ends in `.cameratry`: that is the try alone, never Gofrado:
+```
+/opt/android-sdk/platform-tools/adb uninstall com.gofradoapp.gofrado.cameratry
+```
 - [ ] Then the camera try, an app of its own beside it; it touches nothing of Gofrado's:
 ```
 cd ~/Code/android-try && git checkout --detach origin/piece/A-475 && ./gradlew --no-daemon :cameratry:installDebug
