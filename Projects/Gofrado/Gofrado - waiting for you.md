@@ -44,7 +44,7 @@ chen cc
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, the one that needs no Mac to begin:** agy's review found five faults, one of them that a scanned page is lost. They are mended first; then a check and agy's look
+- **0.76.0, the one that needs no Mac to begin:** agy's review found five faults, and two helpers twelve more, all in how the one app is joined up. They are mended first; then a check and agy's look. Not today, I think
 - **Android, one install and one list for all of it:** built and joined; agy checks the word bank first. Please leave `installDebug` until then
 
 ## To try
