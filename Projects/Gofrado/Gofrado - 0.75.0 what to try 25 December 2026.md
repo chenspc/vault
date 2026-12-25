@@ -5,13 +5,13 @@
 
 ## Install (7 min)
 
-- [ ] **First, on your iPhone, in the Gofrado you have:** Settings, "Export everything", and save it to Files. In this version the phone begins its own word bank, which is a new kind of record
-- [ ] On the MacBook:
+- [x] **First, on your iPhone, in the Gofrado you have:** Settings, "Export everything", and save it to Files. In this version the phone begins its own word bank, which is a new kind of record
+- [x] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says `01155a5 Merge pull request #11 from gofrado/piece/J-46-fix-2`
-- [ ] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.75.0 (7500)"
+- [x] It says `01155a5 Merge pull request #11 from gofrado/piece/J-46-fix-2`
+- [x] In Xcode, Run on your iPhone. Settings, at its foot: "Gofrado 0.75.0 (7500)"
 - [ ] Press Stop in Xcode, and open Gofrado from the Home screen
 
 ## 1. One word, one card (6 min, "On this iPhone")
