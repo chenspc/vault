@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 20:36 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 25 December 2026, 20:56 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has the newest app, **0.75.0**, and needs nothing now. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -34,10 +34,10 @@ chen cc
 
 ## What comes to you next (nothing to do yet)
 
-- **One interface, the pages you know from "On my Mac"** (your word of 20:35): the second set of pages, made for "On this iPhone", is taken out one by one. Your next install comes when Review, Home, Captured words and "Add a book" are the pages you know. **Until then use 0.75.0 in "On my Mac" as always,** and nothing needs trying in "On this iPhone"
-- **0.76.0** is finished inside the workshop and not given to you on its own
-- **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): being built, for a version after 0.76.0
-- **In that same install:** rare words marked with no Mac, and "Kept for later"
+- **0.76.0, your next install:** with your Mac set up, all five tabs are the pages you know, and the choice between "On my Mac" and "On this iPhone" is gone. Perhaps tomorrow morning. Until then use 0.75.0 in "On my Mac" as always
+- **After it, in this order:** your changes safe while devices sync (the first care above); then your pages on the phone's own data, so that they work with no Mac
+- **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): in the first of these versions it is ready for
+- **Everything nice to have is held** until 0.76.0 is out (your word of 20:54)
 - **Android, one install for all of it:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
 - **The camera try on your Pixel is no longer asked of you.** A robot measures the two readers of print on photographed pages. I bring you the figures, and one question if something is left for you to choose
 - **After those:** the cares above taken away, on both phones
