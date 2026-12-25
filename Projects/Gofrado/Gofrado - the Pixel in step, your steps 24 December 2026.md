@@ -14,6 +14,10 @@
 cd /Users/chen/Code/android && git fetch origin && git switch --detach 574e47e7 && git log --oneline -1
 ```
 - [x] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
+- [ ] Say where Java is (Android Studio brings one; needed once in each window):
+```
+export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+```
 ```
 ./gradlew --no-daemon installDebug
 ```
