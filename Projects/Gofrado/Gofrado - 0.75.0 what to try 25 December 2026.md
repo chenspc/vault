@@ -1,7 +1,7 @@
 # 0.75.0: what to try
 #gofrado/start
 
-> **Claude lead, 25 December, 20:26:** **this list is closed: thank you.** Sections 4 to 6 go to the robot in the workshop (your word of 20:24). From 0.76.0 on, you get a line only when no machine can find the fault.
+> **Claude lead, 25 December, 20:26:** **this list is closed: thank you.** Sections 4 to 6 go to the robot in the workshop (your word of 20:24). From the next install on, you get a line only when no machine can find the fault.
 
 **By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 25 December 2026, 10:09 UTC. **One install and one list for 0.71.0 to 0.75.0.** 0.75.0 looks as 0.74.0 does; it is made ready for TestFlight, and Undo of a join now gives back every card that stood before it. The earlier lists are put away; what mattered in them is here. Claude's room and agy have both passed this very commit. Tick what works; write a line under what does not. Stop where you like: section 1 matters most. **Sections 1 to 3 are done (25 December). Sections 4 to 6 can wait for 0.76.0**, whose list takes over what still matters in them.
 

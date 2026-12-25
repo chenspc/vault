@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 20:30 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 25 December 2026, 20:36 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has the newest app, **0.75.0**; 0.76.0 is in its last mends. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
+**Where things are:** your iPhone has the newest app, **0.75.0**, and needs nothing now. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
@@ -30,13 +30,14 @@ chen update
 ```
 chen cc
 ```
-- [ ] **5. TestFlight** (30 min, once, after 0.76.0). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **5. TestFlight** (30 min, once, when the next install is ready). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, one Gofrado that needs no Mac to begin:** its last mends are being built, with yours of tonight ("Make a card" now shows that it worked). Then its check and agy's review. Tomorrow morning, if they find nothing. A robot walks it first. One install, and a line for you only if it needs your eyes
+- **One interface, the pages you know from "On my Mac"** (your word of 20:35): the second set of pages, made for "On this iPhone", is taken out one by one. Your next install comes when Review, Home, Captured words and "Add a book" are the pages you know. **Until then use 0.75.0 in "On my Mac" as always,** and nothing needs trying in "On this iPhone"
+- **0.76.0** is finished inside the workshop and not given to you on its own
 - **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): being built, for a version after 0.76.0
-- **0.77.0,** a day or so after: rare words marked with no Mac, and "Kept for later"
+- **In that same install:** rare words marked with no Mac, and "Kept for later"
 - **Android, one install for all of it:** three of the mends are built, and the whole suite runs now. Then everything on one tree, and agy's check. Please leave `installDebug` until I write here
 - **The camera try on your Pixel is no longer asked of you.** A robot measures the two readers of print on photographed pages. I bring you the figures, and one question if something is left for you to choose
 - **After those:** the cares above taken away, on both phones
