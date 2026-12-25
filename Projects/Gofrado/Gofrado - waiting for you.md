@@ -28,7 +28,7 @@ chen cc
 
 - **The iPhone's app:** 0.73.0 and 0.74.0, one word one card. 0.74.0 is the one to install
 - **The service:** 0.59.1, which you deployed at 03:16
-- **Android,** on `main` and waiting for your next `installDebug` (six pieces, each passed by both families): a book's pages marked on a grid; a book's notes written out; what Claude costs you, counted; TalkBack and large letters on every screen; words and cards by TalkBack, one tap a word; the strip under Capture in two rows, and Review's decks
+- **Android,** on `main` and waiting for your next `installDebug` (six pieces, each passed by both families): a book's pages marked on a grid; a book's notes written out; what Claude costs, counted within (nothing on a screen yet); TalkBack and large letters on every screen; words and cards by TalkBack, one tap a word; the strip under Capture in two rows, and Review's decks
 - **The workshop:** the Command Centre no longer tells you to merge, and `chen` refuses a piece I hold (yours after `chen update`)
 - **Not in yet:** Android's word bank. agy found three faults this morning; they are being mended
 - **Seventeen design papers,** eighteen drawings of them, and agy's sign-off of the plan for a space that stays quick at any size
