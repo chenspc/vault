@@ -5,15 +5,15 @@
 
 ## Before (1 min, on the Pixel)
 
-- [ ] Settings, "Export everything", and save the file. It is your way back
+- [x] Settings, "Export everything", and save the file. It is your way back
 
 ## Install (6 min, on the MacBook, the Pixel plugged in)
 
-- [ ] First Gofrado itself. What the phone holds stays:
+- [x] First Gofrado itself. What the phone holds stays:
 ```
 cd /Users/chen/Code/android && git fetch origin && git switch --detach 574e47e7 && git log --oneline -1
 ```
-- [ ] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
+- [x] It says `574e47e` (all of tonight's but the large text; the newest whose whole suite has been run)
 ```
 ./gradlew --no-daemon installDebug
 ```
