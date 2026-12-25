@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 03:54 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 04:06 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.1 (03:16 on the 25th). Nothing below holds the workers up.**
 
@@ -14,7 +14,8 @@
 - [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). At 03:35 a fault was found: the original form of "thing" came out as "the". It is mended first; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
 - [ ] What you have not yet tried of 0.71.0 goes into the same list
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
-- [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
+- [ ] **The Command Centre's "Ready for you": run none of its `chen ff` or `chen merge` lines.** It showed two for 0.74.0 that are held (04:03). The merges are mine; what is yours stands in this note. The lines go with T-55
+- [ ] **Then, on the MacBook: `chen cc`** (1 min), once I write here that T-55 is in: it brings that and the new forecast (24 hours, 3 days) in one go
 - [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
 - [ ] **What agy thinks of the direction, in its own words** (2 min): [[Gofrado - agy on the direction 24 December 2026]]. I have taken most of it
 
