@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first. What was here before, with all that is ticked: [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
 
-==Last brought up to date: 25 December 2026, 01:12 UTC, by the Claude lead==
+==Last brought up to date: 25 December 2026, 01:21 UTC, by the Claude lead==
 
 **The run:** run 34 is open until 23:00 on 25 December. 0.69.0 is on your iPhone, and your notes on it are in the workshop. **0.71.0 is on your iPhone and the service is 0.59.0 (11:05). Nothing below holds the workers up.**
 
@@ -32,11 +32,11 @@ chen pollers --wait
 for r in team app service; do echo "== $r"; git -C ~/Code/reviewer/$r status -sb | head -5; done
 ```
 - [ ] **Deploy the service 0.59.1** (4 min, best before 03:00): [[Gofrado - service 0.59.1 your steps 24 December 2026]]
-- [ ] **Install 0.73.0 and try it** (5 min, then 14; it holds 0.71.0 and 0.72.0 whole): [[Gofrado - 0.73.0 what to try 25 December 2026]]
+- [ ] **Not yet: 0.74.0, in place of 0.73.0** (your word, 01:20). It has one short mend and its last checks to go; then one install and one list of tries stand here, for 0.71.0 to 0.74.0 together. Please do not install 0.73.0
 - [x] **Claude signed in again on the Studio** (14:54): it holds, and the rooms are at work
 - [x] **The workers' "stop" of 13:32:** lifted at 15:00. The names were made up, from a test; nothing had left the machine
 - [x] **agy on the Linux machine:** cleared at 13:28; one leftover file again
-- [ ] **Try 0.71.0,** installed at 11:05 (11 min): [[Gofrado - 0.71.0 what to try 24 December 2026]]
+- [ ] What you have not yet tried of 0.71.0 goes into the same list
 - [ ] **Try the service 0.59.0,** deployed at 11:05 (4 min): [[Gofrado - service 0.59.0 your steps 24 December 2026]]
 - [ ] **On the MacBook: `chen cc`** (1 min). It installs the Command Centre's new forecast, with 24 hours and 3 days ahead. The two files are in its folder since 04:19; the old ones stand beside them (`build.py.pre-T48`, `index.html.pre-T49`)
 - [ ] **The lighter way of working, from your yes at 11:59** (2 min): [[Gofrado - the lighter way 24 December 2026]]
