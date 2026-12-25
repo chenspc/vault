@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 19:26 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 25 December 2026, 19:30 UTC, by the Claude lead==
 
 **Where things are:** the newest app to install is **0.75.0**; 0.76.0 is in its last checks. The service is 0.59.1 and needs nothing. Android: nothing new to install yet. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -26,8 +26,7 @@
 ## Tomorrow, in daylight
 
 - [ ] **4. The camera try on the Pixel** (10 min; scanning a page on Android waits for it alone). The last part of [[Gofrado - the Pixel in step, your steps 24 December 2026]]
-- [ ] **5. Remove a book on the Pixel and bring it back** (2 min), in the same note
-- [ ] **6. On the MacBook** (2 min). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days. Is its page full afterwards? If it is ever empty: `sh install.sh --plain` in its folder, and tell me:
+- [ ] **5. On the MacBook** (2 min). The Command Centre stops telling you to merge, `chen` refuses a piece I hold, and the forecast shows 24 hours and 3 days. Is its page full afterwards? If it is ever empty: `sh install.sh --plain` in its folder, and tell me:
 ```
 chen update
 ```
