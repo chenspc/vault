@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 14:52 UTC, by the Claude lead==
+==Last brought up to date: 26 December 2026, 23:22 UTC, by the Claude lead==
 
 **Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 is ready, with its icon (step 4),** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 goes on until the end of 3 January.
 
@@ -45,11 +45,18 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 9352e182 && /
 
 - [ ] **16. A new lead chat, by your hand (1 min).** The chat that should have opened by itself at 15:06 had not begun by 15:39. Open a new chat in the project and paste the five lines from [[Gofrado - the lead chat made light 26 December 2026]]. If the other one has begun by then, the second sees its name in the hand-over file and changes nothing
 
+- [ ] **17. The test robot on the Studio (10 min, by day, no hurry).** Merged at 23:15 on your yes. Three steps: [[Gofrado - the test robot, your steps 27 December 2026]]
+
+- [ ] **18. The four pictures, a yes to each or one to all (2 min).** They are in the chat: `N-329.jpg`, `N-330.jpg`, `A-573-sheet.jpg` (its reminder asks Android for two permissions: to show a notice, and to set it again after a restart), `A-574-sheet.jpg`. Nothing of them goes in before your word
+
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
 - [x] **5. Free the Studio's disk:** done, 04:29
 
 ## What comes to you next (nothing to do yet)
+
+- **0.78.0, on Sunday,** once both checks have passed: `chen testflight`. I tell you in the chat
+- **The Mac's service 0.60.0 is on GitHub, not yet for you.** It gives the phone more of what the Mac holds, and the app that can read it comes some days later. **Please do not install the service until I send the steps**
 
 - **0.77.0 is ready (14:52).** It is your next install; please leave 0.76.0 out
 - **What 0.77.0 brings you:** a change of yours is no longer replaced by an older copy while your devices sync (the first care above); **what you change on another device comes in by itself while Gofrado is open,** within about half a minute (I had told you that this comes later; it is in already); "Kept for later" on Home; your highlighters, your notes, the reading reminder and Captured's four kinds on your own pages
