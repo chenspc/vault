@@ -10,7 +10,7 @@
 | Word | What it means here |
 |---|---|
 | **On your Pixel** | In `3d14fef3`, which you installed, and there on a screen or at work behind one |
-| **On main, to install** | In a newer `main` than the one on your Pixel (nothing stands here today) |
+| **On main, to install** | In a newer `main` than the one on your Pixel (what 0.4.0 brought on 26 December) |
 | **Built, being checked** | Built, but not in `3d14fef3`: its check, a mend or its joining is still to come |
 | **Being built** | Partly built; the rest is under way |
 | **Queued** | Its brief is written and waits its turn (nothing stands here today) |
@@ -39,7 +39,7 @@
 | While you type, the title goes and the box has the room | On your Pixel | A-536 |
 | Your own highlighters: colour, strength and shape | On your Pixel | A-441 and its fix 1, A-463 |
 | A passage kept alone, with no word chosen | Not on Android yet | A-457 |
-| Half-typed forms kept: a source typed by hand, the page grid, "Day finished", the share sheet's note | Being built: the first three are built, the share sheet's note is not begun | A-561 and its fix 1 |
+| Half-typed forms kept: a source typed by hand, the page grid, "Day finished", the share sheet's note | On main, to install | A-561, its fixes |
 | Scan a page with the camera | Held: which reader of print is not decided. Tesseract did poorly on curved pages; Google's ML Kit is suggested and waits for one privacy question to you | A-526, A-475, A-557 |
 | A photo or screenshot shared to Gofrado | Not on Android yet: it waits for the same choice of reader | A-443-fix-1 |
 
@@ -53,8 +53,8 @@
 | Cards due today, your streaks in rows, and a word of the day from your own words | On your Pixel | A-26, A-409, A-433 |
 | "Kept for later": articles to read, added by hand or shared, two shown on Home | On your Pixel | A-459 and its fix 1, A-461 |
 | "Mark read" is done whole or not at all | On your Pixel | A-558 and its fixes 1 to 2 |
-| A "Mark read" that was refused never replaces a newer change from another device | Being built: the check found one fault to mend | A-560-fix-1 |
-| A slow loading no longer replaces what you chose or typed: the day's plan, Notes, Settings, a book's page | Built, being checked: passed its check, not yet on main | A-559 |
+| A "Mark read" that was refused never replaces a newer change from another device | On main, to install | A-560, its fixes |
+| A slow loading no longer replaces what you chose or typed: the day's plan, Notes, Settings, a book's page | On main, to install | A-559 |
 | Free time found in your calendar, and "End the day" | Not on Android yet | |
 
 ## Library and reading
@@ -124,7 +124,7 @@
 | Before the first time, it counts what would come, change, go and be sent | On your Pixel | A-396, A-477 |
 | While Gofrado is open it looks every 30 seconds, or when you pull down; what you are typing does not move | On your Pixel | A-490 and its fixes 1 to 3 |
 | The later change wins, and an older copy does not replace it | On your Pixel | A-549, A-554, A-558 and its fixes 1 to 2 |
-| The same rules of time as on the iPhone, also for a device with a wrong clock | Built, being checked: passed its check, and its follow-up needs one mend | A-560 and its fix 1 |
+| The same rules of time as on the iPhone, also for a device with a wrong clock | On main, to install | A-560, its fixes |
 | What a newer Gofrado wrote and this one does not know is kept and sent on | On your Pixel | A-402, A-451 and its fixes 1 to 2 |
 | "Export everything" to a file | On your Pixel | A-462-fix-1, A-551 |
 | "Read in an export": counted first, then read in | On your Pixel | A-43, A-49, A-551 |
