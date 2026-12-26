@@ -170,10 +170,10 @@
 
 | Feature | Where it stands | Piece or note |
 |---|---|---|
-| Gofrado for Android: five tabs, one Settings, the look of the iPhone | On Android's `main`; the full list is in its own note | [[Gofrado for Android - the features and where each stands 9 December 2026]] |
-| Capture as one page, "Captured" in four kinds, and rare words underlined | On Android's `main` | |
-| In step with your other devices through Dropbox | On Android's `main` | |
-| Claude, ChatGPT or Gemini with your own key | On Android's `main` | |
+| Gofrado for Android: five tabs, one Settings, the look of the iPhone | On your Pixel; the full list is in its own note | [[Gofrado for Android - the features and where each stands 9 December 2026]] |
+| Capture as one page, "Captured" in four kinds, and rare words underlined | On your Pixel | |
+| In step with your other devices through Dropbox | On your Pixel | |
+| Claude, ChatGPT or Gemini with your own key | On your Pixel | |
 | Google Drive on Android | Held: it needs a step of yours at Google | |
 | The camera: a machine measures the two readers of print | One of the two is measured, the other not yet | |
 | Every change timed as on the iPhone, and nothing half typed lost | Being built | |
