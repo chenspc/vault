@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 06:16 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 07:03 UTC, by the Claude lead==
 
 **Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
@@ -27,6 +27,8 @@
 
 - [ ] **10. Android 0.4.0 on your Pixel, when it suits you (5 min; the Pixel on its cable, on the Linux machine as before).** New since what you have: nothing half typed is lost when the app is closed, a book's pages already saved are not offered again, and a change from one phone never wins only because it was sent later. Both families passed it. It installs over what is there and keeps everything: `cd ~/Code/android-try && git fetch origin && git checkout --detach 590826d0 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug`
 
+- [ ] **11. Seven small questions, with drawings (5 min):** https://claude.ai/artifact/GrmYRfEGXXdeDAQCDa1rpK . Each shows a page today and as proposed, with my suggestion. "Yes to all" is a full answer; or "all but 1". They are for the pieces after 0.77.0 that make your pages work without the Mac, so nothing waits before this evening
+
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
 - [x] **5. Free the Studio's disk:** done, 04:29
@@ -34,7 +36,7 @@
 ## What comes to you next (nothing to do yet)
 
 - **0.77.0 is your next install. Please leave 0.76.0 out.** With your Mac set up, 0.76.0 has no way to your highlighters, to your notes on books and articles, or to the reading reminder: you reached them by "On this iPhone", and that choice is gone there. They stay on the phone all the same. I found this at 03:55 and hold 0.77.0 until your own pages lead to them
-- **0.77.0 needs one more piece (05:55):** your highlighters and notes are built. Still to come before you get it: "Remind me to read", the settings of Claude on this iPhone (your key among them), and Captured's four kinds. About 09:00 at the earliest, late morning if a check finds something
+- **0.77.0 needs one more piece (05:55):** your highlighters and notes are built. Still to come before you get it: "Remind me to read", the settings of Claude on this iPhone (your key among them), and Captured's four kinds. The check of the first half then found that your highlighters cannot be reached on the opened Duo while your Mac is away, and that some notes are hidden at that time too; both are being mended. So late morning now, about 10:00 to 11:00
 - **What 0.77.0 brings you:** a change of yours is no longer replaced by an older copy while your devices sync (the first care above); "Kept for later" on Home; your highlighters, your notes, the reading reminder and Captured's four kinds on your own pages
 - **A correction:** I told you several times that Captured's four kinds were in 0.77.0. They were there only with no Mac set up. They are being brought to your page now
 - **After that:** the "Keep in step" sheet (its pictures come to you first), "Undo" after "Later", an article's "Where" as a slide bar, "Remove" on a thought. Then your pages on the phone's own data, so that they need no Mac
