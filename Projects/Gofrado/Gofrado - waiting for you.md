@@ -19,7 +19,7 @@
 
 - [ ] **6. On your MacBook, two lines (3 min):**
     - The new Command Centre: `chen update && chen cc`
-    - 90 minutes for Linux builds, safe while they run: `chen pollers && ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done")
+    - 90 minutes for Linux builds, safe while they run: `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
 - [ ] **7. On the Studio, as admin (1 min).** The small program that frees the disk by itself, looking every three hours. It has passed its check: `cd ~/Code/team && git fetch -q origin && git checkout -q main && git merge -q --ff-only origin/main && sudo sh tools/studio-disk/install.sh install`. **If that Studio has no Time Machine disk attached, tell me first:** the copies it clears would then be the only ones
 
