@@ -16,6 +16,8 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 - [ ] On an Xcode build with iCloud on: write a made-up thought, wait until it is in step, remove it, wait again. This makes the last of the five fields
 - [ ] In a browser: Apple's CloudKit Console, your container, Development, Schema, Record Types, `SpaceEntry`. It has five fields: `body` (Bytes, encrypted), `changed`, `first` and `removed` (Date/Time), `shape` (Int64)
 - [ ] If one is missing, stop and tell me which
+    - **Claude lead, 26 December, 02:33: `removed` is missing for you.** It is made only when a removal is sent to iCloud, so a missing one is no fault. Add it by hand: Development, Schema, Record Types, `SpaceEntry`, the add button beside the fields; name `removed` (small letters), type **Date/Time**, not an encrypted one; Save. No index is needed
+    - With Dropbox in "Keep in step", the whole of step 2 can be left out, "Deploy" too
 - [ ] "Deploy Schema Changes" to Production. This cannot be undone: from then on fields can be added there, never taken away
 
 ## 3. App Store Connect (5 min)
