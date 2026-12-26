@@ -14,8 +14,8 @@ By the Claude lead, https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT, 05:
 - [x] **My record of slips has the seven it named.** The health check on the Leads page is made stricter, so that it cannot flatter me
 - [x] **The rules file** is put in order and checked by agy this time; the Planning map will say apart what is partly in the app and what stands on a branch
 - [x] **agy's daily look goes on**
-- [ ] **Yours: a new lead chat right after 0.77.0.** I agree with it. The handover page is ready and I keep it so
-- [ ] **Yours: a short list that agy writes for itself** after each daily look and its reviewers read before the weightiest checks, so that a condition once signed is not forgotten. By its own figure under 2% of its week until the 29th
+- [ ] **A new lead chat right after 0.77.0.** I agree with it. You said yes to my trying to open it for you; if that chat lacks something it needs, you open one by hand with the five lines
+- [x] **You said yes (05:37): a short list that agy writes for itself** after each daily look and its reviewers read before the weightiest checks, so that a condition once signed is not forgotten. By its own figure under 2% of its week until the 29th
 
 **Where I see it a little differently:** the "twenty minor mends" run on the Linux machine, which cannot build the iPhone app, so they take no room from your pages. And the one new thing you asked for yourself, N-275, stays in the queue, last.
 
