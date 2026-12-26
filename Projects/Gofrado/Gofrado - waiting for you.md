@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 07:03 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 08:42 UTC, by the Claude lead==
 
 **Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
@@ -14,6 +14,12 @@
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
 ## Yours alone, no machine can do it
+
+- [ ] **1. First, please: one line on your MacBook, and paste me what it prints (1 min).** At 08:30 the privacy guard found something shaped like a machine's name in the test robot's new code, sent nothing, and stopped every Google job and the Linux ones. **0.77.0 waits for it,** since Google's check cannot begin. It is most likely a made-up name in a test, as this morning; the line looks, and prints no name:
+
+```
+ssh oberon@uranus 'B=bbc6a420e87701969a4395718ed80906dc6880ee; T=a96e212383506407953f0658878bbc6453be40f2; S=$(tailscale status --json 2>/dev/null | python3 -c "import json,sys; print(json.load(sys.stdin)[\"MagicDNSSuffix\"])" 2>/dev/null); R=; for d in ~/channel/sandbox*/* ~/channel/team*; do git -C "$d" cat-file -e $T 2>/dev/null && R=$d && break; done; [ -n "$R" ] || { echo "NOT FOUND"; exit; }; n=0; for h in $( { git -C "$R" log --no-ext-diff --no-renames --root -a -p $B..$T; git -C "$R" log --name-only $B..$T; } | grep -aoiE "[a-z0-9][a-z0-9-]*(\.[a-z0-9-]+)+\.ts\.net" | grep -viE "(^|\.)example\.ts\.net$" | sort -fu); do n=$((n+1)); [ -n "$S" ] || { echo "cannot tell"; continue; }; case "$h" in *"$S") echo REAL;; *) echo "made up";; esac; done; echo "names looked at: $n"'
+```
 
 - [ ] **4. TestFlight:** steps 1 to 3 are done. What is left is sending the build up (10 min), **when I say that 0.77.0 is ready:** [[Gofrado - TestFlight, your steps 25 December 2026]]
 
