@@ -16,7 +16,8 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 - [x] On an Xcode build with iCloud on: write a made-up thought, wait until it is in step, remove it, wait again. This makes the last of the five fields
     - **Claude lead, 26 December:** my mistake: 0.75.0 has no way to remove a thought. A made-up **captured word** does the same, in "On this iPhone": Captured words, "Remove". Or add the field by hand (below), which is quicker
 - [x] In a browser: Apple's CloudKit Console, your container, Development, Schema, Record Types, `SpaceEntry`. It has five fields: `body` (Bytes, encrypted), `changed`, `first` and `removed` (Date/Time), `shape` (Int64)
-- [ ] If one is missing, stop and tell me which
+- [x] If one is missing, stop and tell me which
+    - **26 December, 02:48: you made `removed` with a captured word, so all five are there**
     - **Claude lead, 26 December, 02:33: `removed` is missing for you.** It is made only when a removal is sent to iCloud, so a missing one is no fault. Add it by hand: Development, Schema, Record Types, `SpaceEntry`, the add button beside the fields; name `removed` (small letters), type **Date/Time**, not an encrypted one; Save. No index is needed
     - With Dropbox in "Keep in step", the whole of step 2 can be left out, "Deploy" too
 - [ ] "Deploy Schema Changes" to Production. This cannot be undone: from then on fields can be added there, never taken away
