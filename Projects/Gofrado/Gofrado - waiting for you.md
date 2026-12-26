@@ -37,6 +37,10 @@
 
 - [ ] **14. Three new pages to look at (3 min):** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "Keep in step" on the iPhone, the themes' page and your bookcases on the Pixel. "All good" is a full answer; each goes in only after you have seen it
 
+- [ ] **15. "Change the word" on a card, Android 0.5.0 (1 min):** pictures 1 to 4 of `A-567-fix-1-sheet.jpg`, in the lead's chat. A small button under the opened card; a tap asks for the word, and its card and reviews go with it. Google passed 0.5.0; it goes in on your word. If you have not yet installed 0.4.0 (step 10), wait for 0.5.0, one install instead of two
+
+- [ ] **16. A new lead chat, by your hand (1 min).** The chat that should have opened by itself at 15:06 had not begun by 15:39. Open a new chat in the project and paste the five lines from [[Gofrado - the lead chat made light 26 December 2026]]. If the other one has begun by then, the second sees its name in the hand-over file and changes nothing
+
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
 - [x] **5. Free the Studio's disk:** done, 04:29
