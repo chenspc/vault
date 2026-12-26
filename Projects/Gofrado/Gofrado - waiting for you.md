@@ -39,6 +39,8 @@ ssh oberon@uranus 'B=bbc6a420e87701969a4395718ed80906dc6880ee; T=a96e21238350640
 
 - [ ] **13. The ten themes, drawn, and one question about a thin line (3 min):** https://claude.ai/artifact/RqAGGQyGmj557L8ickmiHC . The question: may the line between rows be a little darker by day? I suggest yes. And say if one of the ten looks wrong to you; Moss changed most since its first version. They reach the Pixel first, in 0.6.0, then the iPhone
 
+- [ ] **14. Three new pages to look at (3 min):** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "Keep in step" on the iPhone, the themes' page and your bookcases on the Pixel. "All good" is a full answer; each goes in only after you have seen it
+
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
 - [x] **5. Free the Studio's disk:** done, 04:29
