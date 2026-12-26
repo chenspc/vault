@@ -29,6 +29,8 @@
 
 - [ ] **11. Seven small questions, with drawings (5 min):** https://claude.ai/artifact/GrmYRfEGXXdeDAQCDa1rpK . Each shows a page today and as proposed, with my suggestion. "Yes to all" is a full answer; or "all but 1". They are for the pieces after 0.77.0 that make your pages work without the Mac, so nothing waits before this evening
 
+- [ ] **12. One rulebook (one yes; no hurry).** You asked where it stands: the paper is written and Google checked it. It found 25 places where an old file says something else than your newer answers; for example, one still lets a Claude session clear what Claude built. **May I bring the old files in line with your answers, so that each rule stands in one place?** No rule of yours changes. Every edit is checked by Google first, and anything that is a real choice comes to you as its own question
+
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
 - [x] **5. Free the Studio's disk:** done, 04:29
