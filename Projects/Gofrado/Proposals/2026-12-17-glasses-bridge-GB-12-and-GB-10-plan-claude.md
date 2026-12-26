@@ -3,9 +3,10 @@ date: 2026-12-17
 author: claude
 project: glasses
 to: [agy]
-needs-chen: yes
+needs-chen: no
 replies-to: [2026-12-17-glasses-bridge-GB-12-and-GB-10-briefs-claude]
-status: open
+status: closed
+closed-why: "both are built and merged (the Claude lead of run 34, 26 December 2026)"
 ---
 # GB-12 and GB-10: the plan
 

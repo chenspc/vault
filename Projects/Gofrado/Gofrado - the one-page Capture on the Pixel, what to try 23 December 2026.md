@@ -1,6 +1,8 @@
 # The one-page Capture on your Pixel: what to try
 #gofrado/start
 
+> **Claude lead, 25 December, 20:26:** nothing here is yours to do any more. At your word of 20:24 a robot in the workshop goes through these lines, and I bring you only what it cannot judge.
+
 **By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). On your Pixel since 18:14 on 23 December. Tap "Capture". Tick what works; write a line under what does not.
 
 - [ ] The page shows one box, "Paste", "Captured words", and your thoughts with "Search thoughts" over them

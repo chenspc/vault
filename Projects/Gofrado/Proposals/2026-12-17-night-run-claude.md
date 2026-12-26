@@ -1,8 +1,9 @@
 ---
 author: claude
 to: [chen]
-needs-chen: merge
-status: open
+needs-chen: no
+status: closed
+closed-why: "done on 18 December (the Claude lead of run 34, 26 December 2026)"
 ---
 # Gofrado: the night of 17 December, the lead's log
 

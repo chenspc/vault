@@ -1,7 +1,7 @@
 # 0.73.0: what to try
 #gofrado/start
 
-==Put away on 25 December: what mattered here is in [[Gofrado - 0.74.0 what to try 25 December 2026]].==
+==Put away on 25 December: what mattered here is in [[Gofrado - 0.75.0 what to try 25 December 2026]].==
 
 **By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 23:40 UTC on 24 December. It holds 0.72.0 whole, so install only this one. Claude's room and agy have both passed it at this very commit.
 

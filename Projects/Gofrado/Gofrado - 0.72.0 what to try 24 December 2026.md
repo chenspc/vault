@@ -1,7 +1,7 @@
 # 0.72.0: what to try
 #gofrado/start
 
-==Put away on 25 December: what mattered here is in [[Gofrado - 0.74.0 what to try 25 December 2026]].==
+==Put away on 25 December: what mattered here is in [[Gofrado - 0.75.0 what to try 25 December 2026]].==
 
 **By the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 12:58 UTC. Claude's room and agy have both passed it. It is the last big one: from 0.73.0 a version holds three things to see at most. Tick what works; write a line under what does not.
 
