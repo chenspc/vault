@@ -1,7 +1,7 @@
 # Gofrado: the next two weeks
 #gofrado/start
 
-By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 26 December 2026, 18:50 UTC. From your answers at 18:47. **The days and what is in each version are my estimates;** a version leaves out what is not ready, it does not wait for it.
+By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT), 26 December 2026, 19:00 UTC. From your answers at 18:47, 18:51 and 18:52. **The days and what is in each version are my estimates;** a version leaves out what is not ready, it does not wait for it.
 
 ## The order you chose
 
@@ -10,16 +10,27 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 3. [ ] **Highlights of any length,** with ends that move
 4. [ ] **Five friends try Gofrado for a week**
 
-**Two versions a week, Wednesday and Sunday,** with an urgent repair in between only when something breaks. Half of each version finishes what is built already and never reached you (the list below), so that the pile gets smaller.
+## Until the end of Sunday 3 January: full speed
 
-## The versions
+Claude's allowance is double until then. About every second day a version, each finishing some of what is built already (the list below).
 
 - [ ] **Tonight, 0.77.0:** with its icon, to TestFlight
 - [ ] **Sunday 27 December, 0.78.0:** the repairs from your own use
-- [ ] **Wednesday 30 December, 0.79.0:** your streaks and words with no Mac; the Library shown when the Mac is away; the small pages already joined
-- [ ] **Sunday 3 January, 0.80.0:** your Library on the phone's own data, with one update of the Mac's service; the ten themes on the iPhone
-- [ ] **Wednesday 6 January, 0.81.0:** what was held back; sharing from any app; the first half of cards by meaning
-- [ ] **Sunday 10 January, 0.82.0:** cards by meaning, whole
+- [ ] **Tuesday 29 December, 0.79.0:** your streaks and words with no Mac; the Library shown when the Mac is away; the small pages already joined
+- [ ] **Thursday 31 December, 0.80.0:** your Library on the phone's own data, with one update of the Mac's service; the ten themes on the iPhone
+- [ ] **Saturday 2 January, 0.81.0:** cards by meaning, to try; sharing from any app; what is ready of the list below
+- [ ] **Sunday 3 January, 0.82.0:** repairs alone, nothing new from Saturday noon on. **This is the version you then live with**
+
+## From Monday 4 January: the slow cycle
+
+- [ ] Two versions a week, or one. You use Gofrado as it is meant to be used; what you meet decides what comes next
+- [ ] Highlights of any length, if they are not in yet; then the friends' week, when your own fortnight has been quiet
+
+## What could slow the full speed
+
+- [ ] **Google's checks:** its week is at 35 % until Tuesday evening, so it reads joined pieces once, not each piece
+- [ ] **Your eye:** what you see new needs your yes to a picture. I bring them once a day, together
+- [ ] **The Studio's rooms:** two hours a session from tonight
 
 ## Built, but not yet in your hands (iPhone, iPad, Mac)
 
