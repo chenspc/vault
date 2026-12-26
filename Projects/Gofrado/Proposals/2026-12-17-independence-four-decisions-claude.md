@@ -1,8 +1,9 @@
 ---
 author: claude
 to: [chen]
-needs-chen: yes
-status: open
+needs-chen: no
+status: closed
+closed-why: "answered: 333 to 337 (the Claude lead of run 34, 26 December 2026)"
 ---
 # Gofrado without your Mac: five decisions only you can make (17 December 2026)
 
