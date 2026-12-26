@@ -21,7 +21,7 @@
     - The new Command Centre: `chen update && chen cc`
     - 90 minutes for Linux builds, safe while they run: `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
-- [ ] **7. The Studio's disk keeper, from your MacBook (2 min).** The Studio has no sign-in for our private repository, so your MacBook sends the three small files over. It asks for the Studio's password: `chen update && scp -r ~/Code/gofrado-team/tools/studio-disk chen@menglou: && ssh -t chen@menglou 'sudo sh ~/studio-disk/install.sh install'`. It ends with "studio-disk: in place"
+- [x] **7. The Studio's disk keeper:** in place, 26 December 05:46. It looks every three hours and acts only under 120 GB free. To take it away, from your MacBook: `ssh -t chen@menglou 'sudo sh ~/studio-disk/install.sh uninstall'`
 
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
