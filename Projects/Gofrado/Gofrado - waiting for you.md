@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 03:57 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 04:24 UTC, by the Claude lead==
 
-**Where things are:** nothing waits for you now. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
+**Where things are:** one minute of yours at the Studio (number 5), the rest waits for me. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
@@ -16,6 +16,11 @@
 ## Yours alone, no machine can do it
 
 - [ ] **4. TestFlight:** steps 1 to 3 are done. What is left is sending the build up (10 min), **when I say that 0.77.0 is ready:** [[Gofrado - TestFlight, your steps 25 December 2026]]
+
+- [ ] **5. Free the Studio's disk** (1 min, there, as your admin user; before you sleep, or by the afternoon). It had 85 GB at 04:08 and loses 5 to 8 an hour, to Time Machine's local copies. It deletes only those copies, never your backup disk's:
+```
+sudo tmutil thinlocalsnapshots /System/Volumes/Data 100000000000 4 && df -h /System/Volumes/Data
+```
 
 ## What comes to you next (nothing to do yet)
 
