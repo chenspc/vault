@@ -5,7 +5,7 @@
 
 ==Last brought up to date, the whole note: 26 December 2026, 14:52 UTC, by the Claude lead==
 
-**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 is ready for you,** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
+**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 is ready for you,** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
@@ -27,17 +27,21 @@
 
 - [x] **9. The rules file:** no answer needed. Your answer 481 already allows it; I should not have asked
 
-- [ ] **10. Android 0.4.0 on your Pixel, when it suits you (5 min; the Pixel on its cable, on the Linux machine as before).** New since what you have: nothing half typed is lost when the app is closed, a book's pages already saved are not offered again, and a change from one phone never wins only because it was sent later. Both families passed it. It installs over what is there and keeps everything: `cd ~/Code/android-try && git fetch origin && git checkout --detach 590826d0 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug`
+- [ ] **10. Android 0.6.0 on your Pixel, when it suits you (5 min; the Pixel on its cable, on the Linux machine as before).** One install instead of three: 0.4.0, 0.5.0 and 0.6.0 together. It goes over what is there and keeps everything; never remove the old one first. First, Settings, "Export everything".
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach 9352e182 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - New: ten themes (Settings, Look, "Theme"), your bookcases to look at, streaks of your own, articles in the Library with their notes, "Change the word" on a card, the settings of a sitting under its gear, thoughts shared as Markdown. Nothing half typed is lost when the app is closed
 
 - [ ] **11. Seven small questions, with drawings (5 min):** https://claude.ai/artifact/GrmYRfEGXXdeDAQCDa1rpK . Each shows a page today and as proposed, with my suggestion. "Yes to all" is a full answer; or "all but 1". They are for the pieces after 0.77.0 that make your pages work without the Mac, so nothing waits before this evening
 
 - [ ] **12. One rulebook (one yes; no hurry).** You asked where it stands: the paper is written and Google checked it. It found 25 places where an old file says something else than your newer answers; for example, one still lets a Claude session clear what Claude built. **May I bring the old files in line with your answers, so that each rule stands in one place?** No rule of yours changes. Every edit is checked by Google first, and anything that is a real choice comes to you as its own question
 
-- [ ] **13. The ten themes, drawn, and one question about a thin line (3 min):** https://claude.ai/artifact/RqAGGQyGmj557L8ickmiHC . The question: may the line between rows be a little darker by day? I suggest yes. And say if one of the ten looks wrong to you; Moss changed most since its first version. They reach the Pixel first, in 0.6.0, then the iPhone
+- [ ] **13. One question about a thin line (1 min; your yes of 18:01 to the themes on the Pixel stands):** https://claude.ai/artifact/RqAGGQyGmj557L8ickmiHC . The question: may the line between rows be a little darker by day? I suggest yes. And say if one of the ten looks wrong to you; Moss changed most since its first version. They reach the Pixel first, in 0.6.0, then the iPhone
 
-- [ ] **14. Three new pages to look at (3 min):** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "Keep in step" on the iPhone, the themes' page and your bookcases on the Pixel. "All good" is a full answer; each goes in only after you have seen it
+- [ ] **14. One new page to look at (1 min):** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "Keep in step" on the iPhone; you have said yes to the other two, the Pixel's. "All good" is a full answer; each goes in only after you have seen it
 
-- [ ] **15. "Change the word" on a card, Android 0.5.0 (1 min):** pictures 1 to 4 of `A-567-fix-1-sheet.jpg`, in the lead's chat. A small button under the opened card; a tap asks for the word, and its card and reviews go with it. Google passed 0.5.0; it goes in on your word. If you have not yet installed 0.4.0 (step 10), wait for 0.5.0, one install instead of two
+- [x] **15. "Change the word" on a card:** your yes, 18:01. Android 0.5.0 and 0.6.0 are on `main`
 
 - [ ] **16. A new lead chat, by your hand (1 min).** The chat that should have opened by itself at 15:06 had not begun by 15:39. Open a new chat in the project and paste the five lines from [[Gofrado - the lead chat made light 26 December 2026]]. If the other one has begun by then, the second sees its name in the hand-over file and changes nothing
 
