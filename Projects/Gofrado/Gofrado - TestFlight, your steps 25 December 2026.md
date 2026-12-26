@@ -21,6 +21,7 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
     - With Dropbox in "Keep in step", the whole of step 2 can be left out, "Deploy" too
 - [ ] "Deploy Schema Changes" to Production. This cannot be undone: from then on fields can be added there, never taken away
 
+
 ## 3. App Store Connect (5 min)
 
 - [ ] The app's record is there, with the same bundle identifier as in Xcode
