@@ -5,7 +5,7 @@
 
 ==Last brought up to date, the whole note: 26 December 2026, 14:52 UTC, by the Claude lead==
 
-**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 is ready for you,** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
+**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 comes once more, with its icon (step 4),** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
