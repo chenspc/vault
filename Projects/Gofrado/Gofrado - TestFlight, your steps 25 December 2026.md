@@ -32,11 +32,11 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 **0.77.0 is ready** (26 December, 14:52): Claude's room and Google passed this very version, and it is on `main`. Before you begin: "Export everything" on the iPhone and the iPad once more, off the device; it takes two minutes and is your way back.
 
-- [ ] On the MacBook:
+- [x] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says `fa766a2 Merge pull request #13 from gofrado/piece/N-312-fix-2`
+- [x] It says `fa766a2 Merge pull request #13 from gofrado/piece/N-312-fix-2`
 - [ ] Xcode, the destination "Any iOS Device", then Product, Archive
 - [ ] In the Organizer: Distribute App, **"TestFlight Internal Only"**
 - [ ] Apple asks which encryption the app uses. **That answer is yours, not mine.** What is true of Gofrado: it has no cipher and no encryption library of its own. It uses the system's HTTPS, the system's keychain, the system's SHA-256 and SHA-1 (for signs and ids), and iCloud's own encrypted fields. If you are unsure how Apple's question reads for that, leave it and we look at its words together
