@@ -30,7 +30,9 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 4. The build goes up (10 min; again for each later version)
 
-**0.77.0 is ready** (26 December, 14:52): Claude's room and Google passed this very version, and it is on `main`. Before you begin: "Export everything" on the iPhone and the iPad once more, off the device; it takes two minutes and is your way back.
+**Wait: 0.77.0 comes once more (26 December, 17:58).** Your upload at 17:42 was refused, and it was our mistake: the app had no icon, and no sentence for Apple about writing to Health. Both are being put in now (your icon B). I tell you in the chat when to begin again; the four steps below stay the same, with another line in the second one.
+
+**0.77.0 was ready** (26 December, 14:52): Claude's room and Google passed this very version, and it is on `main`. Before you begin: "Export everything" on the iPhone and the iPad once more, off the device; it takes two minutes and is your way back.
 
 - [x] On the MacBook:
 ```

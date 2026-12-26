@@ -17,7 +17,7 @@
 
 - [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
 
-- [ ] **4. 0.77.0 is ready: send it to TestFlight (10 min),** then the iPad first, and the iPhone a day later. Start at step 4 of [[Gofrado - TestFlight, your steps 25 December 2026]]. In the same folder, afterwards: Run on My Mac, so that the Mac app is 0.77.0 too
+- [ ] **4. 0.77.0 to TestFlight, once more (10 min): not yet, I tell you when.** Apple refused your upload at 17:42 because the app had no icon and no sentence about Health; the repair is under way. Then the iPad first, and the iPhone a day later. Start at step 4 of [[Gofrado - TestFlight, your steps 25 December 2026]]. In the same folder, afterwards: Run on My Mac, so that the Mac app is 0.77.0 too
 
 - [ ] **6. On your MacBook, two lines (3 min):**
     - The new Command Centre, now also with "How the leads are doing" on its Leads page: `chen update && chen cc`
