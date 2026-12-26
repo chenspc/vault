@@ -5,7 +5,7 @@
 
 ==Last brought up to date, the whole note: 26 December 2026, 14:52 UTC, by the Claude lead==
 
-**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 comes once more, with its icon (step 4),** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 goes on until the end of 3 January.
+**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 is ready, with its icon (step 4),** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
@@ -17,7 +17,7 @@
 
 - [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
 
-- [ ] **4. 0.77.0 to TestFlight, once more (10 min): not yet, I tell you when.** Apple refused your upload at 17:42 because the app had no icon and no sentence about Health; the repair is under way. Then the iPad first, and the iPhone a day later. Start at step 4 of [[Gofrado - TestFlight, your steps 25 December 2026]]. In the same folder, afterwards: Run on My Mac, so that the Mac app is 0.77.0 too
+- [ ] **4. 0.77.0 to TestFlight, once more, now with its icon (10 min).** Ready since 20:12. Then the iPad first, and the iPhone a day later. Start at step 4 of [[Gofrado - TestFlight, your steps 25 December 2026]]. In the same folder, afterwards: Run on My Mac, so that the Mac app is 0.77.0 too
 
 - [ ] **6. On your MacBook, two lines (3 min):**
     - The new Command Centre, now also with "How the leads are doing" on its Leads page: `chen update && chen cc`

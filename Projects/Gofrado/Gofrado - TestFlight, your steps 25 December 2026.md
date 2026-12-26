@@ -30,17 +30,17 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 4. The build goes up (10 min; again for each later version)
 
-**Wait: 0.77.0 comes once more (26 December, 17:58).** Your upload at 17:42 was refused, and it was our mistake: the app had no icon, and no sentence for Apple about writing to Health. Both are being put in now (your icon B). I tell you in the chat when to begin again; the four steps below stay the same, with another line in the second one.
+**0.77.0 is ready once more, now with its icon** (26 December, 20:12): both checks passed this very version, and it is on `main`. Before you begin: "Export everything" on the iPhone and the iPad, off the device, if you have not done it today.
 
-**0.77.0 was ready** (26 December, 14:52): Claude's room and Google passed this very version, and it is on `main`. Before you begin: "Export everything" on the iPhone and the iPad once more, off the device; it takes two minutes and is your way back.
+(The first try, 17:42, did not get through: the app had no icon and no sentence for Apple about writing to Health. Our mistake. Its archive in the Organizer is the old one; leave it.)
 
-- [x] On the MacBook:
+- [ ] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [x] It says `fa766a2 Merge pull request #13 from gofrado/piece/N-312-fix-2`
+- [ ] It says `2c6e15d Merge pull request #14 from gofrado/piece/N-332`
 - [ ] Xcode, the destination "Any iOS Device", then Product, Archive
-- [x] In the Organizer: Distribute App, **"TestFlight Internal Only"**
+- [ ] In the Organizer, the newest of the two archives: Distribute App, **"TestFlight Internal Only"**
 - [ ] Apple asks which encryption the app uses. **That answer is yours, not mine.** What is true of Gofrado: it has no cipher and no encryption library of its own. It uses the system's HTTPS, the system's keychain, the system's SHA-256 and SHA-1 (for signs and ids), and iCloud's own encrypted fields. If you are unsure how Apple's question reads for that, leave it and we look at its words together
 - [ ] Wait for Apple's email that the build is ready (often some minutes; a guess)
 
