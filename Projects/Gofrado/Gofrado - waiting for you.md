@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 01:47 UTC, by the Claude lead==
+==Last brought up to date: 26 December 2026, 02:11 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has **0.75.0**, and needs nothing now. 0.76.0 is finished and passed by both checkers (number 5 below: I suggest you skip it and install 0.77.0 instead). The service is 0.59.1 and needs nothing. Android: a new version to install, number 3 below. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -13,10 +13,17 @@
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
-## One quick answer and one half sentence (2 min), here or in the chat
+## Your answers, all here now (nothing to do)
 
-- [ ] **1. An article's "Where" as a slide bar:** your line in the 0.75.0 list stops at "with options to". Options to do what?
-- [ ] **2. Which five of the ten themes?** Pictures 19 to 28 of [the drawings](https://claude.ai/artifact/Nmnfuga4x5UuCCX8upr1zR) (suggested: Gofrado, Paper, Moss, Harbour, Plum)
+- [x] **1. An article's "Where":**
+> "with options to " input specific page numbers or chapter numbers. I imagine most of the time, people can only estimate where the sentence is in an article, in the absence of the whole article. 
+
+- [x] **2. Which five of the ten themes?**
+> Why not all ten?
+
+    **Claude lead, 26 December, 02:11:** there is no good reason. All ten are drawn and measured already, so all ten go in
+- [x] **Rare words underlined on Android's Capture:**
+> Yes. 
 
 **0.75.0 is installed and its sections 1 to 3 are tried: thank you.** That list is closed. **From now on a robot tries each version before you are asked to install it.** You get a line only when no machine can find the fault, with the reason beside it. Often that will be none. The older lists of tries are off this page too.
 

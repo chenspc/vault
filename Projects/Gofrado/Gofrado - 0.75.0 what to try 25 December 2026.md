@@ -38,9 +38,11 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 
 - [x] A book you are reading, "Mark the pages on a grid": tap the last page you read, Save
 - [x] An article, "Notes": write one, Save
-> The "where" should be a slide bar with options to 
-> **Claude lead, 20:24:** your line stops here. Options to do what? For example: per cent, paragraph, or typing a page
-- [ ] A new article, "Read later" in place of Done. Its list on Home comes in a later version
+> The "where" should be a per cent slide bar with options to switch to/input page number or chapter. 
+> **Claude lead, 26 December, 02:11:** thank you, it goes on the list as you wrote it: a per cent slide bar, with a switch to type a page number or a chapter
+- [x] A new article, "Read later" in place of Done. Its list on Home comes in a later version
+> I tested this on the Home tab under "Today's reading" It says "Later", not "Read later. " After pressing it, I don't know where the articles went, and there's not easy way to undo.
+> **Claude lead, 26 December, 02:11:** nothing is lost: they are kept on the iPhone, but 0.75.0 has no page that shows them. In 0.77.0 they stand at the foot of Home, "Kept for later", each with "Read today" to bring it back. An "Undo" right after "Later" is on the list
 
 ## 4. Capture in one page (5 min; Settings, Try out)
 
