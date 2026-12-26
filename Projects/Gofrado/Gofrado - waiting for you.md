@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 01:55 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 01:47 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has **0.75.0**, and needs nothing now. 0.76.0 is finished and passed by both checkers (number 5 below: I suggest you skip it and install 0.77.0 instead). The service is 0.59.1 and needs nothing. Android: a new version to install, number 3 below. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
