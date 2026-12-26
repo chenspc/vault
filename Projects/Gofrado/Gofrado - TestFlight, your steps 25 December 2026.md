@@ -25,10 +25,12 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 3. App Store Connect (5 min)
 
-- [ ] The app's record is there, with the same bundle identifier as in Xcode
-- [ ] TestFlight, your internal group: you are in it
+- [x] The app's record is there, with the same bundle identifier as in Xcode
+- [x] TestFlight, your internal group: you are in it
 
 ## 4. The build goes up (10 min; again for each later version)
+
+**Wait here until I say that 0.77.0 is ready** (26 December, 02:55: steps 1 to 3 are done). The folder and the commit below are then the new ones.
 
 - [ ] On the MacBook, in the folder `~/Code/Duo` at `01155a5`: Xcode, the destination "Any iOS Device", then Product, Archive
 - [ ] In the Organizer: Distribute App, **"TestFlight Internal Only"**

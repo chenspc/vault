@@ -36,7 +36,7 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 3d14fef3 && /
     - **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me. Do not uninstall Gofrado: that deletes what the Pixel holds
     - (02:20: a newer one than last night's stands here now. If you installed that one already, this can wait for your next time at the cable.) New since: a tap on "Highlights" or another kind in Captured is never undone by a slow loading, and a new card never loses its place in its deck
     - Nothing to try. Use it, and tell me what annoys you
-- [ ] **4. TestFlight** (30 min, once, with 0.77.0). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **4. TestFlight:** steps 1 to 3 are done. What is left is sending the build up (10 min), when I say that 0.77.0 is ready. Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
 
 ## What comes to you next (nothing to do yet)
 
