@@ -9,7 +9,7 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 1. A copy first (3 min)
 
-- [ ] On the iPhone and the iPad: Settings, "Export everything". Move the folder off each device
+- [x] On the iPhone and the iPad: Settings, "Export everything". Move the folder off each device
 
 ## 2. Only with iCloud: the database made ready (10 min)
 

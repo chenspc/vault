@@ -29,7 +29,7 @@
 
 ## Yours alone, no machine can do it
 
-- [ ] **3. Install the new Gofrado on the Pixel** (5 min, whenever you like). The Pixel on its cable at `uranus`. Your things on it stay. First `ssh chen@uranus`, then all of this at once; it ends in `BUILD SUCCESSFUL`:
+- [x] **3. Install the new Gofrado on the Pixel** (5 min, whenever you like). The Pixel on its cable at `uranus`. Your things on it stay. First `ssh chen@uranus`, then all of this at once; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 3d14fef3 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
