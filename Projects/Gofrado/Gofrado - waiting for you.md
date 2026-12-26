@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 26 December 2026, 02:11 UTC, by the Claude lead==
+==Last brought up to date: 26 December 2026, 02:25 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has **0.75.0**, and needs nothing now. 0.76.0 is finished and passed by both checkers (number 5 below: I suggest you skip it and install 0.77.0 instead). The service is 0.59.1 and needs nothing. Android: a new version to install, number 3 below. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -31,9 +31,10 @@
 
 - [ ] **3. Install the new Gofrado on the Pixel** (5 min, whenever you like). The Pixel on its cable at `uranus`. Your things on it stay. First `ssh chen@uranus`, then all of this at once; it ends in `BUILD SUCCESSFUL`:
 ```
-cd ~/Code/android-try && git fetch origin && git checkout --detach 79ec05b2 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+cd ~/Code/android-try && git fetch origin && git checkout --detach 3d14fef3 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
     - **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me. Do not uninstall Gofrado: that deletes what the Pixel holds
+    - (02:25: a newer one than last night's stands here now. If you installed that one already, this can wait for your next time at the cable.) New since: a tap on "Highlights" or another kind in Captured is never undone by a slow loading, and a new card never loses its place in its deck
     - Nothing to try. Use it, and tell me what annoys you
 - [ ] **4. TestFlight** (30 min, once, with 0.77.0). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
 
