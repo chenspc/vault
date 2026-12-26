@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 05:18 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 05:31 UTC, by the Claude lead==
 
 **Where things are:** two short steps at your computers, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
@@ -21,7 +21,9 @@
     - The new Command Centre: `chen update && chen cc`
     - 90 minutes for Linux builds, safe while they run: `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
-- [ ] **7. On the Studio, as admin (1 min).** The small program that frees the disk by itself, looking every three hours. It has passed its check: `cd ~/Code/team && git fetch -q origin && git checkout -q main && git merge -q --ff-only origin/main && sudo sh tools/studio-disk/install.sh install`. **If that Studio has no Time Machine disk attached, tell me first:** the copies it clears would then be the only ones
+- [ ] **7. On the Studio, as admin (1 min).** The small program that frees the disk by itself, looking every three hours. It has passed its check: `cd ~/Code/team && git fetch -q origin && git checkout -q main && git merge -q --ff-only origin/main && sudo sh tools/studio-disk/install.sh install`. Your Time Machine disk is there, so nothing is left to check first
+
+- **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 
 - [x] **5. Free the Studio's disk:** done, 04:29
 
