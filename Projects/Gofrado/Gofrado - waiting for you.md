@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 14:24 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 14:52 UTC, by the Claude lead==
 
-**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
+**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.77.0 is ready for you,** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
-- **Give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
+- **Until 0.77.0 is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
@@ -17,7 +17,7 @@
 
 - [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
 
-- [ ] **4. TestFlight:** steps 1 to 3 are done. What is left is sending the build up (10 min), **when I say that 0.77.0 is ready:** [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **4. 0.77.0 is ready: send it to TestFlight (10 min),** then the iPad first, and the iPhone a day later. Start at step 4 of [[Gofrado - TestFlight, your steps 25 December 2026]]. In the same folder, afterwards: Run on My Mac, so that the Mac app is 0.77.0 too
 
 - [ ] **6. On your MacBook, two lines (3 min):**
     - The new Command Centre, now also with "How the leads are doing" on its Leads page: `chen update && chen cc`
@@ -43,10 +43,9 @@
 
 ## What comes to you next (nothing to do yet)
 
-- **0.77.0 is your next install. Please leave 0.76.0 out.** With your Mac set up, 0.76.0 has no way to your highlighters, to your notes on books and articles, or to the reading reminder: you reached them by "On this iPhone", and that choice is gone there. They stay on the phone all the same. I found this at 03:55 and hold 0.77.0 until your own pages lead to them
-- **0.77.0 needs one more piece (05:55):** your highlighters and notes are built. Still to come before you get it: "Remind me to read", the settings of Claude on this iPhone (your key among them), and Captured's four kinds. The check of the first half then found that your highlighters cannot be reached on the opened Duo while your Mac is away, and that some notes are hidden at that time too; both are being mended. So late morning now, about 10:00 to 11:00
+- **0.77.0 is ready (14:52).** It is your next install; please leave 0.76.0 out
 - **What 0.77.0 brings you:** a change of yours is no longer replaced by an older copy while your devices sync (the first care above); **what you change on another device comes in by itself while Gofrado is open,** within about half a minute (I had told you that this comes later; it is in already); "Kept for later" on Home; your highlighters, your notes, the reading reminder and Captured's four kinds on your own pages
-- **A correction:** I told you several times that Captured's four kinds were in 0.77.0. They were there only with no Mac set up. They are being brought to your page now
+- **Two things to know of 0.77.0:** on the opened Duo, "Captured words" beside Capture still shows words alone; folded, it opens all four kinds. And if your Mac is off on a morning before it chose that day's articles, the phone no longer chooses them by itself: it did so with no switch to stop it. The switch and the choosing come back together
 - **After that:** the "Keep in step" sheet (its pictures come to you first), "Undo" after "Later", an article's "Where" as a slide bar, "Remove" on a thought. Then your pages on the phone's own data, so that they need no Mac
 - **All ten themes** go in, as you said
 

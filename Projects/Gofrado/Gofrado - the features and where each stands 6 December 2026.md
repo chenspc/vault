@@ -13,7 +13,7 @@
 | **On your iPhone, "On this iPhone" only** | The same, but you reach it only by the choice "On this iPhone". From 0.76.0 that choice is gone, and these show only while no Mac is set up |
 | **On your Mac** | In the service 0.59.1, which is deployed |
 | **In 0.76.0, not installed yet** | Merged to `main` tonight |
-| **In 0.77.0, being finished** | In the next version; one small fix is still being built |
+| **In 0.77.0, to install** | On `main` since 26 December, passed by both; your next install |
 | **Being built** | A room works on it now, or its fixes wait their turn |
 | **Built, not in a version yet** | Built on its own; it joins a later version |
 | **Queued** | Its brief is written, and it waits in the order |
@@ -31,11 +31,11 @@
 | Choose where a thought goes: today, tomorrow or a project | On your iPhone | O-704 |
 | Mark words or a phrase in a passage, tap, and read the meaning in that sentence | On your iPhone | O-705 |
 | Words that may be new to you are marked, by your Mac or from its word list | On your iPhone | O-701, O-703 |
-| Rare words marked when your Mac is away and left no word list, from a list inside the app | In 0.77.0, being finished | N-210, N-211 and its fix 1 |
+| Rare words marked when your Mac is away and left no word list, from a list inside the app | In 0.77.0, to install | N-210, N-211 and its fix 1 |
 | "Captured words": correct a word, remove it, or make its card | On your iPhone | C-100, O-706 |
 | One and the same row for every captured word, with "Card made" seen at once | Being built; a second fix is queued | N-306 and its fixes 1 to 2 |
 | The words from your Mac listed first, and "Write a meaning" beside "Explain" | Built, not in a version yet; planned for 0.78.0 | N-287 |
-| "Captured" in four kinds: thoughts, words, names, highlights | In 0.77.0 with no Mac set up; for your own page it is queued for the same version | N-207, N-312 |
+| "Captured" in four kinds: thoughts, words, names, highlights | In 0.77.0, to install; on the opened Duo's side pane, words alone for now | N-207, N-312 |
 | With your Mac away, words wait on the phone and go once when it is back | On your iPhone; you tried it | B-126, O-706, M-301 |
 | A word your Mac refuses is kept on the phone, and you are told | In 0.76.0, not installed yet | J-47 |
 | Scan a page, or read a photo or a screenshot | On your iPhone | N-22, N-23 |
@@ -61,7 +61,7 @@
 | "End the day" with a few lines, kept in Gofrado and not in Bear | On your iPhone | B-160, B-162 |
 | "Today's reading": the day's articles, a line on each, and books with pages a day | On your iPhone; you tried it | O-603 |
 | "Later" on an article, which keeps it for another day | On your iPhone; no page there shows what was kept | N-203 |
-| "Kept for later" at the foot of Home, each with "Read today" | In 0.77.0, being finished; not yet seen in a picture of your Home | N-204, N-288, J-48 |
+| "Kept for later" at the foot of Home, each with "Read today" | In 0.77.0, to install | N-204, N-288, J-48 |
 | "Later" says where the article went, with "Undo" | Being built | N-309 |
 | Streaks, the word of the day and the cards due, on Home | On your iPhone | N-55, C-103 |
 | With your Mac away, the day as your Mac left it, from Dropbox | On your iPhone; not tried yet | H-105, K-402 |
@@ -80,7 +80,7 @@
 | Mark the pages you read on a grid | On your iPhone; you tried it | C-102 and its fixes 1 to 3 |
 | A book's chapters and characters, and an e-book marked in per cent | On your iPhone | O-903 to O-905 |
 | Pages scanned from a book, kept with it | On your iPhone, from your Mac; kept by the phone alone: built, not in a version yet | O-907 |
-| Your notes and highlights on a book or an article | On your iPhone, "On this iPhone" only; you tried the article. A way to them from your own pages is queued for 0.77.0 | N-202, N-205 and its fixes 1 to 2, N-312 |
+| Your notes and highlights on a book or an article | On your iPhone, "On this iPhone" only; you tried the article. From your own pages: in 0.77.0, to install | N-202, N-205 and its fixes 1 to 2, N-312 |
 | Articles under their publication, and "Read later" when you add one | On your iPhone; you tried "Read later" | C-41, C-101, N-203 |
 | An article's "Where" as a slide bar in per cent, or a page or chapter typed | Being built | N-309 |
 | Your bookcases, scanned from photos and drawn with every spine | On your iPhone; you tried it | O-914, U-26 and its fixes 1 to 2 |
@@ -106,7 +106,7 @@
 | The size of your vocabulary, and its test | On your iPhone | E-101 to E-106 |
 | Cards and decks of the phone's own, scheduled there with no Anki | On your iPhone; you tried making a deck | N-15, N-17, N-18, C-44, O-805 |
 | "Cards that may be one": join two cards, with Undo | On your iPhone, "On this iPhone" only; you found no such pair | D-107, J-45 |
-| A faster Review and Library, for what the phone itself keeps | In 0.77.0, being finished | P-101 to P-104 |
+| A faster Review and Library, for what the phone itself keeps | In 0.77.0, to install | P-101 to P-104 |
 | Which words of a chapter become cards | Built, not in a version yet; it has a fault to mend | N-281 |
 | Each meaning of a card with its own dates; a calmer count of what is due | Queued | N-277 to N-280, N-284 |
 | Review by keys on an iPad or Mac | Built, not in a version yet; the space bar fails on the iPad | N-269 |
@@ -124,7 +124,7 @@
 | "Write a meaning" by hand | On your iPhone, "On this iPhone" only, and only where "Explain" is not | U-07 |
 | A word kept in its first form: "counted" and "counting" make one card | On your iPhone, "On this iPhone" only; you tried it | D-104, D-106 |
 | The phone's own word bank | On your iPhone, "On this iPhone" only | D-101, D-105, D-108 |
-| One card for a word, whichever device you captured it on, in the phone's own word bank | In 0.77.0, being finished | D-109 |
+| One card for a word, whichever device you captured it on, in the phone's own word bank | In 0.77.0, to install | D-109 |
 | A second copy of your word bank on the Mac, compared every night | On your Mac | D-102, D-103 |
 
 ## Notes
@@ -134,7 +134,7 @@
 | Your thoughts by day and your words by book, with one search | On your iPhone | H-202, C-71 |
 | The pages your Mac keeps, also from Dropbox when your Mac is away | On your iPhone; the second is not tried yet | H-203, K-402, N-48 |
 | Share as Markdown | On your iPhone | N-29 |
-| Reading notes as Markdown files in "Export everything" | In 0.77.0, being finished | N-206 |
+| Reading notes as Markdown files in "Export everything" | In 0.77.0, to install | N-206 |
 | Each thought written once as a note in a folder you name | On your Mac; from the phone, for Obsidian: queued in part, the rest planned | B-98, N-290 to N-296 |
 | Tags on thoughts and highlights; Claude suggests none, by your answer | Planned, later; only the records are built | N-224 |
 | Linked notes, PARA and AI tags | Held: the drawings wait for your look | N-227, N-230, N-231 |
@@ -159,8 +159,8 @@
 |---|---|---|
 | "Keep in step" through Dropbox, Google Drive or iCloud, and moving between them | On your iPhone; you have used Dropbox | C-68, C-70, C-85, C-88, C-92 to C-94 |
 | "Keep in step" asks in a sheet, and says what will change | Being built | N-311 |
-| An older copy no longer takes the place of your change during a sync | In 0.77.0, being finished; until then, wait a few seconds after opening | C-127 and its fixes 1 to 2, C-128 |
-| A look every 30 seconds for changes, through Dropbox and Google Drive | In 0.77.0, being finished | C-121 and its fixes 1 to 3 |
+| An older copy no longer takes the place of your change during a sync | In 0.77.0, to install; until it is on every device, wait a few seconds after opening | C-127 and its fixes 1 to 2, C-128 |
+| A look every 30 seconds for changes, through Dropbox and Google Drive | In 0.77.0, to install | C-121 and its fixes 1 to 3 |
 | iCloud on time (0.78.0), and a large first sync taken in parts | Queued | J-49, C-126, P-106 |
 | Long trials of three made-up devices | Two parts are built, the rest queued | C-129 to C-133 |
 | Your Mac reads what the phone keeps, through Dropbox or Google Drive | On your Mac; through iCloud: planned, later | C-109 to C-114, C-116, C-117 |
@@ -184,7 +184,7 @@
 |---|---|---|
 | The bell and its list of notifications, with "Mark all read" | On your iPhone | H-105 |
 | Topics, quiet hours and times for a summary, kept by your Mac | On your iPhone | The service's README, "Notices" |
-| "Remind me to read" | On your iPhone, "On this iPhone" only; in your own Settings queued for 0.77.0 | N-24, N-26, N-32, N-312 |
+| "Remind me to read" | On your iPhone, "On this iPhone" only; in your own Settings: in 0.77.0, to install | N-24, N-26, N-32, N-312 |
 | Notifications planned by the phone alone | Queued; the records are in the app | N-101, N-102 |
 | Notifications that carry their own words through Apple | Held: your decision | |
 
@@ -196,7 +196,7 @@
 | One order of Settings, with your Mac's settings one tap in | On your iPhone; you tried it | M-202, N-251 |
 | Your Claude key: its switch, "Before Claude is asked", a monthly limit, and the month's cost | On your iPhone | N-08, N-11, M-203, N-223 |
 | "Claude's use": what your Mac's calls to Claude cost | On your iPhone | The service's README, "How Claude is called" |
-| Your own highlighters: colour, strength and shape | On your iPhone, "On this iPhone" only; you tried it. In your own Settings queued for 0.77.0 | U-22 and its fixes 1 to 2, N-312 |
+| Your own highlighters: colour, strength and shape | On your iPhone, "On this iPhone" only; you tried it. In your own Settings: in 0.77.0, to install | U-22 and its fixes 1 to 2, N-312 |
 | The new look: cream by day, blue-black by night | On your iPhone; you tried it | U-30 and its fixes 1 to 3 |
 | Ten themes to choose from | Planned, later; all ten are decided | |
 | Backups of your Mac's own records, every night | On your Mac | B-163 |
@@ -209,7 +209,7 @@
 |---|---|---|
 | The Duo, folded and opened | On your iPhone | C-26, C-104 |
 | The iPad and the Mac app | Both are built from the same app; not checked how well each page sits there. A sidebar and menus of their own: planned, later | |
-| TestFlight, in place of Xcode at every version | Your steps 1 to 3 are done; the rest waits for 0.77.0 | W-104, J-46 |
+| TestFlight, in place of Xcode at every version | Your steps 1 to 3 are done; step 4 is open: 0.77.0 is ready | W-104, J-46 |
 | Larger text and VoiceOver on every page | In part on your iPhone; the rest is built, not in a version yet | U-36 to U-39 |
 | Japanese | Built in part, not in a version yet | N-240, N-245 |
 
@@ -238,7 +238,7 @@ The older ideas, run by run: [[Gofrado - ideas and plans the index from 30 Novem
 ## What I am not sure of
 
 - Nothing was run or tried on a phone for this note. It comes from the code of 0.75.0, 0.76.0 and 0.77.0, the builders' reports, the queue and your own ticks
-- **"Kept for later" on your Home** is in the code of 0.77.0, but the only picture of your Home did not show it. The fix being built now looks into that
+- **"Kept for later" on your Home** is in 0.77.0; Google read that it is drawn with your Mac near and away
 - **Which older pages you use,** and whether each still works as it did: not checked
 - **Android's rows** come from its reports and a copy of its code from 24 December, not from `3d14fef3` itself
 - A feature of yours that is missing here: say so under this line and I add it
