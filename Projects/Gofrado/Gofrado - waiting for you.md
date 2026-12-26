@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 05:55 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 06:16 UTC, by the Claude lead==
 
-**Where things are:** two short steps at your computers, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
+**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
@@ -24,6 +24,8 @@
 - [x] **7. The Studio's disk keeper:** in place, 26 December 05:46. It looks every three hours and acts only under 120 GB free. To take it away, from your MacBook: `ssh -t chen@menglou 'sudo sh ~/studio-disk/install.sh uninstall'`
 
 - [x] **9. The rules file:** no answer needed. Your answer 481 already allows it; I should not have asked
+
+- [ ] **10. Android 0.4.0 on your Pixel, when it suits you (5 min; the Pixel on its cable, on the Linux machine as before).** New since what you have: nothing half typed is lost when the app is closed, a book's pages already saved are not offered again, and a change from one phone never wins only because it was sent later. Both families passed it. It installs over what is there and keeps everything: `cd ~/Code/android-try && git fetch origin && git checkout --detach 590826d0 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug`
 
 - **8. The Studio's two hours a session: not yet, I tell you when.** The program that starts the sessions reads its limit only when it starts, and stopping it ends whatever is running. So I first let the rooms run empty, after 0.77.0's checks. Then, in its window on the Studio: Ctrl-C, and this line: `cd ~ && GOFRADO_RUN_AT_ONCE=6 GOFRADO_RUN_A_DAY=200 GOFRADO_RUN_LIMIT=7200 caffeinate -is /usr/local/gofrado/run`
 

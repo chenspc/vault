@@ -176,7 +176,7 @@
 | Claude, ChatGPT or Gemini with your own key | On your Pixel | |
 | Google Drive on Android | Held: it needs a step of yours at Google | |
 | The camera: a machine measures the two readers of print | One of the two is measured, the other not yet | |
-| Every change timed as on the iPhone, and nothing half typed lost | Being built | |
+| Every change timed as on the iPhone, and nothing half typed lost | On main, to install: Android 0.4.0 | |
 
 ## Notices and reminders
 

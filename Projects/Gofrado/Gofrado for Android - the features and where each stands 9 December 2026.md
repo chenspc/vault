@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead.** The iPhone's list: [[Gofrado - the features and where each stands 6 December 2026|Gofrado: the features and where each stands (6 December 2026)]]. Every note: [[Gofrado - all the notes|Gofrado: all the notes]]. What is open on your side: [[Gofrado - waiting for you|Gofrado: waiting for you]].
 
-==Last brought up to date: 26 December 2026==, by the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Android's `main` is `3d14fef3` (26 December 2026, 02:19 UTC). It is on your Pixel 10, by your tick. The app has five tabs (Capture, Home, Library, Notes, Review) and one set of pages. The only permission it asks for is the internet.
+==Last brought up to date: 26 December 2026==, by the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Android's `main` is `590826d0`, version 0.4.0 (26 December 2026, 06:15 UTC), ready to install; your Pixel 10 has `3d14fef3`, by your tick. The app has five tabs (Capture, Home, Library, Notes, Review) and one set of pages. The only permission it asks for is the internet.
 
 ## How to read it
 
