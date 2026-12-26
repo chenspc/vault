@@ -22,7 +22,7 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 - [x] Capture "thing": one card "thing", nothing asked
 - [x] Capture "wedding": both "wedding" and "wed" are offered; tap one
 > In all three cases above, the "Make card" button didn't work. I had to use "Make cards for all words with a meaning" to trigger the card making. I'm not sure if this is only a "On this iPhone" issue.
-> **Claude lead, 20:24:** found, and it is only in "On this iPhone". By the code, your first tap did make the card, but the row was never drawn again, so it looked as if nothing had happened. Mended in 0.76.0 (J-47-fix-6). You have no double cards from it: one word keeps one card
+> **Claude lead, 20:24:** found, and it is only in "On this iPhone". By the code, your first tap did make the card, but the row was never drawn again, so it looked as if nothing had happened. The mend (J-47-fix-6) is in neither 0.76.0 nor 0.77.0, as I wrote here before: it comes with the new row of Captured words. With your Mac set up you do not meet the fault. You have no double cards from it: one word keeps one card
 - [ ] Review: where two cards you already had may be one, it asks. Say yes to a pair: "cards on this iPhone" drops by one. Tap Undo: both are back, each with its answers
 > I didn't get to see this interface. 
 > **Claude lead, 20:24:** it comes only when two of your cards look like the same word, so you probably have no such pair. The list should have said so. Nothing to do
