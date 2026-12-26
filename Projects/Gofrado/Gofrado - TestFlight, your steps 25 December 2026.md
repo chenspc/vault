@@ -38,7 +38,7 @@ cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
 - [x] It says `fa766a2 Merge pull request #13 from gofrado/piece/N-312-fix-2`
 - [ ] Xcode, the destination "Any iOS Device", then Product, Archive
-- [ ] In the Organizer: Distribute App, **"TestFlight Internal Only"**
+- [x] In the Organizer: Distribute App, **"TestFlight Internal Only"**
 - [ ] Apple asks which encryption the app uses. **That answer is yours, not mine.** What is true of Gofrado: it has no cipher and no encryption library of its own. It uses the system's HTTPS, the system's keychain, the system's SHA-256 and SHA-1 (for signs and ids), and iCloud's own encrypted fields. If you are unsure how Apple's question reads for that, leave it and we look at its words together
 - [ ] Wait for Apple's email that the build is ready (often some minutes; a guess)
 
