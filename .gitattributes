@@ -1,0 +1,2 @@
+# Both versions of a line are kept when Chen and a lead change it at the same time (his yes, 26 December 2026, 02:13)
+*.md merge=union
