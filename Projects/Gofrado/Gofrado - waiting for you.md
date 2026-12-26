@@ -18,7 +18,7 @@
 - [ ] **4. TestFlight:** steps 1 to 3 are done. What is left is sending the build up (10 min), **when I say that 0.77.0 is ready:** [[Gofrado - TestFlight, your steps 25 December 2026]]
 
 - [ ] **6. On your MacBook, two lines (3 min):**
-    - The new Command Centre: `chen update && chen cc`
+    - The new Command Centre, now also with "How the leads are doing" on its Leads page: `chen update && chen cc`
     - 90 minutes for Linux builds, safe while they run: `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
 - [x] **7. The Studio's disk keeper:** in place, 26 December 05:46. It looks every three hours and acts only under 120 GB free. To take it away, from your MacBook: `ssh -t chen@menglou 'sudo sh ~/studio-disk/install.sh uninstall'`
