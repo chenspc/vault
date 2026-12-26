@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 04:29 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 05:18 UTC, by the Claude lead==
 
-**Where things are:** nothing waits for you now. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
+**Where things are:** two short steps at your computers, below; nothing is held up by them. Your iPhone has **0.75.0** and your Pixel the newest Android (`3d14fef3`, by your tick). The service is 0.59.1. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
@@ -17,7 +17,11 @@
 
 - [ ] **4. TestFlight:** steps 1 to 3 are done. What is left is sending the build up (10 min), **when I say that 0.77.0 is ready:** [[Gofrado - TestFlight, your steps 25 December 2026]]
 
-- [x] **5. Free the Studio's disk:** done, 04:29. A small program that does it by itself is being checked; its install line comes here when it has passed
+- [ ] **6. On your MacBook, one line (2 min).** It gives Linux builds 90 minutes, and shows you the new Command Centre: a side panel that follows your click, and how far each feature is. Say yes when it asks: `chen update && chen pollers --wait && chen cc`
+
+- [ ] **7. On the Studio, as admin (1 min).** The small program that frees the disk by itself, looking every three hours. It has passed its check: `cd ~/Code/team && git fetch -q origin && git checkout -q main && git merge -q --ff-only origin/main && sudo sh tools/studio-disk/install.sh install`. **If that Studio has no Time Machine disk attached, tell me first:** the copies it clears would then be the only ones
+
+- [x] **5. Free the Studio's disk:** done, 04:29
 
 ## What comes to you next (nothing to do yet)
 
