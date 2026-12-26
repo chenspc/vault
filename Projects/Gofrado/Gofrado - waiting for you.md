@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 25 December 2026, 23:34 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 00:27 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has the newest app, **0.75.0**, and needs nothing now. The service is 0.59.1 and needs nothing. Android: a new version to install, number 3 below. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
@@ -28,10 +28,7 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 79ec05b2 && /
 ```
     - **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me. Do not uninstall Gofrado: that deletes what the Pixel holds
     - Nothing to try. Use it, and tell me what annoys you
-- [ ] **4. On the MacBook** (2 min). The new files stand in its folder since 23:35. The Command Centre shows all three Claude workers on Linux, stops telling you to merge, and its forecast shows 24 hours and 3 days; `chen` refuses a piece I hold. Is its page full afterwards? If it is ever empty: `sh install.sh --plain` in its folder, and tell me:
-```
-chen update
-```
+- [ ] **4. On the MacBook, when you next sit there** (10 seconds): the Command Centre draws in red only the stops that are still open. The files stand in its folder:
 ```
 chen cc
 ```
