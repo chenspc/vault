@@ -20,7 +20,7 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
     - **26 December, 02:48: you made `removed` with a captured word, so all five are there**
     - **Claude lead, 26 December, 02:33: `removed` is missing for you.** It is made only when a removal is sent to iCloud, so a missing one is no fault. Add it by hand: Development, Schema, Record Types, `SpaceEntry`, the add button beside the fields; name `removed` (small letters), type **Date/Time**, not an encrypted one; Save. No index is needed
     - With Dropbox in "Keep in step", the whole of step 2 can be left out, "Deploy" too
-- [ ] "Deploy Schema Changes" to Production. This cannot be undone: from then on fields can be added there, never taken away
+- [x] "Deploy Schema Changes" to Production. This cannot be undone: from then on fields can be added there, never taken away
 
 
 ## 3. App Store Connect (5 min)
