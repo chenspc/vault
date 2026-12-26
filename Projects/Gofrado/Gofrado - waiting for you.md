@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date, the whole note: 26 December 2026, 00:45 UTC, by the Claude lead==
+==Last brought up to date, the whole note: 26 December 2026, 01:55 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has the newest app, **0.75.0**, and needs nothing now. The service is 0.59.1 and needs nothing. Android: a new version to install, number 3 below. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
+**Where things are:** your iPhone has **0.75.0**, and needs nothing now. 0.76.0 is finished and passed by both checkers (number 5 below: I suggest you skip it and install 0.77.0 instead). The service is 0.59.1 and needs nothing. Android: a new version to install, number 3 below. The Linux machine is done, nothing more to do there. Run 34 is open until 23:00 on 27 December.
 
 ## Three cares, until I say they are mended
 
@@ -28,14 +28,21 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 79ec05b2 && /
 ```
     - **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me. Do not uninstall Gofrado: that deletes what the Pixel holds
     - Nothing to try. Use it, and tell me what annoys you
-- [ ] **4. TestFlight** (30 min, once, when the next install is ready). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
+- [ ] **4. TestFlight** (30 min, once, with 0.77.0). Worth it because it ends the seven minutes in Xcode at every version: [[Gofrado - TestFlight, your steps 25 December 2026]]
 
 ## What comes to you next (nothing to do yet)
 
-- **0.76.0, your next install:** with your Mac set up, all five tabs are the pages you know, and the choice between "On my Mac" and "On this iPhone" is gone. Perhaps tomorrow morning. Until then use 0.75.0 in "On my Mac" as always
-- **After it, in this order:** your changes safe while devices sync (the first care above); then your pages on the phone's own data, so that they work with no Mac
+- **0.77.0, the one I suggest you install next, perhaps later this morning.** It holds 0.76.0 and what matters more: a change of yours can no longer be replaced by an older copy while your devices sync (the first care above). Also "Kept for later" on Home, and Captured in four kinds
+- [ ] **5. 0.76.0, only if you want it now** (7 min in Xcode). On your iPhone you would see little of it: with your Mac set up your pages stay as they are in 0.75.0, and the choice between "On my Mac" and "On this iPhone" is gone. What you made in "On this iPhone" stays on the phone, but is not shown while your Mac is set up. A robot and both checkers tried it; there is nothing for you to try
+    - [ ] On the iPhone first: Settings, "Export everything", save it to Files
+    - [ ] On the MacBook:
+```
+cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
+```
+    - [ ] It says `4531208 Merge pull request #12 from gofrado/piece/N-307-fix-2`. (If it names a later one, 0.77.0 is out, and you install that: better still)
+    - [ ] In Xcode, Run on your iPhone. At the foot of Settings: "Gofrado 0.76.0 (7600)"
+- **After that:** your pages on the phone's own data, so that they work with no Mac
 - **"Scan the cover" with one tap, read by Claude** (your yes of 19:45): in the first of these versions it is ready for
-- **Everything nice to have is held** until 0.76.0 is out (your word of 20:54)
 - **The camera try on your Pixel is no longer asked of you.** A robot measures the two readers of print on photographed pages. I bring you the figures, and one question if something is left for you to choose
 - **After those:** the cares above taken away, on both phones
 
