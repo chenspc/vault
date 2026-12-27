@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 16:30 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 17:10 UTC, by the Claude lead==
 
 **Where things are:** 0.79.0 is on TestFlight: the iPad today, the iPhone (0.75.0) tomorrow (step 1). Your Pixel has 0.6.1, and 0.7.1 is ready for it (step 2). The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -25,6 +25,10 @@
 cd ~/Code/android-try && git fetch origin && git checkout --detach ec40d516 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
     - It goes over 0.6.1 and keeps everything. **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me; never uninstall Gofrado
+
+## To look at
+
+- [ ] **13. The four answer buttons, in the nine themes (2 min):** the picture `four-answer-buttons.jpg` is in the lead's chat, 27 December 17:10. Two choices: **(1)** the calm way or the bolder way, for the eight themes that are new to you; I suggest calm. **(2)** Gofrado, your default: leave its buttons as your phones have them now, or take the calm ones too
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
