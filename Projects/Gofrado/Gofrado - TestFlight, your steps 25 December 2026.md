@@ -34,13 +34,13 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 (The steps by hand, kept in case the one line fails. The commit to look for is then in my message.)
 
-- [ ] On the MacBook:
+- [x] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says the commit named in my message
-- [ ] Xcode, the destination "Any iOS Device", then Product, Archive
-- [ ] In the Organizer, the newest of the two archives: Distribute App, **"TestFlight Internal Only"**
+- [x] It says the commit named in my message
+- [x] Xcode, the destination "Any iOS Device", then Product, Archive
+- [x] In the Organizer, the newest of the two archives: Distribute App, **"TestFlight Internal Only"**
 - [ ] Apple asks which encryption the app uses. **That answer is yours, not mine.** What is true of Gofrado: it has no cipher and no encryption library of its own. It uses the system's HTTPS, the system's keychain, the system's SHA-256 and SHA-1 (for signs and ids), and iCloud's own encrypted fields. If you are unsure how Apple's question reads for that, leave it and we look at its words together
 - [ ] Wait for Apple's email that the build is ready (often some minutes; a guess)
 
