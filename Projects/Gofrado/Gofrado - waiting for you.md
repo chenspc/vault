@@ -33,7 +33,7 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 9352e182 && /
 ```
     - New: ten themes (Settings, Look, "Theme"), your bookcases to look at, streaks of your own, articles in the Library with their notes, "Change the word" on a card, the settings of a sitting under its gear, thoughts shared as Markdown. Nothing half typed is lost when the app is closed
 
-- [ ] **11. Seven small questions, with drawings (5 min):** https://claude.ai/artifact/GrmYRfEGXXdeDAQCDa1rpK . Each shows a page today and as proposed, with my suggestion. "Yes to all" is a full answer; or "all but 1". They are for the pieces after 0.77.0 that make your pages work without the Mac, so nothing waits before this evening
+- [x] **11. Seven small questions:** answered, 27 December 02:35 (answer 615). One line is still open: the three things in Capture (question 5), as drawn
 
 - [ ] **12. One rulebook (one yes; no hurry).** You asked where it stands: the paper is written and Google checked it. It found 25 places where an old file says something else than your newer answers; for example, one still lets a Claude session clear what Claude built. **May I bring the old files in line with your answers, so that each rule stands in one place?** No rule of yours changes. Every edit is checked by Google first, and anything that is a real choice comes to you as its own question
 
