@@ -21,7 +21,7 @@
     - If you keep in step by iCloud, the two do not see each other's changes until both come from TestFlight: Apple keeps a separate database for it, which fills again by itself
 - [ ] **12. One question from the new shape (1 min):** when you go on by "Next page", may Gofrado take the page number it reads in the photo by itself, shown, one tap to change it? Until now it is only offered. Yes saves a tap a page, and gives "What you kept" more page numbers to stand on. I suggest yes
 
-- [ ] **2. Two lines from yesterday (3 min).** Tick it if you have done them:
+- [x] **2. Two lines from yesterday (3 min).** Tick it if you have done them:
     - `chen cc` (the new Command Centre; after `chen update`)
     - `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
