@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 05:05 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 05:35 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has **0.75.0; 0.78.1 comes next (step 4),** your Pixel has 0.6.1, and the service is 0.59.1. Run 34 goes on until the end of 3 January.
 
@@ -17,7 +17,7 @@
 
 - [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
 
-- [ ] **4. 0.78.1 to TestFlight: not yet, I tell you in the chat.** Apple answered 0.78.0 at 04:12: four descriptions in Shortcuts may not name the Mac. They are rewritten; 0.78.1 is checked during the night. Then once more: `cd ~/Code/Duo && git checkout main && git pull --ff-only`, `chen update`, `chen testflight`. The iPad first, the iPhone a day later; install over what is there, never delete the app first
+- [ ] **4. 0.78.1 to TestFlight: ready since 05:30 (about 15 min).** First export everything on both devices. Then on the MacBook: `cd ~/Code/Duo && git checkout main && git pull --ff-only`, `chen update`, `chen testflight`. After Apple's email: the iPad first, the iPhone a day later; install over what is there, never delete the app first
 
 
 - [ ] **6. On your MacBook, two lines (3 min):**

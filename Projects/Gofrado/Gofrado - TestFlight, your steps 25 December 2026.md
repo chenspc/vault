@@ -30,7 +30,7 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 4. The build goes up (10 min; again for each later version)
 
-**Changed, 27 December, 01:00: please do not send 0.77.0 again if it is not up already; 0.78.0 takes its place later on Sunday.** It holds all of 0.77.0, and a mended fault of the sync. I tell you in the chat when it is ready, and it is then one line, `chen testflight`, instead of the steps below. If 0.77.0 did get through, that is fine: 0.78.0 goes over it.
+**Changed, 27 December, 05:30: Apple refused 0.78.0 over four words in Shortcuts. 0.78.1 is ready and takes its place;** it holds all of 0.77.0 and 0.78.0. One line, `chen testflight`, instead of the steps below.
 
 (The steps by hand, kept in case the one line fails. The commit to look for is then in my message.)
 
