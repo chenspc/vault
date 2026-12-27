@@ -30,10 +30,17 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 4. The build goes up (10 min; again for each later version)
 
-**Wait here until I say that 0.77.0 is ready** (26 December, 02:55: steps 1 to 3 are done). The folder and the commit below are then the new ones.
+**Changed, 27 December, 05:30: Apple refused 0.78.0 over four words in Shortcuts. 0.78.1 is ready and takes its place;** it holds all of 0.77.0 and 0.78.0. One line, `chen testflight`, instead of the steps below.
 
-- [ ] On the MacBook, in the folder `~/Code/Duo` at `01155a5`: Xcode, the destination "Any iOS Device", then Product, Archive
-- [ ] In the Organizer: Distribute App, **"TestFlight Internal Only"**
+(The steps by hand, kept in case the one line fails. The commit to look for is then in my message.)
+
+- [x] On the MacBook:
+```
+cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
+```
+- [x] It says the commit named in my message
+- [x] Xcode, the destination "Any iOS Device", then Product, Archive
+- [x] In the Organizer, the newest of the two archives: Distribute App, **"TestFlight Internal Only"**
 - [ ] Apple asks which encryption the app uses. **That answer is yours, not mine.** What is true of Gofrado: it has no cipher and no encryption library of its own. It uses the system's HTTPS, the system's keychain, the system's SHA-256 and SHA-1 (for signs and ids), and iCloud's own encrypted fields. If you are unsure how Apple's question reads for that, leave it and we look at its words together
 - [ ] Wait for Apple's email that the build is ready (often some minutes; a guess)
 

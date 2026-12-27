@@ -3,14 +3,14 @@
 
 **Kept by the Claude lead.** The iPhone's list: [[Gofrado - the features and where each stands 6 December 2026|Gofrado: the features and where each stands (6 December 2026)]]. Every note: [[Gofrado - all the notes|Gofrado: all the notes]]. What is open on your side: [[Gofrado - waiting for you|Gofrado: waiting for you]].
 
-==Last brought up to date: 26 December 2026==, by the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Android's `main` is `590826d0`, version 0.4.0 (26 December 2026, 06:15 UTC), ready to install; your Pixel 10 has `3d14fef3`, by your tick. The app has five tabs (Capture, Home, Library, Notes, Review) and one set of pages. The only permission it asks for is the internet.
+==Last brought up to date: 26 December 2026==, by the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Android's `main` is `9352e182`, version 0.6.0 (26 December 2026, 18:02 UTC), ready to install; your Pixel 10 has `3d14fef3`, by your tick. The app has five tabs (Capture, Home, Library, Notes, Review) and one set of pages. The only permission it asks for is the internet.
 
 ## How to read it
 
 | Word | What it means here |
 |---|---|
 | **On your Pixel** | In `3d14fef3`, which you installed, and there on a screen or at work behind one |
-| **On main, to install** | In a newer `main` than the one on your Pixel (what 0.4.0 brought on 26 December) |
+| **On main, to install** | In a newer `main` than the one on your Pixel (what 0.4.0, 0.5.0 and 0.6.0 brought on 26 December) |
 | **Built, being checked** | Built, but not in `3d14fef3`: its check, a mend or its joining is still to come |
 | **Being built** | Partly built; the rest is under way |
 | **Queued** | Its brief is written and waits its turn (nothing stands here today) |
@@ -68,11 +68,13 @@
 | A book's notes: its words, yours, and the place | On your Pixel | A-459 and its fix 1, A-466 |
 | "Share these notes": a book's notes as one file | On your Pixel | A-488 |
 | A removed book stays 30 days in "Recently Deleted", then in "Hidden books" | On your Pixel | A-421, A-481 |
-| Articles listed in the Library, with notes of their own | Not on Android yet | A-461, A-488 |
+| Articles listed in the Library, with notes of their own | On main, to install | A-566 |
 | Look a book up in Open Library | Not on Android yet: its rules are in the code, no page uses them | A-305, A-306, A-307, A-334, A-408 |
 | Scan a book's barcode | Not on Android yet: its rules are in the code, there is no camera | A-318, A-319 |
 | Scan a book's cover, read by Claude | Planned, later: after the choice of reader | A-321 |
-| Your bookcases and your own line of shelves | Not on Android yet: what your other devices send is kept, no page shows it | A-533, A-535 |
+| Your bookcases, to look at ("Your bookcases" in the Library) | On main, to install | A-569 |
+| Your own line of shelves, and bookcases changed on the Pixel | Not on Android yet: what your other devices send is kept | A-533, A-535 |
+| Ten themes (Settings, Look) | On main, to install | A-568 |
 
 ## Review: streaks, cards and progress
 
@@ -84,7 +86,8 @@
 | Decks of your own, and studying one alone | On your Pixel | A-404, A-474 and its fix 1 |
 | Keys on a keyboard: Space shows the answer, 1 to 4 grade it | On your Pixel | A-471 |
 | Reading, words and review streaks, each with a map of the year, and totals | On your Pixel | A-61-fix-1, A-63, A-74, A-409 |
-| Streaks of your own, ticked by hand | Not on Android yet: the page is drawn, but nothing keeps them and Review does not show it | A-507, A-509 |
+| Streaks of your own, ticked by hand (not on Home yet) | On main, to install | A-563 |
+| A sitting's own settings, under its gear | On main, to install | A-565 |
 | The review's settings: where the buttons sit, the order of the cards, "Clear and Send" | Not on Android yet: drawn, not joined to the sitting | A-310, A-315 |
 | The Exercise streak | Not on Android yet | |
 | One card for all of a word's meanings, each with its own dates | Planned, later: the iPhone first | |
@@ -103,7 +106,7 @@
 | One word, one card: a new sentence is added to the card you have | On your Pixel | A-480, A-482, A-483 and its fixes 1 to 6 |
 | A card and its place in its deck are saved in one step, and a card with a meaning is in Review | On your Pixel | A-522, A-558 and its fixes 1 to 2 |
 | "Change the word" after it was captured | On your Pixel | A-505 |
-| "Change the word" from the card itself | Not on Android yet | A-505 |
+| "Change the word" from the card itself | On main, to install | A-564 |
 | Gofrado asks before a card loses its last sentence | On your Pixel | A-505, A-552 |
 | "Cards that may be one": Join, Not the same, Undo | On your Pixel | A-484, A-552 |
 
@@ -114,7 +117,7 @@
 | Your thoughts under their days, with their times | On your Pixel | A-10-fix-1, A-76 |
 | Your words, book by book | On your Pixel | A-308 and its fix 1, A-448-fix-1 |
 | One search over thoughts and words | On your Pixel | A-344 |
-| All your thoughts shared as Markdown | Not on Android yet: its file is written in the code, no page has the button | A-200, A-314 |
+| All your thoughts shared as Markdown | On main, to install | A-564 |
 
 ## Sync and the shared folder
 
