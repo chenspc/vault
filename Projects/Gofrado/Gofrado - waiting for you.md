@@ -44,7 +44,7 @@
 
 ## What comes to you next (nothing to do yet)
 
-- **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first. **Not before 29 December, evening:** a second reading found 15 faults, now being mended, and Google's check waits for its week
+- **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first. **Not before 29 December, evening:** the faults that three readings found are mended and it is on `main` since 27 December, 23:25; Google's check, when its week begins again, comes before your Pixel
 - **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right. **The same evening at the earliest:** 22 faults found by a second reading; the ones new in it are mended first
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
