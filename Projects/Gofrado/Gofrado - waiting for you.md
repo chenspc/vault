@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 02:24 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 04:12 UTC, by the Claude lead==
 
-**Where things are:** a few short steps, below; nothing is held up by them. Your iPhone has **0.75.0**, **0.78.0 comes next, on Sunday (step 4),** and your Pixel `3d14fef3` by your tick; Android 0.6.0 is ready for it (step 10). The service is 0.59.1. Run 34 goes on until the end of 3 January.
+**Where things are:** your iPhone has **0.75.0; 0.78.0 is with Apple,** your Pixel has 0.6.1, and the service is 0.59.1. Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
-- **Until 0.77.0 is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
+- **Until 0.78.0 is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
@@ -17,7 +17,8 @@
 
 - [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
 
-- [ ] **4. 0.78.0 to TestFlight: not yet, later on Sunday (one line, `chen testflight`).** If 0.77.0 is not up already, leave it: 0.78.0 holds all of it, with its icon and a mended fault of the sync. **Until then,** if something from another device seems missing, close Gofrado fully and open it again. The iPad first, the iPhone a day later. First step 6, which brings `chen testflight` to your MacBook
+- [ ] **4. 0.78.0 from TestFlight: it was sent, 27 December 04:08.** When Apple's email comes: answer its question on encryption if it asks (yours), then the iPad first, the iPhone a day later. Install over what is there, never delete the app first
+
 
 - [ ] **6. On your MacBook, two lines (3 min):**
     - The new Command Centre, now also with "How the leads are doing" on its Leads page: `chen update && chen cc`
@@ -27,11 +28,8 @@
 
 - [x] **9. The rules file:** no answer needed. Your answer 481 already allows it; I should not have asked
 
-- [ ] **10. Android 0.6.1 on your Pixel (5 min; the Pixel on its cable, on the Linux machine as before).** One install: 0.4.0 to 0.6.1 together. It goes over what is there and keeps everything; never remove the old one first. First, Settings, "Export everything".
-```
-cd ~/Code/android-try && git fetch origin && git checkout --detach 1fcc3ffd && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
-```
-    - New since 0.3.0: ten themes (Settings, Look, "Theme"), your bookcases and your own line of shelves, streaks of your own, articles with their notes, "Change the word" on a card, a reading reminder, Explain before a word is captured, the new icon
+- [x] **10. Android 0.6.1 on your Pixel:** done, 27 December 03:15. Two things of yours are being mended: the empty bookcases, and the reminder that did not say why it was skipped
+
 
 - [x] **11. Seven small questions:** answered, 27 December 02:35 (answer 615). One line is still open: the three things in Capture (question 5), as drawn
 
@@ -45,13 +43,13 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 1fcc3ffd && /
 
 - [ ] **16. A new lead chat, by your hand (1 min).** The chat that should have opened by itself at 15:06 had not begun by 15:39. Open a new chat in the project and paste the five lines from [[Gofrado - the lead chat made light 26 December 2026]]. If the other one has begun by then, the second sees its name in the hand-over file and changes nothing
 
-- [ ] **17. The test robot on the Studio (10 min, by day, no hurry).** Merged at 23:15 on your yes. Three steps: [[Gofrado - the test robot, your steps 27 December 2026]]
+- [x] **17. The test robot on the Studio:** in place, 27 December 04:05
+
 
 - [x] **18 and 19. The seven pictures:** all good, 27 December 02:37
 
 ## What comes to you next (nothing to do yet)
 
-- **0.78.0, on Sunday,** once both checks have passed: `chen testflight`. I tell you in the chat
 - **The Mac's service 0.60.0 is on GitHub, not yet for you.** It gives the phone more of what the Mac holds, and the app that can read it comes some days later. **Please do not install the service until I send the steps**
 
 - **0.77.0 is ready (14:52).** It is your next install; please leave 0.76.0 out
