@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 15:05 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 16:05 UTC, by the Claude lead==
 
 **Where things are:** your iPad has 0.78.1 from TestFlight, and 0.79.0 is ready (step 1); your iPhone has 0.75.0 until tomorrow. Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -25,7 +25,7 @@
 
 ## To look at
 
-- [ ] **11. Eight pictures of Android 0.7.1 (1 min):** the sheet is in the lead's chat, 27 December 12:33. An article removed, a thought removed with Undo, the orders of All books, a book put right, the icon held, "1 more" under a long meaning. "All good" is a full answer
+- [ ] **11. Eight pictures of Android 0.7.1 (1 min):** the sheet is in the lead's chat, 27 December 12:33. "All good" merges 0.7.1 and brings your one line for the Pixel. An article removed, a thought removed with Undo, the orders of All books, a book put right, the icon held, "1 more" under a long meaning. "All good" is a full answer
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
@@ -44,7 +44,7 @@
 
 ## What comes to you next (nothing to do yet)
 
-- **Android 0.7.0 and 0.7.1 for your Pixel, in one install:** I send the line when 0.7.1 has passed Google's check (seven small mends are being made) and your look at step 11. Please leave 0.7.0 alone until then
+- **Android 0.7.0 and 0.7.1 for your Pixel, in one install:** I send the line as soon as you have looked at step 11; Google has passed 0.7.1. Please leave 0.7.0 alone until then
 - **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
