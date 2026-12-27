@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 18:45 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 18:50 UTC, by the Claude lead==
 
 **Where things are:** 0.79.0 is with Apple; then the iPad, and the iPhone (0.75.0) a day after it (step 1). Your Pixel has 0.7.1. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -38,6 +38,12 @@
     - What it brings: a title you correct in an article stays corrected; the phone can be given every book your Mac holds; pages logged late are counted on their own day (the last two are used by the next versions of the app)
 
 ## No hurry
+
+- [ ] **14. Book covers, drawn (5 min):** the picture `book-covers.jpg` is in the lead's chat, 27 December 18:50. Four answers, a letter each; I suggest A to all four:
+    - **(1)** A picture AI that repaints a photo: A not now, or B with your own key
+    - **(2)** Where a cover's reference is kept: A in a small record beside the book, or B in the book's own record. A is safer: with B, filling many covers could undo stars you gave on another device
+    - **(3)** Your own cover photos: A go to your other devices, or B stay where they were taken
+    - **(4)** The "Reading" shelf in the Library: A covers facing out, or B spines
 
 - [ ] **10. A new lead chat, by your hand (1 min).** Not today: tell me when you would like it, and I will say when the moment is quiet. The five lines are in [[Gofrado - the lead chat made light 26 December 2026]]
 
