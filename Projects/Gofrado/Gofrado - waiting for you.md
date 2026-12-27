@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 14:12 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 15:05 UTC, by the Claude lead==
 
 **Where things are:** your iPad has 0.78.1 from TestFlight, and 0.79.0 is ready (step 1); your iPhone has 0.75.0 until tomorrow. Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -21,7 +21,7 @@
     - **The iPad today:** first look that your things are all there in 0.78.1 (Library, Captured, Streaks, Notes) and "Export everything"; then TestFlight, Update
     - **The iPhone tomorrow, straight to 0.79.0:** "Export everything", then TestFlight, Install, **over** the one that is there. Never delete the app first
     - If you keep in step by iCloud, the two do not see each other's changes until both come from TestFlight: Apple keeps a separate database for it, which fills again by itself
-- [ ] **2. One line on your MacBook, when I say so:** Google's checks get ninety minutes in place of forty (your word, 13:26). It is in its check; then `chen update && chen pollers`
+- [ ] **2. One line on your MacBook (1 min), ready now:** `chen update && chen pollers` (yes to its question). Google's checks then have ninety minutes. A lane that is busy says "not moved": that is fine for Claude's; if it says so of agy's on Linux, once more later
 
 ## To look at
 
