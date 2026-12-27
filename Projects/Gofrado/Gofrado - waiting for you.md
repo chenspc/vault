@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 18:30 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 18:45 UTC, by the Claude lead==
 
 **Where things are:** 0.79.0 is with Apple; then the iPad, and the iPhone (0.75.0) a day after it (step 1). Your Pixel has 0.7.1. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -19,6 +19,8 @@
 - [x] **0.78.1 on the iPad, from TestFlight:** done, 27 December 13:11. Apple's question about encryption is answered by you, and from 0.79.0 the app answers it itself (answer 621)
 - [x] **The MacBook's line for the ninety minutes:** done, 27 December 16:20
 - [x] **0.79.0 sent to Apple** from Xcode's Organizer, 27 December 18:24 (your message). When Apple's email comes, or TestFlight shows 0.79.0, step 1
+**28 December asks nothing of you.** The iPad when it suits you; the iPhone a day after it; the service after both. All of it can wait until the 29th or later.
+
 - [ ] **1. The iPad today, the iPhone tomorrow (5 min each).** The iPad: "Export everything", then TestFlight, Update, and look that your things are all there. The iPhone tomorrow, straight to 0.79.0: "Export everything", then TestFlight, Install, **over** the one that is there. Never delete the app first
     - If you keep in step by iCloud, the two do not see each other's changes until both come from TestFlight: Apple keeps a separate database for it, which fills again by itself
 - [x] **Android 0.7.1 on the Pixel:** done, 27 December 18:25
