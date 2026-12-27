@@ -16,7 +16,7 @@ Claude's allowance is double until then. About every second day a version, each 
 
 - [ ] **Sunday 27 December, 0.78.1:** the repairs from your own use; the first one through TestFlight (Apple refused 0.78.0 over four words)
 - [ ] **Monday 28 December, by day, Android 0.7.0 for the Pixel:** cards by meaning, three ways to be asked, highlights of any length, the bookcases with their books, the reminder that says why it stays away
-- [ ] **Monday 28 December, in the evening, or Tuesday 29, 0.79.0:** your streaks and words with no Mac; the Library shown when the Mac is away; the ten themes, if you say yes to them
+- [ ] **Monday 28 December, in the evening, or Tuesday 29, 0.79.0:** your streaks and words with no Mac; the Library shown when the Mac is away
 - [ ] **Thursday 31 December, 0.80.0:** your Library on the phone's own data, with one update of the Mac's service
 - [ ] **Saturday 2 January, 0.81.0:** cards by meaning, to try; sharing from any app; what is ready of the list below
 - [ ] **Sunday 3 January, 0.82.0:** repairs alone, nothing new from Saturday noon on. **This is the version you then live with**
@@ -36,7 +36,7 @@ Claude's allowance is double until then. About every second day a version, each 
 
 - [ ] Share from any app into Gofrado (then five minutes of yours in Xcode)
 - [ ] Report a fault from the app, with a picture
-- [ ] The ten themes: drawn, measured and on the Pixel; the iPhone's pages are not built yet
+- [ ] Themes on the iPhone: the page and the change at a tap are built; a new set that differs more is being drawn for you to choose from
 - [ ] Review by keys, on the iPad and the Mac
 - [ ] The same book again, and the page number read from the photo
 - [ ] Getting an earlier space back after "Start afresh"

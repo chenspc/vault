@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 04:12 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 05:05 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has **0.75.0; 0.78.1 comes next (step 4),** your Pixel has 0.6.1, and the service is 0.59.1. Run 34 goes on until the end of 3 January.
 
@@ -33,9 +33,9 @@
 
 - [x] **11. Seven small questions:** answered, 27 December 02:35 (answer 615). One line is still open: the three things in Capture (question 5), as drawn
 
-- [ ] **12. One rulebook (one yes; no hurry).** You asked where it stands: the paper is written and Google checked it. It found 25 places where an old file says something else than your newer answers; for example, one still lets a Claude session clear what Claude built. **May I bring the old files in line with your answers, so that each rule stands in one place?** No rule of yours changes. Every edit is checked by Google first, and anything that is a real choice comes to you as its own question
+- [x] **12 and 13. One rulebook, and the darker thin line:** your yes to both, 27 December 04:55
 
-- [ ] **13. One question about a thin line (1 min; your yes of 18:01 to the themes on the Pixel stands):** https://claude.ai/artifact/RqAGGQyGmj557L8ickmiHC . The question: may the line between rows be a little darker by day? I suggest yes. And say if one of the ten looks wrong to you; Moss changed most since its first version. They reach the Pixel first, in 0.6.0, then the iPhone
+- [x] **The Pixel's two pictures** (three ways to be asked; the bookcases and the reminder): your yes, 27 December 04:55. New themes that differ more are being drawn; the picture comes to you
 
 - [ ] **14. One new page to look at (1 min):** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "Keep in step" on the iPhone; you have said yes to the other two, the Pixel's. "All good" is a full answer; each goes in only after you have seen it
 
