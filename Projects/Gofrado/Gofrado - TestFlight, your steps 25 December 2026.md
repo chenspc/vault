@@ -30,15 +30,15 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 ## 4. The build goes up (10 min; again for each later version)
 
-**0.77.0 is ready once more, now with its icon** (26 December, 20:12): both checks passed this very version, and it is on `main`. Before you begin: "Export everything" on the iPhone and the iPad, off the device, if you have not done it today.
+**Changed, 27 December, 01:00: please do not send 0.77.0 again if it is not up already; 0.78.0 takes its place later on Sunday.** It holds all of 0.77.0, and a mended fault of the sync. I tell you in the chat when it is ready, and it is then one line, `chen testflight`, instead of the steps below. If 0.77.0 did get through, that is fine: 0.78.0 goes over it.
 
-(The first try, 17:42, did not get through: the app had no icon and no sentence for Apple about writing to Health. Our mistake. Its archive in the Organizer is the old one; leave it.)
+(The steps by hand, kept in case the one line fails. The commit to look for is then in my message.)
 
 - [ ] On the MacBook:
 ```
 cd ~/Code/Duo && git checkout main && git pull --ff-only && git log --oneline -1
 ```
-- [ ] It says `2c6e15d Merge pull request #14 from gofrado/piece/N-332`
+- [ ] It says the commit named in my message
 - [ ] Xcode, the destination "Any iOS Device", then Product, Archive
 - [ ] In the Organizer, the newest of the two archives: Distribute App, **"TestFlight Internal Only"**
 - [ ] Apple asks which encryption the app uses. **That answer is yours, not mine.** What is true of Gofrado: it has no cipher and no encryption library of its own. It uses the system's HTTPS, the system's keychain, the system's SHA-256 and SHA-1 (for signs and ids), and iCloud's own encrypted fields. If you are unsure how Apple's question reads for that, leave it and we look at its words together
