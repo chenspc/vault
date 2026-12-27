@@ -5,11 +5,11 @@
 
 ==Last brought up to date: 27 December 2026, 04:12 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has **0.75.0; 0.78.0 is with Apple,** your Pixel has 0.6.1, and the service is 0.59.1. Run 34 goes on until the end of 3 January.
+**Where things are:** your iPhone has **0.75.0; 0.78.1 comes next (step 4),** your Pixel has 0.6.1, and the service is 0.59.1. Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
-- **Until 0.78.0 is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
+- **Until 0.78.1 is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
@@ -17,7 +17,7 @@
 
 - [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
 
-- [ ] **4. 0.78.0 from TestFlight: it was sent, 27 December 04:08.** When Apple's email comes: answer its question on encryption if it asks (yours), then the iPad first, the iPhone a day later. Install over what is there, never delete the app first
+- [ ] **4. 0.78.1 to TestFlight: not yet, I tell you in the chat.** Apple answered 0.78.0 at 04:12: four descriptions in Shortcuts may not name the Mac. They are rewritten; 0.78.1 is checked during the night. Then once more: `cd ~/Code/Duo && git checkout main && git pull --ff-only`, `chen update`, `chen testflight`. The iPad first, the iPhone a day later; install over what is there, never delete the app first
 
 
 - [ ] **6. On your MacBook, two lines (3 min):**
