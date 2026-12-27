@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 12:52 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 13:02 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready in TestFlight (step 1). Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -30,9 +30,8 @@
 
 Each page gathers your choice in a bar at its foot. Copy it and paste it into the chat.
 
-- [ ] **3. Gofrado, the next shape (10 min): the one that most waits for you.** https://claude.ai/artifact/K8p1nBEAmDXu1ME24pPYj3 . Six questions, with my suggestion at each. Nothing of the new shape is built before your answers. Google's lead differs from me on questions 3 and 5; its own words on the draft before: [[Gofrado - Google's lead on the first bold draft 27 December 2026]]
-    - To try the first draft by hand, if you like: https://claude.ai/artifact/8SodjpTtDCHqHvi2XGJNXR
-- [ ] **4. Fourteen readers, ten small changes (5 min).** https://claude.ai/artifact/1PNXNmcZg7Zx9W1qFe54kH . Yes or no to each, then A, B and C. A is question 6 of the page above: once is enough. The ten are ready to build
+- [x] **3. Gofrado, the next shape:** answered, 27 December 12:55 (answer 620)
+- [ ] **4. Fourteen readers, ten small changes (5 min).** https://claude.ai/artifact/1PNXNmcZg7Zx9W1qFe54kH . Yes or no to each, then B and C; A is answered (English meanings inside both apps). The ten are ready to build
 - [ ] **5. Nine themes for reading (5 to 10 min).** https://claude.ai/artifact/2RrzweUYAis9yYYdVBF4Yk . Keep or leave out, for each
 - [ ] **6. "Keep in step" on the iPhone (1 min).** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "All good" is a full answer
 - [ ] **7. Two questions about your Library with the Mac off (1 min):**
