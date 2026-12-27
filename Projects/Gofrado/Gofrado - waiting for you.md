@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 17:04 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 18:15 UTC, by the Claude lead==
 
 **Where things are:** 0.79.0 is on TestFlight: the iPad today, the iPhone (0.75.0) tomorrow (step 1). Your Pixel has 0.6.1, and 0.7.1 is ready for it (step 2). The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -47,8 +47,8 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ec40d516 && /
 
 ## What comes to you next (nothing to do yet)
 
-- **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first
-- **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right
+- **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first. **Not before 29 December, evening:** a second reading found 15 faults, now being mended, and Google's check waits for its week
+- **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right. **The same evening at the earliest:** 22 faults found by a second reading; the ones new in it are mended first
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
 **Done since 26 December, and taken off this note:** the line on your MacBook, the Studio's disk keeper, the rules file, Android 0.6.1, the seven small questions, one rulebook, the darker thin line, the Pixel's two pictures, "Change the word", the test robot, the seven pictures. **And on 27 December:** the next shape (620), Apple's question (621), the ten small changes, the nine themes, "Keep in step" on the iPhone, the two Library questions, the page number on "Next page", the website, the two MacBook lines (622).
