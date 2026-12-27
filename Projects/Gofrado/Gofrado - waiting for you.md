@@ -5,7 +5,7 @@
 
 ==Last brought up to date: 27 December 2026, 12:20 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready for it (step 1). Your Pixel has 0.6.1; 0.7.0 is in its last check. The service on your Mac is 0.59.1, and 0.61.0 is ready (step 2). Run 34 goes on until the end of 3 January.
+**Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready for it (step 1). Your Pixel has 0.6.1; 0.7.0 is in its last check. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 2). Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
@@ -13,22 +13,13 @@
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
-## At your MacBook (about 25 minutes)
+## At your MacBook (about 20 minutes)
 
 - [ ] **1. 0.78.1 to TestFlight (about 15 min, part of it waiting).** First "Export everything" on the iPad and the iPhone. Then, one line at a time:
     - `cd ~/Code/Duo && git checkout main && git pull --ff-only`
     - `chen update`
     - `chen testflight`
     - After Apple's email: the iPad first, the iPhone a day later. Install over what is there; never delete the app first
-
-- [ ] **2. The Mac's service 0.61.0 (about 5 min).** One line at a time, each only if the one before went well:
-    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
-        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
-    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
-        - It must print `0`. If it prints anything else, stop and tell me
-    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.61.0 && cp -Rp state state-before-0.61.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
-        - It ends with "Done. duo-service 0.61.0 now starts at login"
-    - What it brings: a title you correct in an article stays corrected; the phone can be given every book your Mac holds; pages logged late are counted on their own day (the last two are used by the next versions of the app)
 
 - [ ] **3. Two lines from yesterday (3 min).** Tick it if you have done them:
     - `chen cc` (the new Command Centre; after `chen update` in step 1)
@@ -47,6 +38,17 @@ Each page gathers your choice in a bar at its foot. Copy it and paste it into th
     - (1) May a book in your data get three new optional fields: how its pages are numbered, that it stays on its shelf while you read it, and when each thing about it was last changed? Nothing existing is changed. I suggest yes
     - (2) Your Mac can follow the phone's Library only through Dropbox or Google Drive. If you use iCloud, or nothing: may your Library still move over to the phone, with the Mac's own then staying as it was? I suggest yes
 - [ ] **9. The website's Home says what leaves the device (3 min).** https://github.com/gofrado/site/pull/2 . Google's lead has read each sentence against the code. It names iPhone alone, and Google Drive although its sign-in is still in testing. If you agree with both, "Ready for review" and then "Merge": that publishes it
+
+## Once the iPhone and the iPad both have 0.78.1 (tomorrow, most likely)
+
+- [ ] **2. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone has now, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.61.0 && cp -Rp state state-before-0.61.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.61.0 now starts at login"
+    - What it brings: a title you correct in an article stays corrected; the phone can be given every book your Mac holds; pages logged late are counted on their own day (the last two are used by the next versions of the app)
 
 ## No hurry
 
