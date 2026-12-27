@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 12:33 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 12:52 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready for it (step 1). Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
+**Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready in TestFlight (step 1). Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
@@ -13,16 +13,17 @@
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
-## At your MacBook (about 20 minutes)
+## The new version, and your MacBook (about 15 minutes)
 
-- [ ] **1. 0.78.1 to TestFlight (about 15 min, part of it waiting).** First "Export everything" on the iPad and the iPhone. Then, one line at a time:
-    - `cd ~/Code/Duo && git checkout main && git pull --ff-only`
-    - `chen update`
-    - `chen testflight`
-    - After Apple's email: the iPad first, the iPhone a day later. Install over what is there; never delete the app first
+- [x] **0.78.1 sent to Apple:** ready there, 27 December 12:49 (your message)
+- [ ] **1. 0.78.1 on the iPad today, on the iPhone tomorrow (about 10 min).** The Mac is not needed
+    - App Store Connect, Gofrado, TestFlight, build 7801. If it says "Missing Compliance", Apple's question about encryption is yours to answer; what is true of Gofrado stands in step 4 of [[Gofrado - TestFlight, your steps 25 December 2026]]. Then see that your internal group has the build; if not, add it there
+    - On the iPad: "Export everything" if you have not yet; then the TestFlight app, Gofrado, Install, **over** the one that is there. Never delete the app first
+    - Look: your things are all there. A day later, the same on the iPhone
+    - If you keep in step by iCloud, the two do not see each other's changes until both come from TestFlight: Apple keeps a separate database for it, which fills again by itself
 
 - [ ] **2. Two lines from yesterday (3 min).** Tick it if you have done them:
-    - `chen cc` (the new Command Centre; after `chen update` in step 1)
+    - `chen cc` (the new Command Centre; after `chen update`)
     - `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
 ## To look at and choose, on any screen
