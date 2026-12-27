@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 12:45 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 12:33 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready for it (step 1). Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -39,7 +39,7 @@ Each page gathers your choice in a bar at its foot. Copy it and paste it into th
     - (2) Your Mac can follow the phone's Library only through Dropbox or Google Drive. If you use iCloud, or nothing: may your Library still move over to the phone, with the Mac's own then staying as it was? I suggest yes
 - [ ] **8. The website's Home says what leaves the device (3 min).** https://github.com/gofrado/site/pull/2 . Google's lead has read each sentence against the code. It names iPhone alone, and Google Drive although its sign-in is still in testing. If you agree with both, "Ready for review" and then "Merge": that publishes it
 
-- [ ] **11. Eight pictures of Android 0.7.1 (1 min):** the sheet is in the lead's chat, 27 December 12:45. An article removed, a thought removed with Undo, the orders of All books, a book put right, the icon held, "1 more" under a long meaning. "All good" is a full answer
+- [ ] **11. Eight pictures of Android 0.7.1 (1 min):** the sheet is in the lead's chat, 27 December 12:33. An article removed, a thought removed with Undo, the orders of All books, a book put right, the icon held, "1 more" under a long meaning. "All good" is a full answer
 
 ## Once the iPhone and the iPad both have 0.78.1 (tomorrow, most likely)
 
