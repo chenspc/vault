@@ -27,11 +27,11 @@
 
 - [x] **9. The rules file:** no answer needed. Your answer 481 already allows it; I should not have asked
 
-- [ ] **10. Android 0.6.0 on your Pixel, when it suits you (5 min; the Pixel on its cable, on the Linux machine as before).** One install instead of three: 0.4.0, 0.5.0 and 0.6.0 together. It goes over what is there and keeps everything; never remove the old one first. First, Settings, "Export everything".
+- [ ] **10. Android 0.6.1 on your Pixel (5 min; the Pixel on its cable, on the Linux machine as before).** One install: 0.4.0 to 0.6.1 together. It goes over what is there and keeps everything; never remove the old one first. First, Settings, "Export everything".
 ```
-cd ~/Code/android-try && git fetch origin && git checkout --detach 9352e182 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+cd ~/Code/android-try && git fetch origin && git checkout --detach 1fcc3ffd && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
-    - New: ten themes (Settings, Look, "Theme"), your bookcases to look at, streaks of your own, articles in the Library with their notes, "Change the word" on a card, the settings of a sitting under its gear, thoughts shared as Markdown. Nothing half typed is lost when the app is closed
+    - New since 0.3.0: ten themes (Settings, Look, "Theme"), your bookcases and your own line of shelves, streaks of your own, articles with their notes, "Change the word" on a card, a reading reminder, Explain before a word is captured, the new icon
 
 - [x] **11. Seven small questions:** answered, 27 December 02:35 (answer 615). One line is still open: the three things in Capture (question 5), as drawn
 
@@ -47,13 +47,7 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach 9352e182 && /
 
 - [ ] **17. The test robot on the Studio (10 min, by day, no hurry).** Merged at 23:15 on your yes. Three steps: [[Gofrado - the test robot, your steps 27 December 2026]]
 
-- [ ] **18. The four pictures, a yes to each or one to all (2 min).** They are in the chat: `N-329.jpg`, `N-330.jpg`, `A-573-sheet.jpg` (its reminder asks Android for two permissions: to show a notice, and to set it again after a restart), `A-574-sheet.jpg`. Nothing of them goes in before your word
-
-- [ ] **19. Three more pictures, all in the chat (3 min):** `a575.png`, your own line of shelves on the Pixel; `a578.jpg`, a card asked meaning by meaning (a card joined from two is then due when either meaning is); `a579.jpg`, a highlight of any length, your idea of the 23rd. The themes on the iPhone (`n333.jpg`) need no answer yet: a tap does not change every colour at once, and a new picture comes when it does
-
-- [x] **8. The Studio's two hours a session:** done, 27 December 02:19
-
-- [x] **5. Free the Studio's disk:** done, 04:29
+- [x] **18 and 19. The seven pictures:** all good, 27 December 02:37
 
 ## What comes to you next (nothing to do yet)
 
