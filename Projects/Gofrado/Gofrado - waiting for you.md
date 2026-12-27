@@ -5,7 +5,7 @@
 
 ==Last brought up to date: 27 December 2026, 12:20 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready for it (step 1). Your Pixel has 0.6.1; 0.7.0 is in its last check. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 2). Run 34 goes on until the end of 3 January.
+**Where things are:** your iPhone has 0.75.0, and 0.78.1 is ready for it (step 1). Your Pixel has 0.6.1; 0.7.0 is in its last check. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
@@ -21,7 +21,7 @@
     - `chen testflight`
     - After Apple's email: the iPad first, the iPhone a day later. Install over what is there; never delete the app first
 
-- [ ] **3. Two lines from yesterday (3 min).** Tick it if you have done them:
+- [ ] **2. Two lines from yesterday (3 min).** Tick it if you have done them:
     - `chen cc` (the new Command Centre; after `chen update` in step 1)
     - `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
 
@@ -29,19 +29,19 @@
 
 Each page gathers your choice in a bar at its foot. Copy it and paste it into the chat.
 
-- [ ] **4. Gofrado, the next shape (10 min): the one that most waits for you.** https://claude.ai/artifact/K8p1nBEAmDXu1ME24pPYj3 . Six questions, with my suggestion at each. Nothing of the new shape is built before your answers. Google's lead differs from me on questions 3 and 5; its own words on the draft before: [[Gofrado - Google's lead on the first bold draft 27 December 2026]]
+- [ ] **3. Gofrado, the next shape (10 min): the one that most waits for you.** https://claude.ai/artifact/K8p1nBEAmDXu1ME24pPYj3 . Six questions, with my suggestion at each. Nothing of the new shape is built before your answers. Google's lead differs from me on questions 3 and 5; its own words on the draft before: [[Gofrado - Google's lead on the first bold draft 27 December 2026]]
     - To try the first draft by hand, if you like: https://claude.ai/artifact/8SodjpTtDCHqHvi2XGJNXR
-- [ ] **5. Fourteen readers, ten small changes (5 min).** https://claude.ai/artifact/1PNXNmcZg7Zx9W1qFe54kH . Yes or no to each, then A, B and C. A is question 6 of the page above: once is enough. The ten are ready to build
-- [ ] **6. Nine themes for reading (5 to 10 min).** https://claude.ai/artifact/2RrzweUYAis9yYYdVBF4Yk . Keep or leave out, for each
-- [ ] **7. "Keep in step" on the iPhone (1 min).** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "All good" is a full answer
-- [ ] **8. Two questions about your Library with the Mac off (1 min):**
+- [ ] **4. Fourteen readers, ten small changes (5 min).** https://claude.ai/artifact/1PNXNmcZg7Zx9W1qFe54kH . Yes or no to each, then A, B and C. A is question 6 of the page above: once is enough. The ten are ready to build
+- [ ] **5. Nine themes for reading (5 to 10 min).** https://claude.ai/artifact/2RrzweUYAis9yYYdVBF4Yk . Keep or leave out, for each
+- [ ] **6. "Keep in step" on the iPhone (1 min).** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "All good" is a full answer
+- [ ] **7. Two questions about your Library with the Mac off (1 min):**
     - (1) May a book in your data get three new optional fields: how its pages are numbered, that it stays on its shelf while you read it, and when each thing about it was last changed? Nothing existing is changed. I suggest yes
     - (2) Your Mac can follow the phone's Library only through Dropbox or Google Drive. If you use iCloud, or nothing: may your Library still move over to the phone, with the Mac's own then staying as it was? I suggest yes
-- [ ] **9. The website's Home says what leaves the device (3 min).** https://github.com/gofrado/site/pull/2 . Google's lead has read each sentence against the code. It names iPhone alone, and Google Drive although its sign-in is still in testing. If you agree with both, "Ready for review" and then "Merge": that publishes it
+- [ ] **8. The website's Home says what leaves the device (3 min).** https://github.com/gofrado/site/pull/2 . Google's lead has read each sentence against the code. It names iPhone alone, and Google Drive although its sign-in is still in testing. If you agree with both, "Ready for review" and then "Merge": that publishes it
 
 ## Once the iPhone and the iPad both have 0.78.1 (tomorrow, most likely)
 
-- [ ] **2. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone has now, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
+- [ ] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone has now, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
