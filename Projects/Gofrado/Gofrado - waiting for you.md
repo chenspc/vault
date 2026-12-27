@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 16:05 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 16:30 UTC, by the Claude lead==
 
-**Where things are:** your iPad has 0.78.1 from TestFlight, and 0.79.0 is ready (step 1); your iPhone has 0.75.0 until tomorrow. Your Pixel has 0.6.1; 0.7.0 is on `main` and 0.7.1 in its last check; one install brings both. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
+**Where things are:** 0.79.0 is on TestFlight: the iPad today, the iPhone (0.75.0) tomorrow (step 1). Your Pixel has 0.6.1, and 0.7.1 is ready for it (step 2). The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
@@ -17,15 +17,14 @@
 
 - [x] **0.78.1 sent to Apple:** ready there, 27 December 12:49 (your message)
 - [x] **0.78.1 on the iPad, from TestFlight:** done, 27 December 13:11. Apple's question about encryption is answered by you, and from 0.79.0 the app answers it itself (answer 621)
-- [ ] **1. 0.79.0 to TestFlight (about 15 min, part of it waiting).** Both families have passed it. On the MacBook, one line at a time: `cd ~/Code/Duo && git checkout main && git pull --ff-only`, then `chen update`, then `chen testflight`. This time Apple does not ask about encryption
-    - **The iPad today:** first look that your things are all there in 0.78.1 (Library, Captured, Streaks, Notes) and "Export everything"; then TestFlight, Update
-    - **The iPhone tomorrow, straight to 0.79.0:** "Export everything", then TestFlight, Install, **over** the one that is there. Never delete the app first
+- [x] **0.79.0 to TestFlight, and the MacBook's line for the ninety minutes:** done, 27 December 16:20
+- [ ] **1. The iPad today, the iPhone tomorrow (5 min each).** The iPad: "Export everything", then TestFlight, Update, and look that your things are all there. The iPhone tomorrow, straight to 0.79.0: "Export everything", then TestFlight, Install, **over** the one that is there. Never delete the app first
     - If you keep in step by iCloud, the two do not see each other's changes until both come from TestFlight: Apple keeps a separate database for it, which fills again by itself
-- [ ] **2. One line on your MacBook (1 min), ready now:** `chen update && chen pollers` (yes to its question). Google's checks then have ninety minutes. A lane that is busy says "not moved": that is fine for Claude's; if it says so of agy's on Linux, once more later
-
-## To look at
-
-- [ ] **11. Eight pictures of Android 0.7.1 (1 min):** the sheet is in the lead's chat, 27 December 12:33. "All good" merges 0.7.1 and brings your one line for the Pixel. An article removed, a thought removed with Undo, the orders of All books, a book put right, the icon held, "1 more" under a long meaning. "All good" is a full answer
+- [ ] **2. Android 0.7.1 on the Pixel (5 min).** On the Pixel first: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach ec40d516 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - It goes over 0.6.1 and keeps everything. **If it says `INSTALL_FAILED_UPDATE_INCOMPATIBLE`: stop,** and paste it to me; never uninstall Gofrado
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
@@ -44,7 +43,7 @@
 
 ## What comes to you next (nothing to do yet)
 
-- **Android 0.7.0 and 0.7.1 for your Pixel, in one install:** I send the line as soon as you have looked at step 11; Google has passed 0.7.1. Please leave 0.7.0 alone until then
+- **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first
 - **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
