@@ -39,12 +39,7 @@
 
 ## No hurry
 
-- [ ] **14. Book covers, drawn (5 min):** the picture `book-covers.jpg` is in the lead's chat, 27 December 18:50. Four answers, a letter each; I suggest A to all four:
-    - **(1)** A picture AI that repaints a photo: A not now, or B with your own key
-    - **(2)** Where a cover's reference is kept: A in a small record beside the book, or B in the book's own record. A is safer: with B, filling many covers could undo stars you gave on another device
-    - **(3)** Your own cover photos: A go to your other devices, or B stay where they were taken
-    - **(4)** The "Reading" shelf in the Library: A covers facing out, or B spines
-
+- [x] **Book covers:** answered, 27 December 18:45 (629)
 - [ ] **10. A new lead chat, by your hand (1 min).** Not today: tell me when you would like it, and I will say when the moment is quiet. The five lines are in [[Gofrado - the lead chat made light 26 December 2026]]
 
 ## What comes to you next (nothing to do yet)
