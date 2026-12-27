@@ -14,10 +14,10 @@ By the Claude lead of run 34 (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6
 
 Claude's allowance is double until then. About every second day a version, each finishing some of what is built already (the list below).
 
-- [ ] **Tonight, 0.77.0:** with its icon, to TestFlight
-- [ ] **Sunday 27 December, 0.78.0:** the repairs from your own use
-- [ ] **Tuesday 29 December, 0.79.0:** your streaks and words with no Mac; the Library shown when the Mac is away; the small pages already joined
-- [ ] **Thursday 31 December, 0.80.0:** your Library on the phone's own data, with one update of the Mac's service; the ten themes on the iPhone
+- [ ] **Sunday 27 December, 0.78.1:** the repairs from your own use; the first one through TestFlight (Apple refused 0.78.0 over four words)
+- [ ] **Monday 28 December, by day, Android 0.7.0 for the Pixel:** cards by meaning, three ways to be asked, highlights of any length, the bookcases with their books, the reminder that says why it stays away
+- [ ] **Monday 28 December, in the evening, or Tuesday 29, 0.79.0:** your streaks and words with no Mac; the Library shown when the Mac is away; the ten themes, if you say yes to them
+- [ ] **Thursday 31 December, 0.80.0:** your Library on the phone's own data, with one update of the Mac's service
 - [ ] **Saturday 2 January, 0.81.0:** cards by meaning, to try; sharing from any app; what is ready of the list below
 - [ ] **Sunday 3 January, 0.82.0:** repairs alone, nothing new from Saturday noon on. **This is the version you then live with**
 
@@ -28,7 +28,7 @@ Claude's allowance is double until then. About every second day a version, each 
 
 ## What could slow the full speed
 
-- [ ] **Google's checks:** its week is at 35 % until Tuesday evening, so it reads joined pieces once, not each piece
+- [ ] **Google's checks:** 24 % of its week is left until Tuesday, 19:00, so it reads joined pieces once, not each piece
 - [ ] **Your eye:** what you see new needs your yes to a picture. I bring them once a day, together
 - [ ] **The Studio's rooms:** two hours a session from tonight
 
