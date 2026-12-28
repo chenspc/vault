@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 28 December 2026, 16:12 UTC, by the Claude lead==
+==Last brought up to date: 28 December 2026, 19:00 UTC, by the Claude lead==
 
 **Where things are:** 0.79.0 is with Apple; then the iPad, and the iPhone (0.75.0) a day after it (step 1). Your Pixel has 0.7.1. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -45,6 +45,7 @@
 ## What comes to you next (nothing to do yet)
 
 - **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first. **Not before 29 December, evening:** the faults that three readings found are mended and it is on `main` since 27 December, 23:25; Google's check, when its week begins again, comes before your Pixel
+- **Android 0.9.0** is on `main` too since this evening: nine themes, a cover for every book, and the book you are reading on Home, if you want it there. Your Pixel takes 0.8.0 and 0.9.0 in one go, after Google's check
 - **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right. **On `main` since 28 December, 06:42, not on a device.** The last small piece is on `main` too since 16:06. Google's review comes first, from the evening of the 29th; it may ask one more small mend
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
