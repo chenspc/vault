@@ -3,61 +3,51 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 27 December 2026, 05:35 UTC, by the Claude lead==
+==Last brought up to date: 27 December 2026, 18:50 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has **0.75.0; 0.78.1 comes next (step 4),** your Pixel has 0.6.1, and the service is 0.59.1. Run 34 goes on until the end of 3 January.
+**Where things are:** 0.79.0 is with Apple; then the iPad, and the iPhone (0.75.0) a day after it (step 1). Your Pixel has 0.7.1. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
 ## Three cares, until I say they are mended
 
-- **Until 0.78.1 is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
+- **Until 0.78.1 or later is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
-## Yours alone, no machine can do it
+## The new version, and your MacBook
 
-- [x] **1. The one line on your MacBook:** done, 14:24. The name was made up; I lifted the stop at 14:24, and Google's check of 0.77.0 begins
+- [x] **0.78.1 sent to Apple:** ready there, 27 December 12:49 (your message)
+- [x] **0.78.1 on the iPad, from TestFlight:** done, 27 December 13:11. Apple's question about encryption is answered by you, and from 0.79.0 the app answers it itself (answer 621)
+- [x] **The MacBook's line for the ninety minutes:** done, 27 December 16:20
+- [x] **0.79.0 sent to Apple** from Xcode's Organizer, 27 December 18:24 (your message). When Apple's email comes, or TestFlight shows 0.79.0, step 1
+**28 December asks nothing of you.** The iPad when it suits you; the iPhone a day after it; the service after both. All of it can wait until the 29th or later.
 
-- [ ] **4. 0.78.1 to TestFlight: ready since 05:30 (about 15 min).** First export everything on both devices. Then on the MacBook: `cd ~/Code/Duo && git checkout main && git pull --ff-only`, `chen update`, `chen testflight`. After Apple's email: the iPad first, the iPhone a day later; install over what is there, never delete the app first
+- [ ] **1. The iPad today, the iPhone tomorrow (5 min each).** The iPad: "Export everything", then TestFlight, Update, and look that your things are all there. The iPhone tomorrow, straight to 0.79.0: "Export everything", then TestFlight, Install, **over** the one that is there. Never delete the app first
+    - If you keep in step by iCloud, the two do not see each other's changes until both come from TestFlight: Apple keeps a separate database for it, which fills again by itself
+- [x] **Android 0.7.1 on the Pixel:** done, 27 December 18:25
+- [x] **The four answer buttons:** the calm ones for the eight new themes; Gofrado keeps its own (answer 625)
 
+## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
-- [ ] **6. On your MacBook, two lines (3 min):**
-    - The new Command Centre, now also with "How the leads are doing" on its Leads page: `chen update && chen cc`
-    - 90 minutes for Linux builds, safe while they run: `chen pollers; ssh oberon@uranus 'export XDG_RUNTIME_DIR=/run/user/$(id -u); cp ~/channel/bin/tools/channel-systemd/gofrado-channel-claude@.service ~/.config/systemd/user/ && systemctl --user daemon-reload && echo done'` (say yes to its question; it ends with "done". That agy is busy and "not moved" does not matter)
+- [ ] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone has now, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.61.0 && cp -Rp state state-before-0.61.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.61.0 now starts at login"
+    - What it brings: a title you correct in an article stays corrected; the phone can be given every book your Mac holds; pages logged late are counted on their own day (the last two are used by the next versions of the app)
 
-- [x] **7. The Studio's disk keeper:** in place, 26 December 05:46. It looks every three hours and acts only under 120 GB free. To take it away, from your MacBook: `ssh -t chen@menglou 'sudo sh ~/studio-disk/install.sh uninstall'`
+## No hurry
 
-- [x] **9. The rules file:** no answer needed. Your answer 481 already allows it; I should not have asked
-
-- [x] **10. Android 0.6.1 on your Pixel:** done, 27 December 03:15. Two things of yours are being mended: the empty bookcases, and the reminder that did not say why it was skipped
-
-
-- [x] **11. Seven small questions:** answered, 27 December 02:35 (answer 615). One line is still open: the three things in Capture (question 5), as drawn
-
-- [x] **12 and 13. One rulebook, and the darker thin line:** your yes to both, 27 December 04:55
-
-- [x] **The Pixel's two pictures** (three ways to be asked; the bookcases and the reminder): your yes, 27 December 04:55. New themes that differ more are being drawn; the picture comes to you
-
-- [ ] **14. One new page to look at (1 min):** https://claude.ai/artifact/7DiFsdgtKKcXKkEDfypf67 . "Keep in step" on the iPhone; you have said yes to the other two, the Pixel's. "All good" is a full answer; each goes in only after you have seen it
-
-- [x] **15. "Change the word" on a card:** your yes, 18:01. Android 0.5.0 and 0.6.0 are on `main`
-
-- [ ] **16. A new lead chat, by your hand (1 min).** The chat that should have opened by itself at 15:06 had not begun by 15:39. Open a new chat in the project and paste the five lines from [[Gofrado - the lead chat made light 26 December 2026]]. If the other one has begun by then, the second sees its name in the hand-over file and changes nothing
-
-- [x] **17. The test robot on the Studio:** in place, 27 December 04:05
-
-
-- [x] **18 and 19. The seven pictures:** all good, 27 December 02:37
+- [x] **Book covers:** answered, 27 December 18:45 (629)
+- [ ] **10. A new lead chat, by your hand (1 min).** Not today: tell me when you would like it, and I will say when the moment is quiet. The five lines are in [[Gofrado - the lead chat made light 26 December 2026]]
 
 ## What comes to you next (nothing to do yet)
 
-- **The Mac's service 0.60.0 is on GitHub, not yet for you.** It gives the phone more of what the Mac holds, and the app that can read it comes some days later. **Please do not install the service until I send the steps**
+- **Android 0.8.0:** a tap says what a word means, "Next page", e-book parts, chapters and names; its pictures come to you first. **Not before 29 December, evening:** the faults that three readings found are mended and it is on `main` since 27 December, 23:25; Google's check, when its week begins again, comes before your Pixel
+- **0.80.0 after it:** a changed article stays changed, a book added on two devices shows once, and the sentences that were not true put right. **On `main` since 28 December, 06:42, not on a device.** A last small piece and Google's review come first, from the evening of the 29th
+- **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
-- **0.77.0 is ready (14:52).** It is your next install; please leave 0.76.0 out
-- **What 0.77.0 brings you:** a change of yours is no longer replaced by an older copy while your devices sync (the first care above); **what you change on another device comes in by itself while Gofrado is open,** within about half a minute (I had told you that this comes later; it is in already); "Kept for later" on Home; your highlighters, your notes, the reading reminder and Captured's four kinds on your own pages
-- **Two things to know of 0.77.0:** on the opened Duo, "Captured words" beside Capture still shows words alone; folded, it opens all four kinds. And if your Mac is off on a morning before it chose that day's articles, the phone no longer chooses them by itself: it did so with no switch to stop it. The switch and the choosing come back together
-- **After that:** the "Keep in step" sheet (its pictures come to you first), "Undo" after "Later", an article's "Where" as a slide bar, "Remove" on a thought. Then your pages on the phone's own data, so that they need no Mac
-- **All ten themes** go in, as you said
+**Done since 26 December, and taken off this note:** the line on your MacBook, the Studio's disk keeper, the rules file, Android 0.6.1, the seven small questions, one rulebook, the darker thin line, the Pixel's two pictures, "Change the word", the test robot, the seven pictures. **And on 27 December:** the next shape (620), Apple's question (621), the ten small changes, the nine themes, "Keep in step" on the iPhone, the two Library questions, the page number on "Next page", the website, the two MacBook lines (622).
 
-**Everything else that stood here is put away,** and nothing waits for it: [[Gofrado - put away, nothing waits for this]]. Read it only if you feel like it.
-
-**What was done before:** [[Gofrado - waiting for you, what was done until 25 December 2026 archive]], and [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive]].
+**Everything else that stood here is put away,** and nothing waits for it: [[Gofrado - put away, nothing waits for this]]. What was done before: [[Gofrado - waiting for you, what was done until 25 December 2026 archive]].

@@ -61,3 +61,7 @@ Claude's allowance is double until then. About every second day a version, each 
 Everything else, with where it stands, is on the Command Centre's map.
 
 **Your notes:**
+
+## To come back to
+
+- [ ] **The signs under the tabs of the closed Duo** (your word of 27 December, 13:12): signs alone for now, though twelve of fourteen imagined readers missed the names. To be solved by design later, not by a switch. The friends' week will show who stumbles there

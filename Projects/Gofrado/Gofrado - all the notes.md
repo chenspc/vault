@@ -15,6 +15,7 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 
 - [[Gofrado - the lead chat made light 26 December 2026]]: what makes a lead chat slow, what is done about it, and the five lines that start a new one
 - [[Gofrado - agy on the direction 26 December 2026]]: Google's own view of the project, of its part in it and of the Claude lead, in its own words
+- [[Gofrado - Google's lead on the first bold draft 27 December 2026]]: its paragraph to you, word for word
 - [[Gofrado - waiting for you|Gofrado: waiting for you]]: what is open on your side, a line each, with a link to where you tick or answer it; kept by the lead (your answer 169)
 - [[Gofrado - put away, nothing waits for this]]: what stood in the note above and holds no work up; nothing in it is asked of you
 - [[Gofrado - Must try, still open, 23 December 2026|Gofrado: Must try, still open (23 December 2026)]]: every try not yet ticked, for J-32 and the releases before it; nothing there holds the workshop up
