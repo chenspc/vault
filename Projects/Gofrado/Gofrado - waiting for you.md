@@ -29,7 +29,7 @@
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
-- [ ] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone had until today, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
+- [x] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone had until today, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
