@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 04:21 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 04:40 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.80.0 from TestFlight; the iPad can take it when you like (step 1). Your Pixel has 0.7.1. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==Nothing waits for you now.==
 
 ## Three cares, until I say they are mended
 
-- **Until 0.78.1 or later is on every device of yours: give Gofrado a few seconds after you open it** before you change anything. While it brings your devices in step, an older copy can take the place of what you change
+- **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
 
@@ -22,14 +22,14 @@
 **28 December asks nothing of you.** The iPad when it suits you; the iPhone a day after it; the service after both. All of it can wait until the 29th or later.
 
 - [x] **0.80.0 sent to TestFlight, and on the iPhone:** done, 29 December, 03:54 (your message)
-- [ ] **1. 0.80.0 on the iPad, whenever it suits you (3 min):** "Export everything", then TestFlight, Update. Never delete the app first
+- [x] **1. 0.80.0 on the iPad:** done, 29 December, 04:39 (your message). It was: "Export everything", then TestFlight, Update. Never delete the app first
     - If you keep in step by iCloud: your iPhone now keeps its things in the same place as the iPad, and fills it again by itself. Leave Gofrado open for a few minutes the first time
 - [x] **Android 0.7.1 on the Pixel:** done, 27 December 18:25
 - [x] **The four answer buttons:** the calm ones for the eight new themes; Gofrado keeps its own (answer 625)
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
-- [x] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone had until today, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
+- [x] **9. The Mac's service 0.61.0:** done, 29 December, 04:39 (your message). It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone had until today, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
