@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 13:10 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 15:50 UTC, by the Claude lead==
 
 **Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Two lines on your MacBook, a minute each: the Command Centre's (step 3, any time), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
 
@@ -44,6 +44,10 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 ```
 python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
 ```
+- [ ] **5. Android 0.10.0 on the Pixel (5 min).** Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach 23eb9957 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
 - [ ] **4. After 19:03 this evening, one line on your MacBook (1 min):** it brings the way for me to start Google's work again when it holds itself (your answer 638; Google passed it). Not before 19:03: Google's work would stand still while there is still much of its week to use:
 ```
 chen update && chen pollers --wait
@@ -73,7 +77,6 @@ chen update && chen pollers --wait
 - **iPhone 0.81.0:** its last join is being built, with the gaps in its safety closed. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
 - **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is built (step 4); the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
 - **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first is built, as 0.82.0, and is being checked and mended; its pictures come to you first
-- **Android 0.10.0:** joined; what Google found is being mended, then its pictures come to you
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
 **Done since 26 December, and taken off this note:** the line on your MacBook, the Studio's disk keeper, the rules file, Android 0.6.1, the seven small questions, one rulebook, the darker thin line, the Pixel's two pictures, "Change the word", the test robot, the seven pictures. **And on 27 December:** the next shape (620), Apple's question (621), the ten small changes, the nine themes, "Keep in step" on the iPhone, the two Library questions, the page number on "Next page", the website, the two MacBook lines (622).
