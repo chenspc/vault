@@ -3,9 +3,17 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 12:10 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 13:10 UTC, by the Claude lead==
 
 **Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Two lines on your MacBook, a minute each: the Command Centre's (step 3, any time), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
+
+## Three small questions, no hurry (29 December)
+
+They finish your yes to C of this morning (a phone whose date was wrong). "Yes to all three" is enough; nothing waits for them this week.
+
+- [ ] **1. Beside a device that has an older Gofrado:** *I suggest: nothing is lost on the updated devices, and one line asks you to update the others.* To make the old ones right as well would cost much building for a rare case
+- [ ] **2. A thing whose true date nobody can know gets today's date,** and the other wording is kept beside it. *I suggest yes*
+- [ ] **3. "Both are kept" is for your own words only.** For a day's plan, a shelf or a setting the later one stands, and one line names it. *I suggest yes*
 
 ## Five cares, until I say they are mended
 
