@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 05:25 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 07:40 UTC, by the Claude lead==
 
 **Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==One thing for you, when it suits you: step 2, the Pixel.==
 
@@ -51,8 +51,9 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 
 ## What comes to you next (nothing to do yet)
 
-- **iPhone 0.81.0:** its parts are joined; a second round mends and walks its pages now. This afternoon at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
+- **iPhone 0.81.0:** its parts are joined; a second round mends and walks its pages now, and five gaps in its safety that Google found this morning are closed in it too. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
 - **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is being built; the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
+- **Your Command Centre:** "What changed", resets that were not due, and what each job of agy's is asked: in Google's last look; then one line to type (`chen cc`)
 - **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first comes after 0.81.0
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
