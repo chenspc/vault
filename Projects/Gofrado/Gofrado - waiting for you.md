@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 18:10 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 19:00 UTC, by the Claude lead==
 
 **Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.10.0 (your message, 16:45). Run 34 goes on until the end of 3 January. ==Four things for you: 0.81.0 (step 6), the Mac's service (step 7), the Command Centre's line (step 3), and step 4 after 19:03 this evening or tomorrow.== Your three questions of this morning are answered (644)
 
@@ -18,6 +18,7 @@
 
 ## The new version, and your MacBook
 
+- **Beside a book:** the six points are in [[Gofrado - when your reading is needed]]; the first about 31 December. Nothing of it is due now
 - [x] **0.78.1 sent to Apple:** ready there, 27 December 12:49 (your message)
 - [x] **0.78.1 on the iPad, from TestFlight:** done, 27 December 13:11. Apple's question about encryption is answered by you, and from 0.79.0 the app answers it itself (answer 621)
 - [x] **The MacBook's line for the ninety minutes:** done, 27 December 16:20
