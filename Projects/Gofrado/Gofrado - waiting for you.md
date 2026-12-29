@@ -3,21 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 16:40 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 16:55 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Four things for you, none in a hurry: 0.81.0 (step 6), Android 0.10.0 (step 5), the Command Centre's line (step 3), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
-
-## One yes, when it suits you (29 December, 16:40)
-
-- [ ] **May I make the workshop's own walls stricter?** Google found seven weak places in the tools that let Claude and Google work by themselves: for example, a job that reads a bad web page could be talked into changing the workshop's control files, or into signing a paper in the other's name. Nothing of the kind has happened, and no real key or private name stands in the repository or its history. *I suggest yes: four small pieces, each only stricter, each signed by Google before it is built, none of them a new tool.* When all four are done I ask you once for about ten minutes at the machines. A job may be refused now and then that is let through today
-
-## Three small questions, no hurry (29 December)
-
-They finish your yes to C of this morning (a phone whose date was wrong). "Yes to all three" is enough; nothing waits for them this week.
-
-- [ ] **1. Beside a device that has an older Gofrado:** *I suggest: nothing is lost on the updated devices, and one line asks you to update the others.* To make the old ones right as well would cost much building for a rare case
-- [ ] **2. A thing whose true date nobody can know gets today's date,** and the other wording is kept beside it. *I suggest yes*
-- [ ] **3. "Both are kept" is for your own words only.** For a day's plan, a shelf or a setting the later one stands, and one line names it. *I suggest yes*
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.10.0 (your message, 16:45). Run 34 goes on until the end of 3 January. ==Three things for you: 0.81.0 (step 6), the Command Centre's line (step 3), and step 4 after 19:03 this evening or tomorrow.== Your three questions of this morning are answered (644)
 
 ## Five cares, until I say they are mended
 
@@ -56,7 +44,7 @@ chen update && chen testflight
 ```
     - [ ] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
-- [ ] **5. Android 0.10.0 on the Pixel (5 min).** Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 23eb9957 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
