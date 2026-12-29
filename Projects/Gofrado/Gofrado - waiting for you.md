@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 07:40 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 09:05 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==One thing for you, when it suits you: step 2, the Pixel.==
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==Two things for you, when it suits you: the Command Centre's line (1 min), and step 2, the Pixel.==
 
 ## Three cares, until I say they are mended
 
@@ -28,6 +28,10 @@
 - [ ] **2. Android 0.9.0 on the Pixel (5 min), 0.8.0 with it.** Google passed both halves at this very version. It goes over 0.7.1 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+- [ ] **3. The Command Centre, brought up to date (1 min).** "What changed", resets that were not due, and what each of agy's jobs is asked. Google passed it; the files are in your folder, the old ones beside them. On your MacBook, one line; the page opens at its end:
+```
+python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
 ```
 - [x] **The four answer buttons:** the calm ones for the eight new themes; Gofrado keeps its own (answer 625)
 
@@ -53,7 +57,6 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 
 - **iPhone 0.81.0:** its parts are joined; a second round mends and walks its pages now, and five gaps in its safety that Google found this morning are closed in it too. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
 - **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is being built; the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
-- **Your Command Centre:** "What changed", resets that were not due, and what each job of agy's is asked: in Google's last look; then one line to type (`chen cc`)
 - **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first comes after 0.81.0
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
