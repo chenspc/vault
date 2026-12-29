@@ -3,9 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 16:20 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 16:40 UTC, by the Claude lead==
 
 **Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Four things for you, none in a hurry: 0.81.0 (step 6), Android 0.10.0 (step 5), the Command Centre's line (step 3), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
+
+## One yes, when it suits you (29 December, 16:40)
+
+- [ ] **May I make the workshop's own walls stricter?** Google found seven weak places in the tools that let Claude and Google work by themselves: for example, a job that reads a bad web page could be talked into changing the workshop's control files, or into signing a paper in the other's name. Nothing of the kind has happened, and no real key or private name stands in the repository or its history. *I suggest yes: four small pieces, each only stricter, each signed by Google before it is built, none of them a new tool.* When all four are done I ask you once for about ten minutes at the machines. A job may be refused now and then that is let through today
 
 ## Three small questions, no hurry (29 December)
 
