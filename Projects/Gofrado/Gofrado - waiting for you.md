@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 15:50 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 16:20 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Two lines on your MacBook, a minute each: the Command Centre's (step 3, any time), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Four things for you, none in a hurry: 0.81.0 (step 6), Android 0.10.0 (step 5), the Command Centre's line (step 3), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
 
 ## Three small questions, no hurry (29 December)
 
@@ -44,6 +44,14 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 ```
 python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
 ```
+- [ ] **6. iPhone 0.81.0 (10 min, then Apple's wait).** Google passed it, every check passes, and your data went from 0.80.0 to it and back with nothing lost
+    - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [ ] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
+    - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [ ] **5. Android 0.10.0 on the Pixel (5 min).** Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 23eb9957 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
@@ -74,7 +82,6 @@ chen update && chen pollers --wait
 
 ## What comes to you next (nothing to do yet)
 
-- **iPhone 0.81.0:** its last join is being built, with the gaps in its safety closed. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
 - **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is built (step 4); the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
 - **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first is built, as 0.82.0, and is being checked and mended; its pictures come to you first
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
