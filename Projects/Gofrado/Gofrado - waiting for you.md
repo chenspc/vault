@@ -42,7 +42,7 @@ python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/G
 ```
 chen update && chen testflight
 ```
-    - (18:10) You sent it about 17:25; Apple still says "Processing". Wait, and send nothing again tonight. If it is still so tomorrow morning, tell me: the same version goes up with a new build number
+    - [x] Sent; on TestFlight since 18:08
     - [ ] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
