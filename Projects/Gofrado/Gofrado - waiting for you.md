@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 16:55 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 17:10 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.10.0 (your message, 16:45). Run 34 goes on until the end of 3 January. ==Three things for you: 0.81.0 (step 6), the Command Centre's line (step 3), and step 4 after 19:03 this evening or tomorrow.== Your three questions of this morning are answered (644)
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.10.0 (your message, 16:45). Run 34 goes on until the end of 3 January. ==Four things for you: 0.81.0 (step 6), the Mac's service (step 7), the Command Centre's line (step 3), and step 4 after 19:03 this evening or tomorrow.== Your three questions of this morning are answered (644)
 
 ## Five cares, until I say they are mended
 
@@ -49,6 +49,14 @@ chen update && chen testflight
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 23eb9957 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
+- [ ] **7. The Mac's service 0.62.0 (5 min), any day.** Google passed it. No word, sentence or title in its log any more, and no notice code in its backups. On your MacBook, one line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.62.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.62.0 && cp -Rp state state-before-0.62.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.62.0 now starts at login and restarts if it stops."
+    - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.61.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.61.0 && ./deploy/install.sh`
 - [ ] **4. After 19:03 this evening, one line on your MacBook (1 min):** it brings the way for me to start Google's work again when it holds itself (your answer 638; Google passed it). Not before 19:03: Google's work would stand still while there is still much of its week to use:
 ```
 chen update && chen pollers --wait
