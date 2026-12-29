@@ -1,9 +1,9 @@
 # Gofrado: waiting for you
 #gofrado/start
 
-**Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZnVPQVfNzDM6NvZyT). Only what is yours to do or answer, the most useful first.
+**Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 03:57 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 04:21 UTC, by the Claude lead==
 
 **Where things are:** your iPhone has 0.80.0 from TestFlight; the iPad can take it when you like (step 1). Your Pixel has 0.7.1. The service on your Mac is 0.59.1, and 0.61.0 comes after the phones (step 9). Run 34 goes on until the end of 3 January.
 
@@ -29,7 +29,7 @@
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
 
-- [ ] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone has now, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
+- [ ] **9. The Mac's service 0.61.0 (about 5 min).** It was tried beside 0.77.0 and 0.78.1, not beside the 0.75.0 that your iPhone had until today, and it writes your phone's articles to the Mac; so it goes last. One line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.61.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
@@ -41,7 +41,7 @@
 ## No hurry
 
 - [x] **Book covers:** answered, 27 December 18:45 (629)
-- [ ] **10. A new lead chat, by your hand (1 min).** The hand-over is written. This evening after 19:00 or tomorrow before 19:00 is a quiet moment; nothing goes wrong if it is later. The five lines are in [[Gofrado - the lead chat made light 26 December 2026]]
+- [x] **10. A new lead chat:** done, 29 December, 04:16
 
 ## What comes to you next (nothing to do yet)
 
