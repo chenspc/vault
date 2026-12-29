@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 04:40 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 04:51 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==Nothing waits for you now.==
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==One line waits for you, with no hurry: step 11.==
 
 ## Three cares, until I say they are mended
 
@@ -39,6 +39,10 @@
     - What it brings: a title you correct in an article stays corrected; the phone can be given every book your Mac holds; pages logged late are counted on their own day (the last two are used by the next versions of the app)
 
 ## No hurry
+
+- [ ] **11. One line on your MacBook, any time (you type it and say yes; it may wait up to 45 minutes by itself):** `chen update && chen pollers --wait`
+    - Why again: the ninety minutes you gave Google's checks never reached the Linux machine. Your line of 27 December most likely met a check that was running, and left that machine as it was. One check of Android 0.9.0 was cut off at forty minutes tonight because of it
+    - It is right when it says "Linux (agy): at team main". If it says "pushed since? run it again", that is fine too: I see from here whether it took
 
 - [x] **Book covers:** answered, 27 December 18:45 (629)
 - [x] **10. A new lead chat:** done, 29 December, 04:16
