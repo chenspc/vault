@@ -28,7 +28,7 @@
 - [x] **1. 0.80.0 on the iPad:** done, 29 December, 04:39 (your message). It was: "Export everything", then TestFlight, Update. Never delete the app first
     - If you keep in step by iCloud: your iPhone now keeps its things in the same place as the iPad, and fills it again by itself. Leave Gofrado open for a few minutes the first time
 - [x] **Android 0.7.1 on the Pixel:** done, 27 December 18:25
-- [ ] **2. Android 0.9.0 on the Pixel (5 min), 0.8.0 with it.** Google passed both halves at this very version. It goes over 0.7.1 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **2. Android 0.9.0 on the Pixel (5 min), 0.8.0 with it.** Google passed both halves at this very version. It goes over 0.7.1 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
