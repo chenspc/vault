@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 19:00 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 19:15 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.10.0 (your message, 16:45). Run 34 goes on until the end of 3 January. ==Four things for you: 0.81.0 (step 6), the Mac's service (step 7), the Command Centre's line (step 3), and step 4 after 19:03 this evening or tomorrow.== Your three questions of this morning are answered (644)
+**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you: step 4, which is running on your MacBook, to its end.==
 
 ## Five cares, until I say they are mended
 
-- **On the iPhone and iPad, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0
+- **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
 - **An export is whole only when its folder holds `entries.gofrado`,** which is written last. If the phone was full or Gofrado closed on the way, make it again. Mended in 0.82.0
 
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
@@ -55,7 +55,7 @@ chen update && chen testflight
     - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.62.0 && cp -Rp state state-before-0.62.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
         - It ends with "Done. duo-service 0.62.0 now starts at login and restarts if it stops."
     - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.61.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.61.0 && ./deploy/install.sh`
-- [x] **4. After 19:03 this evening, one line on your MacBook (1 min):** it brings the way for me to start Google's work again when it holds itself (your answer 638; Google passed it). Not before 19:03: Google's work would stand still while there is still much of its week to use:
+- [x] **4. One line on your MacBook** (started about 19:06; it waits for Google's jobs to end, up to 45 minutes. If it stops with "not moved", run it once more): it brings the way for me to start Google's work again when it holds itself (your answer 638; Google passed it). Not before 19:03: Google's work would stand still while there is still much of its week to use:
 ```
 chen update && chen pollers --wait
 ```
