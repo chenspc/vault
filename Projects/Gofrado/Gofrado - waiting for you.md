@@ -3,11 +3,27 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 09:05 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 11:05 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==Two things for you, when it suits you: the Command Centre's line (1 min), and step 2, the Pixel.==
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==Three things for you, when it suits you: the Command Centre's line (1 min), three questions just below (2 min), and step 2, the Pixel.==
 
-## Three cares, until I say they are mended
+## Three questions (29 December)
+
+Each has what I suggest; "yes to all three" is enough. Nothing you use today changes by any of them.
+
+- [ ] **A. For a new reader with no Mac: are the day's articles off until they ask?** Today "Find the day's articles" turns itself on when Home is first opened, and fetches six newspapers' feeds (your answer 377, made for you). For a friend who has just read "Nothing is sent anywhere", that is a surprise. *I suggest: off, with a small card on Home that offers it. Yours stays on*
+- [ ] **B. For a new reader: does the cards' day start at 06:00?** Yours starts at 18:00, and that is given to everyone now: cards made in the evening are not due the next morning, but at 18:00. *I suggest 06:00 for a new reader. Yours stays 18:00*
+- [ ] **C. A phone whose date was wrong for some days, then put right.** *I suggest these five together:*
+    - When nobody can know which of two changes came last, both are kept and one line says so; a removal never wins by a guess
+    - The phone tells you, where you write, that its date looks wrong
+    - It may keep three small lists of its own for this; none is in an export
+    - A thing dated far ahead, from a device that is gone, gets two buttons in Settings: "Bring in with today's date" and "Discard"
+    - Gofrado put on again after it was removed starts signed out; a backup put on a new phone starts with "Keep in step" off until you have looked
+
+## Five cares, until I say they are mended
+
+- **On the iPhone and iPad, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0
+- **An export is whole only when its folder holds `entries.gofrado`,** which is written last. If the phone was full or Gofrado closed on the way, make it again. Mended in 0.82.0
 
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
@@ -55,9 +71,10 @@ python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/G
 
 ## What comes to you next (nothing to do yet)
 
-- **iPhone 0.81.0:** its parts are joined; a second round mends and walks its pages now, and five gaps in its safety that Google found this morning are closed in it too. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
+- **iPhone 0.81.0:** its last join is being built, with the gaps in its safety closed. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
 - **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is being built; the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
-- **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first comes after 0.81.0
+- **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first is built, as 0.82.0, and is being checked and mended; its pictures come to you first
+- **Android 0.10.0:** joined; what Google found is being mended, then its pictures come to you
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
 **Done since 26 December, and taken off this note:** the line on your MacBook, the Studio's disk keeper, the rules file, Android 0.6.1, the seven small questions, one rulebook, the darker thin line, the Pixel's two pictures, "Change the word", the test robot, the seven pictures. **And on 27 December:** the next shape (620), Apple's question (621), the ten small changes, the nine themes, "Keep in step" on the iPhone, the two Library questions, the page number on "Next page", the website, the two MacBook lines (622).
