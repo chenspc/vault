@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 19:15 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 22:55 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you: step 4, which is running on your MacBook, to its end.==
+**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you: the Mac's service 0.63.0 (step 8), when it suits you.==
 
 ## Five cares, until I say they are mended
 
@@ -47,6 +47,14 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.63.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.63.0 && cp -Rp state state-before-0.63.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.63.0 now starts at login and restarts if it stops."
+    - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.62.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.62.0 && ./deploy/install.sh`
 - [x] **7. The Mac's service 0.62.0 (5 min), any day.** Google passed it. No word, sentence or title in its log any more, and no notice code in its backups. On your MacBook, one line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.62.0"`
