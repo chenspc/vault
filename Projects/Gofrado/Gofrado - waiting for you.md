@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 11:40 UTC, by the Claude lead==
+==Last brought up to date: 29 December 2026, 12:10 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==Two things for you, when it suits you: the Command Centre's line (1 min), and step 2, the Pixel.== Your three questions of this morning are answered (644)
+**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.9.0 (your tick, 11:38). Run 34 goes on until the end of 3 January. ==Two lines on your MacBook, a minute each: the Command Centre's (step 3, any time), and step 4 after 19:03 this evening.== Your three questions of this morning are answered (644)
 
 ## Five cares, until I say they are mended
 
@@ -36,6 +36,10 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 ```
 python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
 ```
+- [ ] **4. After 19:03 this evening, one line on your MacBook (1 min):** it brings the way for me to start Google's work again when it holds itself (your answer 638; Google passed it). Not before 19:03: Google's work would stand still while there is still much of its week to use:
+```
+chen update && chen pollers --wait
+```
 - [x] **The four answer buttons:** the calm ones for the eight new themes; Gofrado keeps its own (answer 625)
 
 ## Once the iPhone and the iPad both come from TestFlight (tomorrow, most likely)
@@ -59,7 +63,7 @@ python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/G
 ## What comes to you next (nothing to do yet)
 
 - **iPhone 0.81.0:** its last join is being built, with the gaps in its safety closed. Tonight at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
-- **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is being built; the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
+- **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is built (step 4); the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
 - **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first is built, as 0.82.0, and is being checked and mended; its pictures come to you first
 - **Android 0.10.0:** joined; what Google found is being mended, then its pictures come to you
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
