@@ -3,14 +3,14 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 30 December 2026, 07:45 UTC, by the Claude lead==
+==Last brought up to date: 30 December 2026, 13:35 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.82.0, with "Read first" (step 10). Then, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9).==
+**Where things are,** by your ticks of 30 December, 09:13: your iPhone has 0.82.0, your Pixel 0.11.0, the Mac's service is 0.63.0, and your iPad has 0.81.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.83.0, which keeps your things safer (step 11), and the 10-minute test of "Read first" when a book is at hand (step 10, its last box).==
 
 ## Five cares, until I say they are mended
 
 - **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
-- **An export is whole only when its folder holds `entries.gofrado`,** which is written last. If the phone was full or Gofrado closed on the way, make it again. Mended in 0.82.0
+- **An export made on an iPad older than 0.82.0 is whole only when its folder holds `entries.gofrado`,** which is written last. Mended on your iPhone with 0.82.0
 
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
@@ -47,6 +47,15 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **11. iPhone 0.83.0 (10 min, then Apple's wait).** Google passed it, and all 35,970 checks pass. Nothing looks different: a book changed on two devices keeps both changes, and an export is read in whole or not at all. Two phones, one with 0.81.0 and one with this, changed the same book in turn, and every change that should have been kept was kept
+    - [ ] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [ ] When TestFlight shows 0.83.0: Update, on the iPad too. Never delete the app first
+    - "Read first" stays as you set it
+    - **The way back:** there is nothing to turn off. If something is wrong, tell me before you change anything
 - [x] **10. iPhone 0.82.0, with "Read first" (10 min, then Apple's wait).** Google passed it, and all 35,778 checks pass
     - [x] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
     - [x] On your MacBook, one line; it tells you each step and asks before it sends:
