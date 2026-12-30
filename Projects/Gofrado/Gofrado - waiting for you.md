@@ -38,8 +38,8 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
 ```
 - [x] **6. iPhone 0.81.0 (10 min, then Apple's wait).** Google passed it, every check passes, and your data went from 0.80.0 to it and back with nothing lost
-    - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
-    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+    - [x] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
 ```
 chen update && chen testflight
 ```
@@ -47,24 +47,24 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
-- [ ] **10. iPhone 0.82.0, with "Read first" (10 min, then Apple's wait).** Google passed it, and all 35,778 checks pass
-    - [ ] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
-    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+- [x] **10. iPhone 0.82.0, with "Read first" (10 min, then Apple's wait).** Google passed it, and all 35,778 checks pass
+    - [x] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
 ```
 chen update && chen testflight
 ```
-    - [ ] When TestFlight shows 0.82.0: Update. Never delete the app first
-    - [ ] After the update everything looks as before: "Read first" is off. Turn it on in Settings, under Try out
+    - [x] When TestFlight shows 0.82.0: Update. Never delete the app first
+    - [x] After the update everything looks as before: "Read first" is off. Turn it on in Settings, under Try out
     - [ ] Then the 10-minute test, when a book is at hand: photograph two pages, touch three words, tap Done. Tell me what got in the way: [[Gofrado - when your reading is needed]], 1
     - **The way back:** Drawer, Settings, Try out: turn "Read first" off. The five tabs are back at once, and nothing you saved is lost
 - [x] **1. The stop of 02:17:** done, 30 December, 05:29 (your message). One key's shape, made up, in a test. The stop is lifted
-- [ ] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 9edced6a && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
     - New: after a scan, "Next page" opens the camera again; hold "Scan" to read a screenshot or a photo you already have
     - **One care until the iPhone has 0.83.0:** do not change the same book's title, author, length or stars on both phones while one of them is offline: one of the two changes would be lost
-- [ ] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+- [x] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.63.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
