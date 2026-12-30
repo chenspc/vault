@@ -57,7 +57,7 @@ g=lambda d,*a:s.run(["git","-C",d,*a],capture_output=True)
 R=[d for d in glob.glob(h+"team*")+glob.glob(h+"sandbox*/*") if os.path.isdir(d) and g(d,"cat-file","-e",T).returncode==0]
 if not R: raise SystemExit("NOT FOUND")
 t=g(R[0],"log","--no-ext-diff","--no-renames","--format=@@msg%n%B","-a","-p",B+".."+T).stdout.decode("utf8","replace").split("\n")
-P=re.compile(r"(?<![A-Za-z0-9_])(github_pat_|gh[pousr]_|sk-ant-|AIza|AKIA)([A-Za-z0-9_-]{8,})|-----BEGIN [A-Z ]*PRIVATE KEY-----(.*)")
+P=re.compile(r"(?:^|[^A-Za-z0-9_])(github_pat_|gh[pousr]_|sk-ant-|AIza|AKIA)([A-Za-z0-9_-]{8,})|-----BEGIN [A-Z ]*PRIVATE KEY-----(.*)")
 f="message"; seen={}
 for i,l in enumerate(t):
     if l.startswith("@@msg"): f="message"
