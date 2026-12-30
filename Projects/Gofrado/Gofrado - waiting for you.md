@@ -3,11 +3,14 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 05:25 UTC, by the Claude lead==
+==Last brought up to date: 30 December 2026, 05:32 UTC, by the Claude lead==
 
-**Where things are:** your iPhone and your iPad have 0.80.0, and the service on your Mac is 0.61.0. Your Pixel has 0.7.1. Run 34 goes on until the end of 3 January. ==One thing for you, when it suits you: step 2, the Pixel.==
+**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9). iPhone 0.82.0 is with Google for its last check.==
 
-## Three cares, until I say they are mended
+## Five cares, until I say they are mended
+
+- **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
+- **An export is whole only when its folder holds `entries.gofrado`,** which is written last. If the phone was full or Gofrado closed on the way, make it again. Mended in 0.82.0
 
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
@@ -15,6 +18,7 @@
 
 ## The new version, and your MacBook
 
+- **Beside a book:** the six points are in [[Gofrado - when your reading is needed]]; the first about 31 December. Nothing of it is due now
 - [x] **0.78.1 sent to Apple:** ready there, 27 December 12:49 (your message)
 - [x] **0.78.1 on the iPad, from TestFlight:** done, 27 December 13:11. Apple's question about encryption is answered by you, and from 0.79.0 the app answers it itself (answer 621)
 - [x] **The MacBook's line for the ninety minutes:** done, 27 December 16:20
@@ -25,9 +29,50 @@
 - [x] **1. 0.80.0 on the iPad:** done, 29 December, 04:39 (your message). It was: "Export everything", then TestFlight, Update. Never delete the app first
     - If you keep in step by iCloud: your iPhone now keeps its things in the same place as the iPad, and fills it again by itself. Leave Gofrado open for a few minutes the first time
 - [x] **Android 0.7.1 on the Pixel:** done, 27 December 18:25
-- [ ] **2. Android 0.9.0 on the Pixel (5 min), 0.8.0 with it.** Google passed both halves at this very version. It goes over 0.7.1 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **2. Android 0.9.0 on the Pixel (5 min), 0.8.0 with it.** Google passed both halves at this very version. It goes over 0.7.1 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+- [x] **3. The Command Centre, brought up to date (1 min).** "What changed", resets that were not due, and what each of agy's jobs is asked. Google passed it; the files are in your folder, the old ones beside them. On your MacBook, one line; the page opens at its end:
+```
+python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
+```
+- [x] **6. iPhone 0.81.0 (10 min, then Apple's wait).** Google passed it, every check passes, and your data went from 0.80.0 to it and back with nothing lost
+    - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [x] Sent; on TestFlight since 18:08
+    - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
+    - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
+- [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [x] **1. The stop of 02:17:** done, 30 December, 05:29 (your message). One key's shape, made up, in a test. The stop is lifted
+- [ ] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach 9edced6a && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - New: after a scan, "Next page" opens the camera again; hold "Scan" to read a screenshot or a photo you already have
+    - **One care until the iPhone has 0.83.0:** do not change the same book's title, author, length or stars on both phones while one of them is offline: one of the two changes would be lost
+- [ ] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.63.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.63.0 && cp -Rp state state-before-0.63.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.63.0 now starts at login and restarts if it stops."
+    - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.62.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.62.0 && ./deploy/install.sh`
+- [x] **7. The Mac's service 0.62.0 (5 min), any day.** Google passed it. No word, sentence or title in its log any more, and no notice code in its backups. On your MacBook, one line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.62.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.62.0 && cp -Rp state state-before-0.62.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.62.0 now starts at login and restarts if it stops."
+    - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.61.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.61.0 && ./deploy/install.sh`
+- [x] **4. One line on your MacBook** (started about 19:06; it waits for Google's jobs to end, up to 45 minutes. If it stops with "not moved", run it once more): it brings the way for me to start Google's work again when it holds itself (your answer 638; Google passed it). Not before 19:03: Google's work would stand still while there is still much of its week to use:
+```
+chen update && chen pollers --wait
 ```
 - [x] **The four answer buttons:** the calm ones for the eight new themes; Gofrado keeps its own (answer 625)
 
@@ -51,9 +96,8 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 
 ## What comes to you next (nothing to do yet)
 
-- **iPhone 0.81.0:** its parts are joined; a second round mends and walks its pages now. This afternoon at the earliest, a guess. A tap says what a word means, nine themes, a cover for every book, nothing you type is lost
-- **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is being built; the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
-- **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first comes after 0.81.0
+- **On your three yeses of 05:18 (636 to 638):** the way for me to restart Google's work is built (step 4); the Pixel's page camera begins with its design; "Also here" comes with the cards that show every sentence of a word, after step 1 of "Read first"
+- **"Read first", to try:** the design you went through, built behind one switch under Try out, in three steps. The first is built, as 0.82.0, and is being checked and mended; its pictures come to you first
 - **Nine small questions about the workshop's rules** come as one page, later this week. Nothing waits for them
 
 **Done since 26 December, and taken off this note:** the line on your MacBook, the Studio's disk keeper, the rules file, Android 0.6.1, the seven small questions, one rulebook, the darker thin line, the Pixel's two pictures, "Change the word", the test robot, the seven pictures. **And on 27 December:** the next shape (620), Apple's question (621), the ten small changes, the nine themes, "Keep in step" on the iPhone, the two Library questions, the page number on "Next page", the website, the two MacBook lines (622).
