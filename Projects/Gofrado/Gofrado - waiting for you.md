@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 30 December 2026, 05:32 UTC, by the Claude lead==
+==Last brought up to date: 30 December 2026, 07:45 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9). iPhone 0.82.0 is with Google for its last check.==
+**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.82.0, with "Read first" (step 10). Then, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9).==
 
 ## Five cares, until I say they are mended
 
@@ -47,6 +47,16 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **10. iPhone 0.82.0, with "Read first" (10 min, then Apple's wait).** Google passed it, and all 35,778 checks pass
+    - [ ] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [ ] When TestFlight shows 0.82.0: Update. Never delete the app first
+    - [ ] After the update everything looks as before: "Read first" is off. Turn it on in Settings, under Try out
+    - [ ] Then the 10-minute test, when a book is at hand: photograph two pages, touch three words, tap Done. Tell me what got in the way: [[Gofrado - when your reading is needed]], 1
+    - **The way back:** Drawer, Settings, Try out: turn "Read first" off. The five tabs are back at once, and nothing you saved is lost
 - [x] **1. The stop of 02:17:** done, 30 December, 05:29 (your message). One key's shape, made up, in a test. The stop is lifted
 - [ ] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
