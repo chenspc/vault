@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 29 December 2026, 22:55 UTC, by the Claude lead==
+==Last brought up to date: 30 December 2026, 00:35 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you: the Mac's service 0.63.0 (step 8), when it suits you.==
+**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9).==
 
 ## Five cares, until I say they are mended
 
@@ -47,6 +47,12 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach 9edced6a && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - New: after a scan, "Next page" opens the camera again; hold "Scan" to read a screenshot or a photo you already have
+    - **One care until the iPhone has 0.83.0:** do not change the same book's title, author, length or stars on both phones while one of them is offline: one of the two changes would be lost
 - [ ] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.63.0"`
