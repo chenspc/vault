@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 30 December 2026, 00:35 UTC, by the Claude lead==
+==Last brought up to date: 30 December 2026, 02:40 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9).==
+**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==First, one look: the stop of 02:17 (step 1). Then, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9).==
 
 ## Five cares, until I say they are mended
 
@@ -47,6 +47,36 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **1. The stop of 02:17 (1 min, the first thing).** The guard found something shaped like a key in a piece's commits on the Linux machine and pushed nothing. Most likely it is a made-up one in a test, but only you can look. On your MacBook, paste the whole block; it prints no key, only what kind it is and whether it looks made up. Send me what it prints:
+```
+ssh oberon@uranus python3 - <<'EOF'
+import glob,os,re,subprocess as s
+B="a67b07142df1c86b57c4bebf5db9e3a22d1aed82"; T="0dd14c2560699c5a75fca6d828c6e4fe94acaa39"
+h=os.path.expanduser("~/channel/")
+g=lambda d,*a:s.run(["git","-C",d,*a],capture_output=True)
+R=[d for d in glob.glob(h+"team*")+glob.glob(h+"sandbox*/*") if os.path.isdir(d) and g(d,"cat-file","-e",T).returncode==0]
+if not R: raise SystemExit("NOT FOUND")
+t=g(R[0],"log","--no-ext-diff","--no-renames","--format=@@msg%n%B","-a","-p",B+".."+T).stdout.decode("utf8","replace").split("\n")
+P=re.compile(r"(?<![A-Za-z0-9_])(github_pat_|gh[pousr]_|sk-ant-|AIza|AKIA)([A-Za-z0-9_-]{8,})|-----BEGIN [A-Z ]*PRIVATE KEY-----(.*)")
+f="message"; seen={}
+for i,l in enumerate(t):
+    if l.startswith("@@msg"): f="message"
+    if l.startswith("+++ "): f=l[6:]; continue
+    if f!="message" and not l.startswith("+"): continue
+    for m in P.finditer(l):
+        if m[1]: k,v=m[1],m[2]
+        else: k,v="PRIVATE KEY",re.sub(r"\\n|[^A-Za-z0-9+/=]","",m[3]+"".join(x[1:] for x in t[i+1:i+4]))[:200]
+        seen.setdefault((k,v),(f,l))
+bad=0
+for (k,v),(f,l) in seen.items():
+    w=re.search(r"(?i)fake|example|made.?up|test|dummy|invent|not.?a|abcdef|012345|123456|(.)\1{4}",v)
+    few=len(set(v.lower()))<=10
+    real=k=="PRIVATE KEY" and re.match(r"MII|b3BlbnNzaC1rZXktdjE",v) and len(v)>=100
+    ok=(w or few or (k=="PRIVATE KEY" and not real)); bad+=not ok
+    print("made up" if ok else "LOOK", "|", k, "|", f, "| length", len(v), "| different characters", len(set(v)))
+print("shapes looked at:",len(seen),"| to look at:",bad)
+EOF
+```
 - [ ] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 9edced6a && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
