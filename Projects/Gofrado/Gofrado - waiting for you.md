@@ -3,14 +3,15 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 30 December 2026, 05:32 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 05:20 UTC, by the Claude lead==
 
-**Where things are:** your iPhone has 0.81.0 and the Mac's service is 0.62.0 (your message, 19:11); your Pixel has 0.10.0; whether your iPad has 0.81.0 I do not know yet. Run 34 goes on until the end of 3 January. ==Left for you, when it suits you: the Mac's service 0.63.0 (step 8) and Android 0.11.0 (step 9). iPhone 0.82.0 is with Google for its last check.==
+**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.85.0, 2 to 4 January
 
-## Five cares, until I say they are mended
+## Six cares, until I say they are mended
 
+- **"Claude explains words" in Settings closes itself before you can tap Allow,** while your Mac is set up (your recording, 31 December). The way round, read in the code and not tried on a phone: Library, "Add a book", "Scan the cover", a front cover with no barcode, then Allow; that one photo goes to Claude. Mended in 0.85.0
 - **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
-- **An export is whole only when its folder holds `entries.gofrado`,** which is written last. If the phone was full or Gofrado closed on the way, make it again. Mended in 0.82.0
+- **An export made on an iPad older than 0.82.0 is whole only when its folder holds `entries.gofrado`,** which is written last. Mended on your iPhone with 0.82.0
 
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
@@ -38,23 +39,57 @@ cd ~/Code/android-try && git fetch origin && git checkout --detach ff84a29d && /
 python3 -c 'import json,os;p=os.path.expanduser("~/Library/Application Support/Gofrado command centre/config.json");d=json.load(open(p));d.setdefault("pressure",{})["reset_feeds"]=True;s=json.dumps(d,indent=2);open(p,"w").write(s)' && chen cc
 ```
 - [x] **6. iPhone 0.81.0 (10 min, then Apple's wait).** Google passed it, every check passes, and your data went from 0.80.0 to it and back with nothing lost
-    - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
-    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+    - [x] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
 ```
 chen update && chen testflight
 ```
     - [x] Sent; on TestFlight since 18:08
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
-    - [ ] Gofrado may ask once more whether Claude may be asked: the page says what is sent
+    - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach f1bc77e7 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - **What you may notice, once:** some cards of a word with several meanings come on another day, the day your iPhone 0.84.0 gives them. In a made-up year 15 of 140 cards moved. A card now down to one meaning keeps the answers you gave that meaning. No answer is lost
+    - Nothing else looks different: a change that cannot be finished now leaves nothing half done, and signing out stops a long sending at once
+    - **The way back:** 0.12.0 read a 0.13.0 export whole in Google's test. If something is wrong, tell me before you change anything
+- [x] **13. iPhone 0.84.0, in place of 0.83.0 (10 min, then Apple's wait).** It holds all of 0.83.0; step 11 is not needed any more. Google passed it, and all 36,675 checks pass. A made-up year of 0.82.0 and one of 0.83.0 were opened by it: nothing lost, no card's date moved
+    - [x] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [x] When TestFlight shows 0.84.0: Update, on the iPad too, and best on the same day. Never delete the app first
+    - **New:** each meaning of a word has its own dates (Settings, Cards, "Several meanings"); each sentence on a card names its book; "Also here" on a page; in a book's Notes, the book in page order
+    - "Read first" stays as you set it
+    - **Beside the older one:** an answer to one meaning is set aside by a phone or an iPad that is not updated yet, and by the Pixel some cards come on another day until its next version. Nothing is lost
+    - **The way back:** TestFlight still has 0.82.0, and it reads all of your answers; but one to a single meaning rests there until you are on 0.84.0 again. If something is wrong, tell me before you change anything
+- [x] **12. Android 0.12.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.11.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.11.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach b52924ba && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - New: "Save the older file" after an export that failed; every meeting with a person in a book is kept; the nights the clocks change no longer move a card's day
+    - **One care until iPhone 0.85.0:** for a person you have met more than 40 times in a book, add new meetings on the Pixel, not on the iPhone: the iPhone still takes the oldest away
+- [x] **10. iPhone 0.82.0, with "Read first" (10 min, then Apple's wait).** Google passed it, and all 35,778 checks pass
+    - [x] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [x] When TestFlight shows 0.82.0: Update. Never delete the app first
+    - [x] After the update everything looks as before: "Read first" is off. Turn it on in Settings, under Try out
+    - [ ] Then the 10-minute test, when a book is at hand: photograph two pages, touch three words, tap Done. Tell me what got in the way: [[Gofrado - when your reading is needed]], 1
+    - **The way back:** Drawer, Settings, Try out: turn "Read first" off. The five tabs are back at once, and nothing you saved is lost
 - [x] **1. The stop of 02:17:** done, 30 December, 05:29 (your message). One key's shape, made up, in a test. The stop is lifted
-- [ ] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **9. Android 0.11.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.10.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.10.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach 9edced6a && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
     - New: after a scan, "Next page" opens the camera again; hold "Scan" to read a screenshot or a photo you already have
     - **One care until the iPhone has 0.83.0:** do not change the same book's title, author, length or stars on both phones while one of them is offline: one of the two changes would be lost
-- [ ] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+- [x] **8. The Mac's service 0.63.0 (5 min), any day.** Google passed it. Your phone can then ask for the sentences you marked before 0.81.0; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.63.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
@@ -86,6 +121,83 @@ chen update && chen pollers --wait
     - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.61.0 && cp -Rp state state-before-0.61.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
         - It ends with "Done. duo-service 0.61.0 now starts at login"
     - What it brings: a title you correct in an article stays corrected; the phone can be given every book your Mac holds; pages logged late are counted on their own day (the last two are used by the next versions of the app)
+
+## From 4 January, not before: the workshop's four guards (20 min)
+
+They make it harder for a worker on Linux or the Studio to write what it should not, or to let one of your keys out. Google passed them, and passed the script that puts them up. **It does nothing while a job is running,** and until the end of 3 January one always is; so it waits until the run is over. Nothing else waits for it. Each machine: first a look that changes nothing, then the change; `--back` undoes it.
+
+### On the MacBook
+
+- [ ] Bring the clone to `main`, and the command centre:
+
+```
+chen update && chen cc
+```
+
+- [ ] Send to Linux. No password (your own ssh, `chen@uranus`). It stops if `~/walls-up-sent` is already there; it ends `sent <commit> to chen@uranus`:
+
+```
+H=chen@uranus; test -r "$HOME/.config/gofrado/leak-patterns" && TEAM="${GOFRADO_TEAM:-$(cd "$(dirname "$(realpath "$(command -v chen)")")/.." && pwd)}" && test -f "$TEAM/tools/walls-up" && C="$(git -C "$TEAM" rev-parse main)" && F=(tools/walls-up tools/channel-systemd/claude-linux-settings.json tools/gofrado-studio/push tools/gofrado-agy/push tools/gofrado-agy/talion-settings.json) && git -C "$TEAM" archive "$C" "${F[@]}" | ssh "$H" 'umask 077 && mkdir -m 700 walls-up-sent && tar -x -f - -C walls-up-sent' && { echo "commit $C"; git -C "$TEAM" ls-tree "$C" -- "${F[@]}"; } | ssh "$H" 'umask 077 && cat > walls-up-sent/sent.txt' && ssh "$H" 'umask 077 && cat > walls-up-sent/leak-patterns' < "$HOME/.config/gofrado/leak-patterns" && echo "sent $C to $H" || echo "NOT SENT: say so to the lead"
+```
+
+- [ ] Send to the Studio: the same block with its first word changed, ending `sent <commit> to chen@menglou`:
+
+```
+H=chen@menglou; test -r "$HOME/.config/gofrado/leak-patterns" && TEAM="${GOFRADO_TEAM:-$(cd "$(dirname "$(realpath "$(command -v chen)")")/.." && pwd)}" && test -f "$TEAM/tools/walls-up" && C="$(git -C "$TEAM" rev-parse main)" && F=(tools/walls-up tools/channel-systemd/claude-linux-settings.json tools/gofrado-studio/push tools/gofrado-agy/push tools/gofrado-agy/talion-settings.json) && git -C "$TEAM" archive "$C" "${F[@]}" | ssh "$H" 'umask 077 && mkdir -m 700 walls-up-sent && tar -x -f - -C walls-up-sent' && { echo "commit $C"; git -C "$TEAM" ls-tree "$C" -- "${F[@]}"; } | ssh "$H" 'umask 077 && cat > walls-up-sent/sent.txt' && ssh "$H" 'umask 077 && cat > walls-up-sent/leak-patterns' < "$HOME/.config/gofrado/leak-patterns" && echo "sent $C to $H" || echo "NOT SENT: say so to the lead"
+```
+
+### On Linux: `ssh chen@uranus`
+
+- [ ] Look. `sudo` asks for **your password on uranus**. Its first line names the commit the MacBook said; then one line a row (`stands`, `missing`, `would put`); nothing changes:
+
+```
+sudo /usr/bin/python3 -I ~/walls-up-sent/tools/walls-up linux --patterns-from ~/walls-up-sent/leak-patterns
+```
+
+- [ ] Put the rows up (`sudo` may ask for your password on uranus again):
+
+```
+sudo /usr/bin/python3 -I ~/walls-up-sent/tools/walls-up linux --do --patterns-from ~/walls-up-sent/leak-patterns
+```
+
+- [ ] Take the folder away (no password), then `exit`:
+
+```
+rm -rf ~/walls-up-sent
+```
+
+### On the Studio: `ssh chen@menglou`
+
+- [ ] Look. `sudo` asks for **your password on menglou**:
+
+```
+sudo /usr/bin/python3 -I ~/walls-up-sent/tools/walls-up studio --patterns-from ~/walls-up-sent/leak-patterns
+```
+
+- [ ] Put the rows up (`sudo` may ask for your password on menglou again):
+
+```
+sudo /usr/bin/python3 -I ~/walls-up-sent/tools/walls-up studio --do --patterns-from ~/walls-up-sent/leak-patterns
+```
+
+- [ ] Take the folder away (no password), then `exit`:
+
+```
+rm -rf ~/walls-up-sent
+```
+
+### Last, on the MacBook
+
+- [ ] Bring every poller up to date:
+
+```
+chen pollers --wait
+```
+
+### What you see when it went well
+
+- The first line is `walls-up: from commit <the commit the MacBook said>`. Every row says `done` or `stands`; `patterns` says `same`; every `proof` says `refused`; `managed-claude` gives its md5's first eight before and after. A second `--do` says `stands` on every row.
+- A `STOP` row was left as it was, its reason on its line (a file not as it was sent stops there). A `NOT SO` proof means a wall did not hold: run the same line with `--back` in place of `--do`, and tell the lead. `--back` names the run it puts back (the last `--do` that changed anything, kept in root's own folder) and puts back every row of it; a row changed since is left, said on its line.
 
 ## No hurry
 
