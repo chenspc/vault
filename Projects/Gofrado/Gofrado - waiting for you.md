@@ -47,13 +47,13 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
-- [ ] **13. iPhone 0.84.0, in place of 0.83.0 (10 min, then Apple's wait).** It holds all of 0.83.0; step 11 is not needed any more. Google passed it, and all 36,675 checks pass. A made-up year of 0.82.0 and one of 0.83.0 were opened by it: nothing lost, no card's date moved
-    - [ ] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
-    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+- [x] **13. iPhone 0.84.0, in place of 0.83.0 (10 min, then Apple's wait).** It holds all of 0.83.0; step 11 is not needed any more. Google passed it, and all 36,675 checks pass. A made-up year of 0.82.0 and one of 0.83.0 were opened by it: nothing lost, no card's date moved
+    - [x] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
 ```
 chen update && chen testflight
 ```
-    - [ ] When TestFlight shows 0.84.0: Update, on the iPad too, and best on the same day. Never delete the app first
+    - [x] When TestFlight shows 0.84.0: Update, on the iPad too, and best on the same day. Never delete the app first
     - **New:** each meaning of a word has its own dates (Settings, Cards, "Several meanings"); each sentence on a card names its book; "Also here" on a page; in a book's Notes, the book in page order
     - "Read first" stays as you set it
     - **Beside the older one:** an answer to one meaning is set aside by a phone or an iPad that is not updated yet, and by the Pixel some cards come on another day until its next version. Nothing is lost
