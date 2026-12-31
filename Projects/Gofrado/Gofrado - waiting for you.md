@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 31 December 2026, 13:45 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 15:21 UTC, by the Claude lead==
 
 **Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: iPhone 0.85.0 and Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.85.0, on the iPhone and the iPad the same day (step 15); Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: the Mac's service 0.64.0, in a day or two
 
@@ -16,6 +16,14 @@
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
+
+## Questions for you (a word each is enough; nothing stands still)
+
+- [ ] **1. One page for a book:** may it go into 0.86.0? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
+- [ ] **2. A highlight of any length:** (a) may I build it as drawn: hold a word, then move the two ends? (b) may the hold work also while you mark words? (c) in "Mark sentences" the taps stay as they are and only the hold is new: all right? *I suggest yes to all three*
+- [ ] **3. An hour that Gofrado set:** may your synced things hold one more small record, which says "Gofrado set 06:00 for a new reader"? Then a phone with older cards can tell it from an hour you chose. Example: a friend's new iPhone sets 06:00; their iPad, with cards from before, joins; both go back to 18:00. *I suggest yes*
+- [ ] **4. Covers from the Internet Archive:** Open Library keeps many covers there and sends the app on to `archive.org`. May Gofrado follow? The Internet Archive then sees your iPhone's internet address and which cover was asked. Without it many covers stay drawn ones. *I suggest yes*
+- [ ] **5. Covers of books you added on another device:** may each device fetch them too, while "Find books in Open Library" is on? Open Library then gets the numbers of those covers, and Settings can no longer say "not your other books". *I suggest yes*
 
 ## The new version, and your MacBook
 
