@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 31 December 2026, 01:10 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 05:20 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Nothing is waiting to be installed. Run 34 goes on until the end of 3 January. ==Left for you: the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.85.0, 2 to 4 January
+**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.85.0, 2 to 4 January
 
 ## Six cares, until I say they are mended
 
@@ -48,6 +48,13 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable
+```
+cd ~/Code/android-try && git fetch origin && git checkout --detach f1bc77e7 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
+```
+    - **What you may notice, once:** some cards of a word with several meanings come on another day, the day your iPhone 0.84.0 gives them. In a made-up year 15 of 140 cards moved. A card now down to one meaning keeps the answers you gave that meaning. No answer is lost
+    - Nothing else looks different: a change that cannot be finished now leaves nothing half done, and signing out stops a long sending at once
+    - **The way back:** 0.12.0 read a 0.13.0 export whole in Google's test. If something is wrong, tell me before you change anything
 - [x] **13. iPhone 0.84.0, in place of 0.83.0 (10 min, then Apple's wait).** It holds all of 0.83.0; step 11 is not needed any more. Google passed it, and all 36,675 checks pass. A made-up year of 0.82.0 and one of 0.83.0 were opened by it: nothing lost, no card's date moved
     - [x] On the iPhone: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
     - [x] On your MacBook, one line; it tells you each step and asks before it sends:
