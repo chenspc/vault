@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 31 December 2026, 16:20 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 17:21 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: iPhone 0.85.0 and Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.85.0, on the iPhone and the iPad the same day (step 15); Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: the Mac's service 0.64.0, in a day or two
+**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: iPhone 0.85.0, Android 0.13.0 and the Mac's service 0.64.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.85.0, on the iPhone and the iPad the same day (step 15); Android 0.13.0, any day (step 14); the Mac's service 0.64.0, any day (step 16); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.86.0, in January
 
 ## Six cares, until I say they are mended
 
@@ -57,6 +57,15 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **16. The Mac's service 0.64.0 (5 min), any day.** Google checked it, read it whole and passed it. The line on your iPhone, "Your Mac reads a newer space", should then go by itself; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.64.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.64.0 && cp -Rp state state-before-0.64.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.64.0 now starts at login and restarts if it stops."
+    - [ ] Then close Gofrado on the iPhone and on the iPad and open it again on each. If the line is still there, tell me: one small file has to be moved aside, and I give you the line for it
+    - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.63.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.63.0 && ./deploy/install.sh`
 - [ ] **15. iPhone 0.85.0, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It mends "Claude explains words" closing itself. Google read it whole and passed it, and all 37,567 checks pass. Made-up years of 0.83.0 and 0.84.0 were opened by it: nothing lost, no card's date moved. None of it was tried on a real phone
     - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
     - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
