@@ -58,7 +58,7 @@ chen update && chen testflight
     - "Read first" stays as you set it
     - **Beside the older one:** an answer to one meaning is set aside by a phone or an iPad that is not updated yet, and by the Pixel some cards come on another day until its next version. Nothing is lost
     - **The way back:** TestFlight still has 0.82.0, and it reads all of your answers; but one to a single meaning rests there until you are on 0.84.0 again. If something is wrong, tell me before you change anything
-- [ ] **12. Android 0.12.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.11.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.11.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **12. Android 0.12.0 on the Pixel (5 min), any day.** Google passed this very version. It goes over 0.11.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip: there is no way back to 0.11.0 without it. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach b52924ba && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
