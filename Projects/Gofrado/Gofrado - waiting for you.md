@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 31 December 2026, 17:21 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 20:58 UTC, by the Claude lead==
 
 **Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: iPhone 0.85.0, Android 0.13.0 and the Mac's service 0.64.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.85.0, on the iPhone and the iPad the same day (step 15); Android 0.13.0, any day (step 14); the Mac's service 0.64.0, any day (step 16); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.86.0, in January
 
@@ -25,6 +25,14 @@
 - [ ] **3. An hour that Gofrado set:** may your synced things hold one more small record, which says "Gofrado set 06:00 for a new reader"? Then a phone with older cards can tell it from an hour you chose. Example: a friend's new iPhone sets 06:00; their iPad, with cards from before, joins; both go back to 18:00. *I suggest yes*
 - [ ] **4. Covers from the Internet Archive:** Open Library keeps many covers there and sends the app on to `archive.org`. May Gofrado follow? The Internet Archive then sees your iPhone's internet address and which cover was asked. Without it many covers stay drawn ones. *I suggest yes*
 - [ ] **5. Covers of books you added on another device:** may each device fetch them too, while "Find books in Open Library" is on? Open Library then gets the numbers of those covers, and Settings can no longer say "not your other books". *I suggest yes*
+- [ ] **6. A friend's first day with no Mac:** seven small changes, drawn on one sheet in the chat (31 December, 21:05; the numbers are the pictures'). May I build them all as drawn? If one is wrong, name its letter. *I suggest yes to all.* Your own phone keeps its Library and its Settings as they are
+    - a. The first book of a phone with no Mac goes on Reading by itself, with "Not yet" to take it back (2)
+    - b. A passage typed after it is offered that book, one tap, never set by itself (5). This one you would meet too, when a passage has no source and a book is being read
+    - c. "Look it up on Open Library" asks once and turns it on where you are (7)
+    - d. An empty Review speaks only of what needs nothing (9)
+    - e. Settings opens on cards and reading, Keep in step lower, while there is no Mac and Keep in step is off (11)
+    - f. An empty Library says one thing (13)
+    - g. A passage that is not English is no longer called English words (15); cutting Chinese into words waits for a paper of its own
 
 ## The new version, and your MacBook
 
