@@ -48,7 +48,7 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
-- [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable
+- [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach f1bc77e7 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
