@@ -3,13 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 31 December 2026, 05:20 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 13:45 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.85.0, 2 to 4 January
+**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: iPhone 0.85.0 and Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.85.0, on the iPhone and the iPad the same day (step 15); Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: the Mac's service 0.64.0, in a day or two
 
 ## Six cares, until I say they are mended
 
-- **"Claude explains words" in Settings closes itself before you can tap Allow,** while your Mac is set up (your recording, 31 December). The way round, read in the code and not tried on a phone: Library, "Add a book", "Scan the cover", a front cover with no barcode, then Allow; that one photo goes to Claude. Mended in 0.85.0
+- **"Claude explains words" in Settings closes itself before you can tap Allow,** while your Mac is set up (your recording, 31 December). The way round, read in the code and not tried on a phone: Library, "Add a book", "Scan the cover", a front cover with no barcode, then Allow; that one photo goes to Claude. Mended in 0.85.0, which is ready (step 15)
 - **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
 - **An export made on an iPad older than 0.82.0 is whole only when its folder holds `entries.gofrado`,** which is written last. Mended on your iPhone with 0.82.0
 
@@ -48,6 +48,17 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **15. iPhone 0.85.0, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It mends "Claude explains words" closing itself. Google read it whole and passed it, and all 37,567 checks pass. Made-up years of 0.83.0 and 0.84.0 were opened by it: nothing lost, no card's date moved. None of it was tried on a real phone
+    - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [ ] When TestFlight shows 0.85.0: Update, **the iPhone and the iPad on the same day.** Never delete the app first
+    - **Why the same day:** 0.85.0 keeps every meeting with a person in a book. A device still on 0.84.0 that adds one more past the 40th takes the oldest away, on both
+    - [ ] Then in Settings turn on "Claude explains words": the page should stay open until you tap Allow or "Not now"
+    - **New besides:** a change that fails part way leaves nothing half saved; days hold when you travel; a phone put back from a backup loses nothing; the Library is quick with many books
+    - **The way back:** TestFlight still has 0.84.0, and it reads what 0.85.0 wrote; but of the meetings with one person it keeps only the newest 40. If something is wrong, tell me before you change anything
 - [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach f1bc77e7 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
