@@ -3,12 +3,13 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 30 December 2026, 22:40 UTC, by the Claude lead==
+==Last brought up to date: 31 December 2026, 01:10 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 30 December, 09:13: your iPhone has 0.82.0, your Pixel 0.11.0, the Mac's service is 0.63.0, and your iPad has 0.81.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.84.0, cards that know your books (step 13); Android 0.12.0, any day (step 12); and the 10-minute test of "Read first" when a book is at hand (step 10, its last box).==
+**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Nothing is waiting to be installed. Run 34 goes on until the end of 3 January. ==Left for you: the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.85.0, 2 to 4 January
 
-## Five cares, until I say they are mended
+## Six cares, until I say they are mended
 
+- **"Claude explains words" in Settings closes itself before you can tap Allow,** while your Mac is set up (your recording, 31 December). The way round, read in the code and not tried on a phone: Library, "Add a book", "Scan the cover", a front cover with no barcode, then Allow; that one photo goes to Claude. Mended in 0.85.0
 - **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
 - **An export made on an iPad older than 0.82.0 is whole only when its folder holds `entries.gofrado`,** which is written last. Mended on your iPhone with 0.82.0
 
