@@ -21,7 +21,7 @@
 
 One. Questions 1 to 7 of 1 January are answered (17:04): yes to all; your friend has books of both directions and both kinds of characters.
 
-- [ ] **Your Mac app's Library:** does it show your own books, or is it empty?
+- [ ] **The Gofrado on your Mac: how did you install it,** from TestFlight, or from Xcode? It decides which of the two Mac versions is mended first
 - [x] **1. One page for a book:** may it go into 0.86.1? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
 - [x] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.1 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
 - [x] **1c. The opened Duo, in Capture:** the left half gets "This page", with each word you marked level with its line, and two arrows that change the two sides. You passed its drawing on 27 December; it comes together with 1b. Its picture as built is in the chat, 1 January, 04:55. May it go into the next version? *I suggest yes.* (1 January, 13:15: both faults found in it are settled: a word's card at the foot of the page stands whole above "Capture", and nothing moves after a scroll. The new picture is in the chat)
