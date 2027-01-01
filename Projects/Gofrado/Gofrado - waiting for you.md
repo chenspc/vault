@@ -5,7 +5,7 @@
 
 ==Last brought up to date: 1 January 2027, 16:45 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 1 January, 03:14, and your message of 16:23: the Mac's service is 0.64.0, your Pixel has 0.13.0, iPhone 0.85.0 was sent to TestFlight. **iPhone 0.86.1 is ready.** Run 34 goes on until the end of 3 January. ==Left for you: step 17, iPhone 0.86.1, on the iPhone and the iPad the same day; from 4 January the four guards== Next: the book covers, 0.87.0
+**Where things are,** by your ticks of 1 January, 03:14, and your message of 16:23: the Mac's service is 0.64.0, your Pixel has 0.13.0, iPhone 0.85.0 was sent to TestFlight. **iPhone 0.86.1 is on your phone.** Run 34 goes on until the end of 3 January. ==Left for you: step 17, iPhone 0.86.1, on the iPhone and the iPad the same day; from 4 January the four guards== Next: the book covers, 0.87.0
 
 ## Six cares, until I say they are mended
 
@@ -73,11 +73,12 @@ chen update && chen testflight
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
 - [ ] **17. iPhone 0.86.1, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It is what you said yes to: one page for a book; the dictionary's lines in Captured; "This page" and the two arrows on the opened Duo; Capture moving up to the saved line. It holds 0.85.0 and 0.86.0 whole, so skip whichever of them you have not installed. Google read it and passed it, and all 38,052 checks pass. Made-up years went between it, 0.86.0 and 0.85.0, both ways: nothing lost, no card's date moved. None of it was tried on a real phone
     - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
-    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
 ```
 chen update && chen testflight
 ```
-    - [ ] When TestFlight shows 0.86.1: Update, **the iPhone, the iPad and the Gofrado on your Mac on the same day.** Never delete the app first
+    - [x] On the iPhone: done, 1 January (your message of 17:59)
+    - [ ] The iPad and the Gofrado on your Mac: Update too, **today if you can, the same day as the iPhone.** Never delete the app first
     - [ ] Settings, "Claude explains words", if you have not tried it since 0.85.0: the page should stay open until you tap Allow or "Not now"
     - **Worth a look, two minutes:** a captured word with no meaning, and tick one of the dictionary's lines; a book's page; the Duo opened, two words marked, and the arrows
     - **The way back:** TestFlight still has the version before it, and that version shows a ticked meaning as the word's meaning. If something is wrong, tell me before you change anything
