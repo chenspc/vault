@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 1 January 2027, 04:55 UTC, by the Claude lead==
+==Last brought up to date: 1 January 2027, 06:00 UTC, by the Claude lead==
 
 **Where things are,** by your ticks of 1 January, 03:14: the Mac's service is 0.64.0, your Pixel has 0.13.0, and iPhone 0.85.0 is sent to TestFlight. I count your iPhone and iPad as 0.84.0 until you tick "Update" in step 15. Run 34 goes on until the end of 3 January. ==Left for you: the last two boxes of step 15 (Update both the same day, then try "Claude explains words"); the questions below; the ten-minute "Read first" test (step 10's last box); from 4 January the four guards==
 
@@ -35,7 +35,8 @@
     - f. An empty Library says one thing (13)
     - g. A passage that is not English is no longer called English words (15); cutting Chinese into words waits for a paper of its own
 - [ ] **7. After you save a thought, may Capture move up just enough to show the line that says so?** Its sheet is in the chat, 31 December, 23:10. With your Mac you would meet it on the opened Duo; closed, the line is in sight already. It never moves where the line is seen, nor while you scroll; "nor while you type" is being built. *I suggest yes*
-- [ ] **8. Covers, as built from your drawing of 27 December:** may they go into 0.87.0 as they look on the sheet in the chat (1 January, 00:15)? *I suggest yes*
+- [ ] **8. Covers, as built from your drawing of 27 December:** may they go into 0.87.0 as they look on the two sheets in the chat (1 January, 06:00: covers from Open Library, and your own photo as the cover)? *I suggest yes*
+- [ ] **9. A photo you replaced:** when you take a new photo of a cover, the old one stays on the iPhone, out of sight, so that you can go back. When may it go by itself? *I suggest after 30 days.* Nothing goes by itself until you answer
 
 ## The new version, and your MacBook
 
