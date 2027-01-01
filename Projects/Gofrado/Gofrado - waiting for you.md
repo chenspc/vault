@@ -3,19 +3,40 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 31 December 2026, 05:20 UTC, by the Claude lead==
+==Last brought up to date: 1 January 2027, 06:00 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: Android 0.13.0. Run 34 goes on until the end of 3 January. ==Left for you: Android 0.13.0, any day (step 14); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.85.0, 2 to 4 January
+**Where things are,** by your ticks of 1 January, 03:14: the Mac's service is 0.64.0, your Pixel has 0.13.0, and iPhone 0.85.0 is sent to TestFlight. I count your iPhone and iPad as 0.84.0 until you tick "Update" in step 15. Run 34 goes on until the end of 3 January. ==Left for you: the last two boxes of step 15 (Update both the same day, then try "Claude explains words"); the questions below; the ten-minute "Read first" test (step 10's last box); from 4 January the four guards==
 
 ## Six cares, until I say they are mended
 
-- **"Claude explains words" in Settings closes itself before you can tap Allow,** while your Mac is set up (your recording, 31 December). The way round, read in the code and not tried on a phone: Library, "Add a book", "Scan the cover", a front cover with no barcode, then Allow; that one photo goes to Claude. Mended in 0.85.0
+- **"Claude explains words" in Settings closes itself before you can tap Allow,** while your Mac is set up (your recording, 31 December). The way round, read in the code and not tried on a phone: Library, "Add a book", "Scan the cover", a front cover with no barcode, then Allow; that one photo goes to Claude. Mended in 0.85.0, which is ready (step 15)
 - **On an iPad older than 0.81.0, do not open a thought from "Captured"** while your Mac is set up: Gofrado very likely closes. The thought is saved. Mended in 0.81.0, which your iPhone has
 - **An export made on an iPad older than 0.82.0 is whole only when its folder holds `entries.gofrado`,** which is written last. Mended on your iPhone with 0.82.0
 
 - **Mended on your iPhone and your iPad.** If Gofrado is on another iPad of yours with a version older than 0.78.1: update it, or give it a few seconds after you open it before you change anything there. While it brings your devices in step, an older copy can take the place of what you change
 - **Do not delete Gofrado from either phone.** Put on again, it would not find its own things in Dropbox
 - **On the iPhone, if a book's Chapters page reached from Your Mac shows an error at the top,** leave it and open it again before you add anything. What you add there can replace the list your Mac holds
+
+## Questions for you (a word each is enough; nothing stands still)
+
+- [ ] **1. One page for a book:** may it go into 0.86.0? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
+- [ ] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.0 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
+- [ ] **1c. The opened Duo, in Capture:** the left half gets "This page", with each word you marked level with its line, and two arrows that change the two sides. You passed its drawing on 27 December; it comes together with 1b. Its picture as built is in the chat, 1 January, 04:55. May it go into 0.86.0? *I suggest yes*
+- [ ] **2. A highlight of any length:** (a) may I build it as drawn: hold a word, then move the two ends? (b) may the hold work also while you mark words? (c) in "Mark sentences" the taps stay as they are and only the hold is new: all right? *I suggest yes to all three*
+- [ ] **3. An hour that Gofrado set:** may your synced things hold one more small record, which says "Gofrado set 06:00 for a new reader"? Then a phone with older cards can tell it from an hour you chose. Example: a friend's new iPhone sets 06:00; their iPad, with cards from before, joins; both go back to 18:00. *I suggest yes*
+- [ ] **4. Covers from the Internet Archive:** Open Library keeps many covers there and sends the app on to `archive.org`. May Gofrado follow? The Internet Archive then sees your iPhone's internet address and which cover was asked. Without it many covers stay drawn ones. *I suggest yes*
+- [ ] **5. Covers of books you added on another device:** may each device fetch them too, while "Find books in Open Library" is on? Open Library then gets the numbers of those covers, and Settings can no longer say "not your other books". *I suggest yes*
+- [ ] **6. A friend's first day with no Mac:** seven small changes, drawn on one sheet in the chat (31 December, 21:05; the numbers are the pictures'). May I build them all as drawn? If one is wrong, name its letter. *I suggest yes to all.* Your own phone keeps its Library and its Settings as they are
+    - a. The first book of a phone with no Mac goes on Reading by itself, with "Not yet" to take it back (2)
+    - b. A passage typed after it is offered that book, one tap, never set by itself (5). This one you would meet too, when a passage has no source and a book is being read
+    - c. "Look it up on Open Library" asks once and turns it on where you are (7)
+    - d. An empty Review speaks only of what needs nothing (9)
+    - e. Settings opens on cards and reading, Keep in step lower, while there is no Mac and Keep in step is off (11)
+    - f. An empty Library says one thing (13)
+    - g. A passage that is not English is no longer called English words (15); cutting Chinese into words waits for a paper of its own
+- [ ] **7. After you save a thought, may Capture move up just enough to show the line that says so?** Its sheet is in the chat, 31 December, 23:10. With your Mac you would meet it on the opened Duo; closed, the line is in sight already. It never moves where the line is seen, nor while you scroll; "nor while you type" is being built. *I suggest yes*
+- [ ] **8. Covers, as built from your drawing of 27 December:** may they go into 0.87.0 as they look on the two sheets in the chat (1 January, 06:00: covers from Open Library, and your own photo as the cover)? *I suggest yes*
+- [ ] **9. A photo you replaced:** when you take a new photo of a cover, the old one stays on the iPhone, out of sight, so that you can go back. When may it go by itself? *I suggest after 30 days.* Nothing goes by itself until you answer
 
 ## The new version, and your MacBook
 
@@ -48,7 +69,27 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
-- [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **16. The Mac's service 0.64.0 (5 min), any day.** Google checked it, read it whole and passed it. The line on your iPhone, "Your Mac reads a newer space", should then go by itself; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+    - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
+        - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.64.0"`
+    - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
+        - It must print `0`. If it prints anything else, stop and tell me
+    - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.64.0 && cp -Rp state state-before-0.64.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
+        - It ends with "Done. duo-service 0.64.0 now starts at login and restarts if it stops."
+    - [x] Then close Gofrado on the iPhone and on the iPad and open it again on each. If the line is still there, tell me: one small file has to be moved aside, and I give you the line for it
+    - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.63.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.63.0 && ./deploy/install.sh`
+- [x] **15. iPhone 0.85.0, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It mends "Claude explains words" closing itself. Google read it whole and passed it, and all 37,567 checks pass. Made-up years of 0.83.0 and 0.84.0 were opened by it: nothing lost, no card's date moved. None of it was tried on a real phone
+    - [x] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
+```
+chen update && chen testflight
+```
+    - [ ] When TestFlight shows 0.85.0: Update, **the iPhone and the iPad on the same day.** Never delete the app first
+    - **Why the same day:** 0.85.0 keeps every meeting with a person in a book. A device still on 0.84.0 that adds one more past the 40th takes the oldest away, on both
+    - [ ] Then in Settings turn on "Claude explains words": the page should stay open until you tap Allow or "Not now"
+    - **New besides:** a change that fails part way leaves nothing half saved; days hold when you travel; a phone put back from a backup loses nothing; the Library is quick with many books
+    - **The way back:** TestFlight still has 0.84.0, and it reads what 0.85.0 wrote; but of the meetings with one person it keeps only the newest 40. If something is wrong, tell me before you change anything
+- [x] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach f1bc77e7 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
