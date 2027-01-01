@@ -19,7 +19,12 @@
 
 ## Questions for you
 
-None. The eight of 1 January are answered (17:15).
+Four, for talking over, asked on 1 January at 18:05 with two sheets in the lead's chat (reading in other languages). None holds up what is being built.
+
+- [ ] **1. A page printed upright:** after you photograph it, does it stay upright? *Suggested: set across first, upright later*
+- [ ] **2. A word that has a reading** (kana, pinyin, Arabic vowels): one tap on its card shows the reading and the meaning, each marked by itself? *Suggested: yes*
+- [ ] **3. Your Arabic:** the vowels over the word you touch only, or over the whole page too, by a button? *Suggested: both, the page's by a button*
+- [ ] **4. Gofrado's own buttons in Chinese,** for friends whose phone is in Chinese: before the friends' week, or after it? *Suggested: after*
 
 - [x] **1. One page for a book:** may it go into 0.86.1? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
 - [x] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.1 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
