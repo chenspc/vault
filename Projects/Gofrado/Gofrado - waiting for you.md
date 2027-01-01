@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 1 January 2027, 00:04 UTC, by the Claude lead==
+==Last brought up to date: 1 January 2027, 03:50 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 31 December, 00:47: your iPhone and your iPad have 0.84.0, your Pixel 0.12.0, the Mac's service is 0.63.0. Ready: iPhone 0.85.0, Android 0.13.0 and the Mac's service 0.64.0. Run 34 goes on until the end of 3 January. ==Left for you: iPhone 0.85.0, on the iPhone and the iPad the same day (step 15); Android 0.13.0, any day (step 14); the Mac's service 0.64.0, any day (step 16); the 10-minute test of "Read first" (the last box of step 10), when a book is at hand.== Next: iPhone 0.86.0, in January
+**Where things are,** by your ticks of 1 January, 03:14: the Mac's service is 0.64.0, your Pixel has 0.13.0, and iPhone 0.85.0 is sent to TestFlight. I count your iPhone and iPad as 0.84.0 until you tick "Update" in step 15. Run 34 goes on until the end of 3 January. ==Left for you: the last two boxes of step 15 (Update both the same day, then try "Claude explains words"); the questions below; the ten-minute "Read first" test (step 10's last box); from 4 January the four guards==
 
 ## Six cares, until I say they are mended
 
