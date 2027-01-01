@@ -67,18 +67,18 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
-- [ ] **16. The Mac's service 0.64.0 (5 min), any day.** Google checked it, read it whole and passed it. The line on your iPhone, "Your Mac reads a newer space", should then go by itself; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
+- [x] **16. The Mac's service 0.64.0 (5 min), any day.** Google checked it, read it whole and passed it. The line on your iPhone, "Your Mac reads a newer space", should then go by itself; on the Mac nothing looks different. On your MacBook, one line at a time, each only if the one before went well:
     - `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git rev-parse --short HEAD && git pull --ff-only && grep '^version' pyproject.toml`
         - Keep the seven letters it prints first: they are the way back. The last line must say `version = "0.64.0"`
     - `cd /Users/chen && launchctl bootout gui/$(id -u)/local.duo-service ; sleep 2 ; if [ -f /Users/chen/.config/gofrado-service/env ]; then grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/gofrado-service/env || true; else grep -Ec '^[[:space:]]*(GOFRADO|DUO)_STATE_DIR=' /Users/chen/.config/duo-service/env || true; fi`
         - It must print `0`. If it prints anything else, stop and tell me
     - `cd /Users/chen/.local/share/duo-service && test ! -e state-before-0.64.0 && cp -Rp state state-before-0.64.0 && cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && ./deploy/install.sh`
         - It ends with "Done. duo-service 0.64.0 now starts at login and restarts if it stops."
-    - [ ] Then close Gofrado on the iPhone and on the iPad and open it again on each. If the line is still there, tell me: one small file has to be moved aside, and I give you the line for it
+    - [x] Then close Gofrado on the iPhone and on the iPad and open it again on each. If the line is still there, tell me: one small file has to be moved aside, and I give you the line for it
     - **The way back,** if something is wrong: `cd /Users/chen/Library/CloudStorage/Dropbox/_claude/exploration/duo-service && git worktree add --detach /Users/chen/Code/duo-service-0.63.0 <the seven letters> && cd /Users/chen/Code/duo-service-0.63.0 && ./deploy/install.sh`
-- [ ] **15. iPhone 0.85.0, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It mends "Claude explains words" closing itself. Google read it whole and passed it, and all 37,567 checks pass. Made-up years of 0.83.0 and 0.84.0 were opened by it: nothing lost, no card's date moved. None of it was tried on a real phone
-    - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
-    - [ ] On your MacBook, one line; it tells you each step and asks before it sends:
+- [x] **15. iPhone 0.85.0, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It mends "Claude explains words" closing itself. Google read it whole and passed it, and all 37,567 checks pass. Made-up years of 0.83.0 and 0.84.0 were opened by it: nothing lost, no card's date moved. None of it was tried on a real phone
+    - [x] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [x] On your MacBook, one line; it tells you each step and asks before it sends:
 ```
 chen update && chen testflight
 ```
@@ -87,7 +87,7 @@ chen update && chen testflight
     - [ ] Then in Settings turn on "Claude explains words": the page should stay open until you tap Allow or "Not now"
     - **New besides:** a change that fails part way leaves nothing half saved; days hold when you travel; a phone put back from a backup loses nothing; the Library is quick with many books
     - **The way back:** TestFlight still has 0.84.0, and it reads what 0.85.0 wrote; but of the meetings with one person it keeps only the newest 40. If something is wrong, tell me before you change anything
-- [ ] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
+- [x] **14. Android 0.13.0 on the Pixel (5 min), any day.** Google passed this very version, and tried it beside 0.12.0 both ways: nothing lost. It goes over 0.12.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything", and keep the zip. Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`:
 ```
 cd ~/Code/android-try && git fetch origin && git checkout --detach f1bc77e7 && /opt/android-sdk/platform-tools/adb devices && ANDROID_HOME=/opt/android-sdk ./gradlew --no-daemon installDebug
 ```
