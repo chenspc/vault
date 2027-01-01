@@ -20,6 +20,24 @@
 ## Questions for you
 
 None. All eleven are answered (1 January, 16:23): yes to all.
+- [x] **1. One page for a book:** may it go into 0.86.1? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
+- [x] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.1 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
+- [x] **1c. The opened Duo, in Capture:** the left half gets "This page", with each word you marked level with its line, and two arrows that change the two sides. You passed its drawing on 27 December; it comes together with 1b. Its picture as built is in the chat, 1 January, 04:55. May it go into the next version? *I suggest yes.* (1 January, 13:15: both faults found in it are settled: a word's card at the foot of the page stands whole above "Capture", and nothing moves after a scroll. The new picture is in the chat)
+- [x] **2. A highlight of any length:** (a) may I build it as drawn: hold a word, then move the two ends? (b) may the hold work also while you mark words? (c) in "Mark sentences" the taps stay as they are and only the hold is new: all right? *I suggest yes to all three*
+- [x] **3. An hour that Gofrado set:** may your synced things hold one more small record, which says "Gofrado set 06:00 for a new reader"? Then a phone with older cards can tell it from an hour you chose. Example: a friend's new iPhone sets 06:00; their iPad, with cards from before, joins; both go back to 18:00. *I suggest yes*
+- [x] **4. Covers from the Internet Archive:** Open Library keeps many covers there and sends the app on to `archive.org`. May Gofrado follow? The Internet Archive then sees your iPhone's internet address and which cover was asked. Without it many covers stay drawn ones. *I suggest yes*
+- [x] **5. Covers of books you added on another device:** may each device fetch them too, while "Find books in Open Library" is on? Open Library then gets the numbers of those covers, and Settings can no longer say "not your other books". *I suggest yes*
+- [x] **6. A friend's first day with no Mac:** seven small changes, drawn on one sheet in the chat (31 December, 21:05; the numbers are the pictures'). May I build them all as drawn? If one is wrong, name its letter. *I suggest yes to all.* Your own phone keeps its Library and its Settings as they are
+    - a. The first book of a phone with no Mac goes on Reading by itself, with "Not yet" to take it back (2)
+    - b. A passage typed after it is offered that book, one tap, never set by itself (5). This one you would meet too, when a passage has no source and a book is being read
+    - c. "Look it up on Open Library" asks once and turns it on where you are (7)
+    - d. An empty Review speaks only of what needs nothing (9)
+    - e. Settings opens on cards and reading, Keep in step lower, while there is no Mac and Keep in step is off (11)
+    - f. An empty Library says one thing (13)
+    - g. A passage that is not English is no longer called English words (15); cutting Chinese into words waits for a paper of its own
+- [x] **7. After you save a thought, may Capture move up just enough to show the line that says so?** Its sheet is in the chat, 31 December, 23:10. With your Mac you would meet it on the opened Duo; closed, the line is in sight already. It never moves where the line is seen, nor while you scroll; "nor while you type" is being built. *I suggest yes*
+- [x] **8. Covers, as built from your drawing of 27 December:** may they go into 0.87.0 as they look on the two sheets in the chat (1 January, 06:00: covers from Open Library, and your own photo as the cover)? *I suggest yes*
+- [x] **9. A photo you replaced:** when you take a new photo of a cover, the old one stays on the iPhone, out of sight, so that you can go back. When may it go by itself? *I suggest after 30 days.* Nothing goes by itself until you answer
 
 ## The new version, and your MacBook
 
