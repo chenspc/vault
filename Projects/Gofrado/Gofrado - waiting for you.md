@@ -3,7 +3,7 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 1 January 2027, 03:50 UTC, by the Claude lead==
+==Last brought up to date: 1 January 2027, 04:55 UTC, by the Claude lead==
 
 **Where things are,** by your ticks of 1 January, 03:14: the Mac's service is 0.64.0, your Pixel has 0.13.0, and iPhone 0.85.0 is sent to TestFlight. I count your iPhone and iPad as 0.84.0 until you tick "Update" in step 15. Run 34 goes on until the end of 3 January. ==Left for you: the last two boxes of step 15 (Update both the same day, then try "Claude explains words"); the questions below; the ten-minute "Read first" test (step 10's last box); from 4 January the four guards==
 
@@ -21,6 +21,7 @@
 
 - [ ] **1. One page for a book:** may it go into 0.86.0? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
 - [ ] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.0 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
+- [ ] **1c. The opened Duo, in Capture:** the left half gets "This page", with each word you marked level with its line, and two arrows that change the two sides. You passed its drawing on 27 December; it comes together with 1b. Its picture as built is in the chat, 1 January, 04:55. May it go into 0.86.0? *I suggest yes*
 - [ ] **2. A highlight of any length:** (a) may I build it as drawn: hold a word, then move the two ends? (b) may the hold work also while you mark words? (c) in "Mark sentences" the taps stay as they are and only the hold is new: all right? *I suggest yes to all three*
 - [ ] **3. An hour that Gofrado set:** may your synced things hold one more small record, which says "Gofrado set 06:00 for a new reader"? Then a phone with older cards can tell it from an hour you chose. Example: a friend's new iPhone sets 06:00; their iPad, with cards from before, joins; both go back to 18:00. *I suggest yes*
 - [ ] **4. Covers from the Internet Archive:** Open Library keeps many covers there and sends the app on to `archive.org`. May Gofrado follow? The Internet Archive then sees your iPhone's internet address and which cover was asked. Without it many covers stay drawn ones. *I suggest yes*
