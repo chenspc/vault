@@ -19,7 +19,14 @@
 
 ## Questions for you
 
-None. All eleven are answered (1 January, 16:23): yes to all.
+Six, asked on 1 January at 16:45. The eleven before them are answered (16:23): yes to all.
+
+- [ ] **1. The Reading page, redrawn** (four pictures in the lead's chat): build it as proposed? *Suggested: yes*
+- [ ] **2. A thought that remembers its book and page:** two small optional fields in your synced thoughts, left out when there is no book. *Suggested: yes*
+- [ ] **3. Changing the book on the Reading page** also changes it on Your day? *Suggested: yes*
+- [ ] **4. Languages, four small optional fields on a saved explanation:** its language, its reading, a short line in the reader's own language, and a note where a word looks Chinese and is not. Left out for English. *Suggested: yes*
+- [ ] **5. Languages, a new reader's meanings in their phone's own language;** yours stay as they are. *Suggested: yes*
+- [ ] **6. Your friend's books:** printed across or upright? Simplified or traditional characters?
 - [x] **1. One page for a book:** may it go into 0.86.1? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
 - [x] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.1 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
 - [x] **1c. The opened Duo, in Capture:** the left half gets "This page", with each word you marked level with its line, and two arrows that change the two sides. You passed its drawing on 27 December; it comes together with 1b. Its picture as built is in the chat, 1 January, 04:55. May it go into the next version? *I suggest yes.* (1 January, 13:15: both faults found in it are settled: a word's card at the foot of the page stands whole above "Capture", and nothing moves after a scroll. The new picture is in the chat)
