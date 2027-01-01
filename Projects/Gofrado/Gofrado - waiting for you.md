@@ -77,7 +77,7 @@ chen update && chen testflight
 ```
 chen update && chen testflight
 ```
-    - [ ] When TestFlight shows 0.86.1: Update, **the iPhone and the iPad on the same day.** Never delete the app first
+    - [ ] When TestFlight shows 0.86.1: Update, **the iPhone, the iPad and the Gofrado on your Mac on the same day.** Never delete the app first
     - [ ] Settings, "Claude explains words", if you have not tried it since 0.85.0: the page should stay open until you tap Allow or "Not now"
     - **Worth a look, two minutes:** a captured word with no meaning, and tick one of the dictionary's lines; a book's page; the Duo opened, two words marked, and the arrows
     - **The way back:** TestFlight still has the version before it, and that version shows a ticked meaning as the word's meaning. If something is wrong, tell me before you change anything
