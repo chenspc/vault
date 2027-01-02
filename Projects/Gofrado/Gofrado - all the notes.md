@@ -17,6 +17,7 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 - [[Gofrado - agy on the direction 26 December 2026]]: Google's own view of the project, of its part in it and of the Claude lead, in its own words
 - [[Gofrado - Google's lead on the first bold draft 27 December 2026]]: its paragraph to you, word for word
 - [[Gofrado - waiting for you|Gofrado: waiting for you]]: what is open on your side, a line each, with a link to where you tick or answer it; kept by the lead (your answer 169)
+- [[Gofrado - the workshops four guards your steps from 4 January 2027|Gofrado: the workshop's four guards, your steps, from 4 January 2027]]
 - [[Gofrado - put away, nothing waits for this]]: what stood in the note above and holds no work up; nothing in it is asked of you
 - [[Gofrado - Must try, still open, 23 December 2026|Gofrado: Must try, still open (23 December 2026)]]: every try not yet ticked, for J-32 and the releases before it; nothing there holds the workshop up
 - [[Gofrado - 0.69.0 what to try 23 December 2026|0.69.0: what to try]]
@@ -203,6 +204,7 @@ The Android lead: https://claude.ai/code/session_01AyWSDcn6QZYwZ1Eck4nyhP (from 
 
 Notes kept whole when a living note was cut down or split (your answers 233 (a) and 234 (a)); tagged `gofrado/archive`; nothing in them is kept up to date.
 
+- [[Gofrado - waiting for you as it stood until 07-53 on 2 January 2027 archive|Gofrado: waiting for you, as it stood until 07:53 on 2 January 2027 (archive)]]
 - [[Gofrado - waiting for you as it stood until 23 December 2026 archive|Gofrado: waiting for you, as it stood until 00:41 on 23 December 2026 (archive)]]
 - [[Gofrado - waiting for you as it stood until 21-05 on 23 December 2026 archive|Gofrado: waiting for you, as it stood until 21:05 on 23 December (archive)]]
 - [[Gofrado - waiting for you as it stood until 11 -35 on 7 December 2026 archive|Gofrado: waiting for you, as it stood until 11:35 on 7 December 2026 (archive)]]
