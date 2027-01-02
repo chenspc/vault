@@ -3,9 +3,9 @@
 
 **Kept by the Claude lead** (https://claude.ai/code/session_01AyWSDZYQ55FE6p5oyfQ9Jg). Only what is yours to do or answer, the most useful first.
 
-==Last brought up to date: 1 January 2027, 16:45 UTC, by the Claude lead==
+==Last brought up to date: 2 January 2027, 02:35 UTC, by the Claude lead==
 
-**Where things are,** by your ticks of 1 January, 03:14, and your message of 16:23: the Mac's service is 0.64.0, your Pixel has 0.13.0, iPhone 0.85.0 was sent to TestFlight. **iPhone 0.86.1 is on your phone.** Run 34 goes on until the end of 3 January. ==Left for you: step 17, iPhone 0.86.1, on the iPhone and the iPad the same day; from 4 January the four guards== Next: the book covers, 0.87.0
+**Where things are,** by your ticks of 1 January, 03:14, and your message of 16:23: the Mac's service is 0.64.0, your Pixel has 0.13.0, iPhone 0.85.0 was sent to TestFlight. **iPhone 0.86.1 is on your phone; 0.87.0 is ready.** Run 34 goes on until the end of 3 January. ==Left for you: 0.86.1 or later on the iPad and on your Mac; 0.87.0 if you like (step 18); from 4 January the four guards== Next: 0.88.0, with the new Reading page and books in other languages
 
 ## Six cares, until I say they are mended
 
@@ -19,12 +19,15 @@
 
 ## Questions for you
 
-Four, for talking over, asked on 1 January at 18:05 with two sheets in the lead's chat (reading in other languages). None holds up what is being built.
+Seven: 1 to 4 for talking over, asked on 1 January at 18:05 with two sheets in the lead's chat (reading in other languages). None holds up what is being built.
 
 - [ ] **1. A page printed upright:** after you photograph it, does it stay upright? *Suggested: set across first, upright later*
 - [ ] **2. A word that has a reading** (kana, pinyin, Arabic vowels): one tap on its card shows the reading and the meaning, each marked by itself? *Suggested: yes*
 - [ ] **3. Your Arabic:** the vowels over the word you touch only, or over the whole page too, by a button? *Suggested: both, the page's by a button*
 - [ ] **4. Gofrado's own buttons in Chinese,** for friends whose phone is in Chinese: before the friends' week, or after it? *Suggested: after*
+- [ ] **5. A device that cannot be read any more** (its picture is in the lead's chat, 1 January, 19:22): may Settings offer "This device is gone: stop waiting for it", with "Wait for it again" to take it back? *Suggested: yes, in the version after 0.87.0*
+- [ ] **6. Your bookshelves on every device, first without their photos:** they live in your Mac's service and were never sent to iCloud. "From your Mac" on the iPhone would bring them in, with "Save" and "Take back"; then your Mac's Gofrado and your iPad show the cases, shelves and books. The shelf photos follow later. The Mac's service would note the time of each change you make to a shelf, which it does not do today. May I build it so? *Suggested: yes. Google read the plan and agrees, with five changes*
+- [ ] **7. Until then, will you change your bookcases on the iPhone only?** A case changed on two sides keeps only the later change. *Suggested: yes*
 
 - [x] **1. One page for a book:** may it go into 0.86.1? Its sheet is in the chat, 31 December, 14:25. With your Mac only one heading changes. *I suggest yes*
 - [x] **1b. The dictionary on the phone, in Captured:** the meanings under a captured word, to tick. May it go into 0.86.1 too? Its sheet is in the chat, 31 December, 16:25. *I suggest yes*
@@ -76,6 +79,15 @@ chen update && chen testflight
     - [x] When TestFlight shows 0.81.0: Update, on the iPad first if you like, then on the iPhone. Never delete the app first
     - [x] Gofrado may ask once more whether Claude may be asked: the page says what is sent
 - [x] **5. Android 0.10.0 on the Pixel:** done, 29 December, 16:45 (your message). Google passed this very version. It goes over 0.9.0 and keeps everything; never uninstall the old one first. On the Pixel: Settings, "Export everything". Then the Pixel on its cable at the Linux machine, `ssh chen@uranus`, and this one line; it ends in `BUILD SUCCESSFUL`. At the first "Scan" it asks for the camera:
+- [ ] **18. iPhone 0.87.0: real covers (10 min, then Apple's wait). You may skip it:** 0.88.0 will hold it whole. On your iPhone you would see little of it, as your Library there is your Mac's. Worth it if you have a device without the Mac set up. Google read it whole and passed it. None of it was tried on a real phone
+    - [ ] Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
+    - [ ] On your MacBook, one line:
+```
+chen update && chen testflight
+```
+    - [ ] When TestFlight shows 0.87.0: Update, on all your devices the same day. Never delete the app first
+    - **Worth a look, on a device without the Mac set up,** with "Find books in Open Library" on: add a book, and its cover comes; on its page tap the cover, choose "Drawn by Gofrado", then Done; on the closed phone, see that "Add a book" scrolls to the last result
+    - **One thing no machine here can try:** if you ever read an export in from iCloud Drive, and it says that some photos have not arrived yet, read it in once more a little later. Nothing is lost by that
 - [ ] **17. iPhone 0.86.1, on the iPhone and the iPad the same day (10 min, then Apple's wait).** It is what you said yes to: one page for a book; the dictionary's lines in Captured; "This page" and the two arrows on the opened Duo; Capture moving up to the saved line. It holds 0.85.0 and 0.86.0 whole, so skip whichever of them you have not installed. Google read it and passed it, and all 38,052 checks pass. Made-up years went between it, 0.86.0 and 0.85.0, both ways: nothing lost, no card's date moved. None of it was tried on a real phone
     - [ ] On the iPhone and on the iPad: Settings, "Export everything", and keep the folder. It is whole when it holds `entries.gofrado`
     - [x] On your MacBook, one line; it tells you each step and asks before it sends:
